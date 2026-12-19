@@ -1,6 +1,6 @@
 {
   "page": "index",
-  "title": "ZETO Planet: Home",
+  "title": "Home · ZETO Planet",
   "content": {
     "hero_text_001": " A MODEL FOR THE FUTURE OF HUMANITY",
     "hero_text_002": "A thriving humanity.",
@@ -111,6 +111,10 @@
     "section_image_001": {
       "src": "assets/zeto-overview.jpeg",
       "alt": "ZETO Planet overview illustration"
+    },
+    "two_dimensions_banner": {
+      "src": "assets/zeto-logo-banner.webp",
+      "alt": "ZETO Planet Yin and Yang — Zero Ecological Threat Objective and Zero Exploitation, Thriving Organisms"
     }
   },
   "links": {

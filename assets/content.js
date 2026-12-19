@@ -28,6 +28,33 @@
     target.querySelectorAll('[data-link]').forEach(node => {
       setAttributes(node, data.links?.[node.dataset.link], ['href','title']);
     });
+    // References are structured content records, not 150 numbered template bindings.
+    const referencesRoot = target.querySelector('[data-references]');
+    if (referencesRoot) {
+      const items = Array.isArray(data.references) ? data.references : [];
+      referencesRoot.replaceChildren();
+      if (!items.length) {
+        referencesRoot.append(el('li', 'content-error', 'References could not be loaded. Check data/problem.json.'));
+      } else {
+        for (const reference of items) {
+          const item = el('li');
+          for (const part of (reference.parts || [])) {
+            if (typeof part.text !== 'string') continue;
+            const tag = part.style === 'strong' ? 'strong' : part.style === 'em' ? 'em' : 'span';
+            const piece = el(tag, '', part.text);
+            if (typeof part.href === 'string' && /^https:\/\//i.test(part.href)) {
+              const anchor = el('a');
+              anchor.href = part.href;
+              anchor.target = '_blank';
+              anchor.rel = 'noopener noreferrer';
+              anchor.append(piece);
+              item.append(anchor);
+            } else item.append(piece);
+          }
+          referencesRoot.append(item);
+        }
+      }
+    }
     for (const attribute of ['aria-label','title','placeholder']) {
       const datasetKey = 'attr' + attribute.replace(/-([a-z])/g, (_,c)=>c.toUpperCase()).replace(/^./,c=>c.toUpperCase());
       target.querySelectorAll('[data-attr-'+attribute+']').forEach(node => {
@@ -75,9 +102,10 @@
     if(data.notice)container.append(el('p','micro-note blog-note',data.notice));
     section.append(container);target.append(section);
   }
-  const jsonURL='data/'+encodeURIComponent(page)+'.json';
-  const requests=[fetch(jsonURL,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(jsonURL+' '+r.status);return r.json();})];
-  if (page!=='blogs') requests.push(fetch('templates/'+encodeURIComponent(page)+'.html',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Template '+r.status);return r.text();}));
+  const contentVersion='18';
+  const jsonURL='data/'+encodeURIComponent(page)+'.json?v='+contentVersion;
+  const requests=[fetch(jsonURL,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(jsonURL+' '+r.status);return r.json();})];
+  if (page!=='blogs') requests.push(fetch('templates/'+encodeURIComponent(page)+'.html?v='+contentVersion,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Template '+r.status);return r.text();}));
   Promise.all(requests).then(([data,template])=>{
     if(page==='blogs')renderBlogs(data);
     else renderArticle(template,data);
