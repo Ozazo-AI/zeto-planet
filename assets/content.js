@@ -18,6 +18,23 @@
   function renderArticle(template, data) {
     // Markup comes ONLY from locally authored template files, never from JSON.
     target.innerHTML = template;
+    // The Home Preamble is structured content; HTML styling remains in the template/CSS.
+    const preambleRoot = target.querySelector('[data-preamble]');
+    if (preambleRoot) {
+      const paragraphs = data.preamble?.paragraphs;
+      if (Array.isArray(paragraphs)) {
+        preambleRoot.replaceChildren();
+        for (const segments of paragraphs) {
+          if (!Array.isArray(segments)) continue;
+          const paragraph = el('p');
+          for (const segment of segments) {
+            if (!segment || typeof segment.text !== 'string') continue;
+            paragraph.append(el(segment.strong ? 'strong' : 'span', '', segment.text));
+          }
+          preambleRoot.append(paragraph);
+        }
+      }
+    }
     target.querySelectorAll('[data-text]').forEach(node => {
       const value = data.content?.[node.dataset.text];
       if (typeof value === 'string') node.textContent = value;
@@ -102,7 +119,7 @@
     if(data.notice)container.append(el('p','micro-note blog-note',data.notice));
     section.append(container);target.append(section);
   }
-  const contentVersion='18';
+  const contentVersion='20';
   const jsonURL='data/'+encodeURIComponent(page)+'.json?v='+contentVersion;
   const requests=[fetch(jsonURL,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error(jsonURL+' '+r.status);return r.json();})];
   if (page!=='blogs') requests.push(fetch('templates/'+encodeURIComponent(page)+'.html?v='+contentVersion,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Template '+r.status);return r.text();}));
