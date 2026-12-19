@@ -126,3 +126,42 @@ main{flex:1}
  .site-footer .footer-links {gap:13px;}
  .site-footer .footer-line-meta {font-size:9px;gap:6px;}
 }
+
+/* ZETO guiding dimensions banner — Home and Solution */
+.dimensions-banner{margin:28px 0 0;padding:14px;background:#fff;border:1px solid #e8ebe8;border-radius:16px;overflow:hidden;text-align:center}
+.dimensions-banner img{display:block;width:100%;height:auto;object-fit:contain;max-width:100%;margin:0 auto}
+.article-body .dimensions-banner-article{margin:20px 0 26px;padding:12px}
+@media(max-width:640px){.dimensions-banner{margin-top:20px;padding:8px;border-radius:12px}.article-body .dimensions-banner-article{padding:7px}}
+
+/* v16 — single source of truth: footer; maintain this rule block when editing CSS. */
+.site-footer{background:#103c2d!important;color:#f3f6f1!important;padding:0!important;margin-top:auto!important;width:100%;}
+.site-footer .footer-compact{width:min(1260px,calc(100% - 80px));margin:0 auto;padding:0!important;max-width:100%;}
+.site-footer .footer-line{display:grid!important;align-items:center!important;gap:18px!important;margin:0!important;}
+.site-footer .footer-line-main{grid-template-columns:max-content minmax(0,1fr)!important;min-height:64px!important;padding:9px 0 6px!important;}
+.site-footer .footer-line-meta{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)!important;min-height:37px!important;padding:7px 0 10px!important;border-top:1px solid rgba(255,255,255,.24)!important;font-size:11px!important;line-height:1.3!important;}
+.site-footer .footer-brand{display:inline-flex!important;align-items:center!important;gap:8px!important;font-size:18px!important;line-height:1.1!important;white-space:nowrap!important;}
+.site-footer .footer-brand img{width:32px!important;height:32px!important;object-fit:contain!important;}
+.site-footer .footer-links{display:flex!important;align-items:center!important;justify-content:flex-end!important;gap:clamp(11px,2.1vw,27px)!important;flex-wrap:nowrap!important;white-space:nowrap!important;min-width:0!important;}
+.site-footer .footer-links a{font-size:13px!important;font-weight:700!important;line-height:1.2!important;text-decoration:none!important;}
+.site-footer .footer-tagline,.site-footer .footer-copyright,.site-footer .footer-nature{margin:0!important;padding:0!important;min-width:0!important;}
+.site-footer .footer-tagline{text-align:left!important;}
+.site-footer .footer-copyright{text-align:center!important;white-space:nowrap!important;}
+.site-footer .footer-copyright a{text-decoration:underline!important;text-underline-offset:2px!important;}
+.site-footer .footer-nature{text-align:right!important;white-space:nowrap!important;}
+@media(max-width:760px){
+ .site-footer .footer-compact{width:calc(100% - 36px)!important;}
+ .site-footer .footer-line-main{display:flex!important;gap:16px!important;min-height:58px!important;padding:8px 0!important;}
+ .site-footer .footer-brand{flex:0 0 auto!important;font-size:15px!important;}
+ .site-footer .footer-brand img{width:27px!important;height:27px!important;}
+ .site-footer .footer-links{flex:1!important;justify-content:flex-start!important;overflow-x:auto!important;gap:16px!important;padding:4px 0!important;scrollbar-width:thin;}
+ .site-footer .footer-links a{font-size:12px!important;flex:none!important;}
+ .site-footer .footer-line-meta{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)!important;gap:8px!important;font-size:10px!important;min-height:35px!important;}
+ .site-footer .footer-tagline,.site-footer .footer-nature{overflow:hidden!important;text-overflow:ellipsis!important;white-space:nowrap!important;}
+}
+@media(max-width:460px){
+ .site-footer .footer-brand strong{font-size:13px!important;}
+ .site-footer .footer-brand img{width:23px!important;height:23px!important;}
+ .site-footer .footer-line-main{gap:10px!important;}
+ .site-footer .footer-links{gap:13px!important;}
+ .site-footer .footer-line-meta{font-size:9px!important;gap:6px!important;}
+}
