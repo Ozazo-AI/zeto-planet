@@ -1,19 +1,11 @@
-# ZETO Planet — Complete Website v18
+# ZETO Planet Home Preamble — targeted hotfix v21
 
-This archive consolidates the complete website from v05 with all subsequent updates v06–v18, including the updated Problem references.
+This patch restores the five Preamble paragraphs below the ZETO overview illustration and above Beyond GDP. It deliberately embeds the paragraph copy in `templates/index.html` as a temporary hotfix, to bypass the repeatedly failing JSON text bindings. No JSON, CSS, or site-wide renderer is changed. The existing green quotation styling remains in effect. Once content is stable, the JSON architecture can be refactored separately.
 
-## Run locally
+## Install
 
-From this directory:
+1. Extract into your existing site root, replacing `index.html` and `templates/index.html`.
+2. Commit and push to GitHub; confirm a successful Cloudflare deployment.
+3. Reload `https://zeto.life/` with a hard refresh.
 
-```sh
-python3 -m http.server 8080
-```
-
-Then open http://localhost:8080/ . Do not open HTML using file:// because content is loaded from JSON.
-
-## Deploy
-
-Commit the contents of this directory (not its parent) to your GitHub repository used by Cloudflare Workers Static Assets. Check Cloudflare deployment settings for the configured static assets directory.
-
-See DEPLOY.md for the earlier Cloudflare deployment instructions.
+If you still see the empty area, inspect the deployed `https://zeto.life/templates/index.html` to confirm it includes the phrase `We, the People of Planet ZETO,`. This distinguishes a deployment/cache mismatch from a renderer problem.
