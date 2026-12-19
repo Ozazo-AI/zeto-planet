@@ -9,40 +9,40 @@
   "items": [
     {
       "id": "blog-01",
-      "title": "Rethinking Progress Beyond GDP",
+      "title": "Rise of Democratic Socialism and Kerala Model of Development",
       "category": "ECONOMICS",
-      "excerpt": "What if the true measure of development was the freedom people enjoy and the ecological health of the world around them? An exploration of prosperity beyond production.",
+      "excerpt": "What connects America's declaration of equal rights in 1776, the storming of the Bastille in France in 1789, women challenging caste restrictions in Travancore in 1859, and Chinese peasants gaining land through the 1950 reforms? What connects those struggles to New Yorkers seeking an affordable life in 2025, students demanding schools fit to learn in across Paris, France, and Madhya Pradesh, India, in 2026, and the US midterm elections in 2026?",
       "image": "assets/blogs/blog-01.jpg",
-      "imageAlt": "Illustration for Rethinking Progress Beyond GDP",
-      "url": "https://medium.com/"
+      "imageAlt": "Rise of Democratic Socialism and Kerala Model of Development",
+      "url": "https://arafkarsh.medium.com/rise-of-democratic-socialism-kerala-model-of-development-33a7ee0882c8?sk=81e7a8f6dc9dbdee447871141e481d3e"
     },
     {
       "id": "blog-02",
-      "title": "Automation and the Freedom of Time",
-      "category": "TECHNOLOGY & WORK",
-      "excerpt": "As technology transforms production, the central challenge is how the benefits of greater productivity can translate into greater security and more time for life.",
+      "title": "US Elections 2026: Analysis of the Blue Tsunami",
+      "category": "Politics",
+      "excerpt": "The United States midterm elections held on November 3, 2026, produced one of the most decisive electoral reversals in recent American political history. Just two years after Donald Trump returned to the White House in the 2024 presidential election, American voters delivered a sweeping victory to the Democratic Party, overturning Republican control of both chambers of Congress.",
       "image": "assets/blogs/blog-02.jpg",
-      "imageAlt": "Illustration for Automation and the Freedom of Time",
-      "url": "https://medium.com/"
+      "imageAlt": "Illustration for US Elections 2026: Analysis of the Blue Tsunami",
+      "url": "https://arafkarsh.medium.com/us-2026-election-analysis-blue-tsunami-3588c340cca3?sk=db3c8e657ff066fdc64d105dcada7c3a"
     },
     {
       "id": "blog-03",
-      "title": "Democratic Ownership and the Commons",
+      "title": "How the CIA and MI6 Helped Topple Kerala's Communist Government",
       "category": "DEMOCRACY",
-      "excerpt": "From worker cooperatives to community stewardship, collective decision-making offers approaches to who controls resources and how their benefits are shared.",
+      "excerpt": "The official US record: 27 June 1958. Despatch №1633, United States Policy with regard to Kerala, was sent by the US Embassy in New Delhi to the State Department and later published in Foreign Relations of the United States, 1958-1960, Volume XV, Document 211. The despatch linked the removal of Kerala's Communists from office to the broader US effort against Communism in India.",
       "image": "assets/blogs/blog-03.jpg",
-      "imageAlt": "Illustration for Democratic Ownership and the Commons",
-      "url": "https://medium.com/"
+      "imageAlt": "Illustration for How the CIA and MI6 Helped Topple Kerala's Communist Government",
+      "url": "https://arafkarsh.medium.com/how-the-cia-and-mi6-helped-topple-keralas-communist-government-91cb55c5ad03?sk=2ddd7cf42c58eb1e8352a4e3ea25a513"
     },
     {
       "id": "blog-04",
-      "title": "An Economy Within Nature",
-      "category": "ECOLOGY",
-      "excerpt": "Ecological limits and human well-being must shape how economic activity is organised. What might a constitutional commitment to nature first look like?",
+      "title": "From Slavery, Feudalism to Oligarchy",
+      "category": "Politics",
+      "excerpt": "Centuries ago, under the feudal system, wealth and power were concentrated in the hands of a privileged few — the feudal lords. They controlled vast stretches of land, the most important productive resource of the time. Peasants and agricultural workers cultivated these lands, produced food, and sustained the economy. Yet much of the wealth generated through their labour flowed to the landowners.",
       "image": "assets/blogs/blog-04.jpg",
-      "imageAlt": "Illustration for An Economy Within Nature",
-      "url": "https://medium.com/"
+      "imageAlt": "Illustration for From Slavery, Feudalism to Oligarchy",
+      "url": "https://arafkarsh.medium.com/from-slavery-feudalism-to-oligarchy-c062d281a1c7?sk=33c2ddb4a5a1498ebb4a1820deab15b6"
     }
   ],
-  "notice": "These four blog entries are placeholders. Replace the titles, excerpts, image paths and Medium URLs in data/blogs.json when the articles are ready."
+  "notice": "The blogs are hosted on Medium. Please click on the blog title to read the full article."
 }
