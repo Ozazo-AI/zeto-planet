@@ -1,0 +1,48 @@
+{
+  "page": "blogs",
+  "title": "Blogs · ZETO Planet",
+  "intro": {
+    "eyebrow": "INSIGHTS & ESSAYS",
+    "title": "Ideas for a more equitable future.",
+    "description": "Writing and research on democratic institutions, human development, ecological integrity and the future of economic life."
+  },
+  "items": [
+    {
+      "id": "blog-01",
+      "title": "Rethinking Progress Beyond GDP",
+      "category": "ECONOMICS",
+      "excerpt": "What if the true measure of development was the freedom people enjoy and the ecological health of the world around them? An exploration of prosperity beyond production.",
+      "image": "assets/blogs/blog-01.jpg",
+      "imageAlt": "Illustration for Rethinking Progress Beyond GDP",
+      "url": "https://medium.com/"
+    },
+    {
+      "id": "blog-02",
+      "title": "Automation and the Freedom of Time",
+      "category": "TECHNOLOGY & WORK",
+      "excerpt": "As technology transforms production, the central challenge is how the benefits of greater productivity can translate into greater security and more time for life.",
+      "image": "assets/blogs/blog-02.jpg",
+      "imageAlt": "Illustration for Automation and the Freedom of Time",
+      "url": "https://medium.com/"
+    },
+    {
+      "id": "blog-03",
+      "title": "Democratic Ownership and the Commons",
+      "category": "DEMOCRACY",
+      "excerpt": "From worker cooperatives to community stewardship, collective decision-making offers approaches to who controls resources and how their benefits are shared.",
+      "image": "assets/blogs/blog-03.jpg",
+      "imageAlt": "Illustration for Democratic Ownership and the Commons",
+      "url": "https://medium.com/"
+    },
+    {
+      "id": "blog-04",
+      "title": "An Economy Within Nature",
+      "category": "ECOLOGY",
+      "excerpt": "Ecological limits and human well-being must shape how economic activity is organised. What might a constitutional commitment to nature first look like?",
+      "image": "assets/blogs/blog-04.jpg",
+      "imageAlt": "Illustration for An Economy Within Nature",
+      "url": "https://medium.com/"
+    }
+  ],
+  "notice": "These four blog entries are placeholders. Replace the titles, excerpts, image paths and Medium URLs in data/blogs.json when the articles are ready."
+}
