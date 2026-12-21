@@ -1,45 +1,269 @@
 {
+  "schemaVersion": "1.0",
   "page": "about",
   "title": "About · ZETO Planet",
-  "content": {
-    "page_hero_text_001": "ABOUT ZETO PLANET",
-    "page_hero_text_002": "Imagining a future",
-    "page_hero_text_003": "that works for life.",
-    "page_hero_text_004": "ZETO Planet is a proposed constitutional, cooperative and ecological economic model exploring how development can serve people while protecting the planet.",
-    "section_text_001": "THE PROJECT",
-    "section_text_002": "A 50-year horizon.",
-    "section_text_003": "A people-and-nature-first purpose.",
-    "section_text_004": "ZETO Planet explores an institutional framework centred on democratic rights, worker participation, ecological limits, universal public services and the equitable distribution of technological gains.",
-    "section_text_005": "The proposal builds on questions examined in ",
-    "section_text_006": "Rise of Democratic Socialism & Kerala Model of Development",
-    "section_text_007": ", particularly the relationship between public action, economic democracy, social opportunity and shared prosperity.",
-    "section_text_008": "It is a proposed model for discussion and evaluation—not an implemented society, a forecast, or a claim that every institutional challenge has been solved.",
-    "section_text_012": "THE AUTHOR",
-    "section_text_013": "araf Karsh hamid",
-    "section_text_014": "Entrepreneur · Author · Speaker · Architect",
-    "section_text_015": "aKh",
-    "section_text_016": "araf Karsh hamid",
-    "section_text_017": "The ZETO Planet proposal is developed by araf Karsh hamid as part of a broader inquiry into democratic socialism, the Kerala Model of Development, human freedom and ecological stewardship.",
-    "section_text_018": "The work brings together ideas on economic democracy, human capabilities, ecological sustainability and technological progress into a constitutional framework designed for public examination, practical development and long-term learning.",
-    "section_text_019": "Read the intellectual origins ↗",
-    "about_quote_text_001": "“Nature sustains life; life must protect nature. Neither can thrive at the expense of the other.”",
-    "author_bio": "Araf Karsh has over 25+ years of experience leading the design and development of mission-critical, object-oriented, and web-based applications used by premier organisations, including Bank of America, CIBC, Johnson & Johnson, Kaiser Permanente, the U.S. Department of State, & the U.S. Dept of Energy. Karsh has an established track record leading production software organisations and bringing new products to market using leading-edge technology."
-  },
-  "media": {
-    "section_image_001": {
-      "src": "assets/karsh-2026.jpg",
-      "alt": "Portrait of araf Karsh hamid"
+  "sections": [
+    {
+      "order": 1,
+      "id": "bb897d6b-51ad-471e-81ac-96a517cd27f2",
+      "columns": 1,
+      "alignment": "left",
+      "type": "Page",
+      "category": "About ZETO Planet",
+      "variant": "hero",
+      "title1": {
+        "text": "Imagining a future",
+        "fontSize": "clamp(43px,5.2vw,73px)",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": {
+        "text": "that works for life.",
+        "fontSize": "clamp(43px,5.2vw,73px)",
+        "color": "#278648",
+        "bold": true,
+        "italic": true
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "ZETO Planet is a proposed constitutional, cooperative and ecological economic model exploring how development can serve people while protecting the planet."
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "id": "1b7d56ce-18de-48a6-8399-996057f06575",
+      "columns": 2,
+      "alignment": "left",
+      "type": "Page",
+      "category": "The Project",
+      "variant": "standard",
+      "title1": {
+        "text": "A 50-year horizon.",
+        "fontSize": "46px",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": {
+        "text": "A people-and-nature-first purpose.",
+        "fontSize": "46px",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "column": 2,
+          "text": "ZETO Planet explores an institutional framework centred on democratic rights, worker participation, ecological limits, universal public services and the equitable distribution of technological gains."
+        },
+        {
+          "type": "paragraph",
+          "column": 2,
+          "text": "The proposal builds on questions examined in <em>Rise of Democratic Socialism & Kerala Model of Development</em>, particularly the relationship between public action, economic democracy, social opportunity and shared prosperity."
+        },
+        {
+          "type": "paragraph",
+          "column": 2,
+          "text": "It is a proposed model for discussion and evaluation—not an implemented society, a forecast, or a claim that every institutional challenge has been solved."
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "id": "b8683787-7ca8-493f-8bbd-3ab81bf58f5f",
+      "columns": 3,
+      "alignment": "left",
+      "type": "Card",
+      "category": "The Author",
+      "variant": "standard",
+      "title1": {
+        "text": "araf Karsh hamid",
+        "fontSize": "46px",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": {
+        "text": "Entrepreneur · Author · Speaker · Architect",
+        "fontSize": "16px",
+        "color": "#278648",
+        "bold": true,
+        "italic": false
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "Araf Karsh has over 25+ years of experience leading the design and development of mission-critical, object-oriented, and web-based applications used by premier organisations, including Bank of America, CIBC, Johnson & Johnson, Kaiser Permanente, the U.S. Department of State, & the U.S. Dept of Energy. Karsh has an established track record leading production software organisations and bringing new products to market using leading-edge technology.",
+          "cssClass": "author-bio"
+        },
+        {
+          "type": "image",
+          "column": 2,
+          "text": "I journeyed before the dawn of my existence, and shall journey beyond the dusk of my life — for eternity is both my origin and my destiny",
+          "image": {
+            "src": "assets/karsh-2026-cream.jpg",
+            "alt": "Portrait of araf Karsh hamid"
+          },
+          "imagePosition": "before"
+        },
+        {
+          "type": "paragraph",
+          "column": 3,
+          "text": "The ZETO Planet proposal is developed by araf Karsh hamid as part of a broader inquiry into democratic socialism, the Kerala Model of Development, human freedom and ecological stewardship."
+        },
+        {
+          "type": "paragraph",
+          "column": 3,
+          "text": "The upcoming book, <strong>Rise of Democratic Socialism and Kerala Model of Development</strong>, explores <strong>why ZETO Planet is needed</strong>, drawing on historical struggles for equality, freedom and social justice. The second volume, <strong>ZETO Planet</strong>, explains <strong>how it can be built</strong> through a constitutional, economic and institutional framework that places humanity and nature at the centre of development."
+        },
+        {
+          "type": "paragraph",
+          "column": 3,
+          "text": "The work brings together ideas on economic democracy, human capabilities, ecological sustainability and technological progress into a constitutional framework designed for public examination, practical development and long-term learning."
+        },
+        {
+          "type": "link",
+          "column": 3,
+          "text": "Read the intellectual origins ↗",
+          "href": "origin.html"
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "id": "22800d7c-3037-4b83-991f-44f039981fdb",
+      "columns": 2,
+      "alignment": "left",
+      "type": "Page",
+      "category": "The Book",
+      "variant": "book-intro",
+      "title1": {
+        "text": "",
+        "fontSize": "clamp(26px,2.6vw,40px)",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": null,
+      "content": [
+        {
+          "type": "image",
+          "column": 1,
+          "image": {
+            "src": "assets/book-cover.jpeg",
+            "alt": "Cover of Rise of Democratic Socialism and Kerala Model of Development"
+          },
+          "imagePosition": "before"
+        },
+        {
+          "type": "paragraph",
+          "column": 2,
+          "text": "<strong>What connects America's declaration of equal rights in 1776, the storming of the Bastille in France in 1789, women challenging caste restrictions in Travancore in 1859, and Chinese peasants gaining land through the 1950 reforms? What connects those struggles to New Yorkers seeking an affordable life in 2025, students demanding schools fit to learn in across Paris, France, and Madhya Pradesh, India, in 2026, and the US midterm elections in 2026?</strong>"
+        },
+        {
+          "type": "paragraph",
+          "column": 2,
+          "text": "As the affordability crisis deepens in the <strong>United States — the loudest cathedral of capitalism</strong> — and reverberates across Europe, where the rise of Gen Z is challenging the economic status quo, and across the Global South, a fundamental question demands an answer:"
+        },
+        {
+          "type": "quote",
+          "column": 2,
+          "text": "<strong>Q1. What, ultimately, are the objectives of free-market economics?</strong>"
+        },
+        {
+          "type": "paragraph",
+          "column": 2,
+          "text": "Beneath the promises of economic growth, prosperity and opportunity lies a question that deserves closer examination:"
+        },
+        {
+          "type": "quote",
+          "column": 2,
+          "text": "<strong>Q2. Whom does this economic system ultimately serve, and to what extent do its outcomes fulfil its stated objectives?</strong>"
+        },
+        {
+          "type": "paragraph",
+          "column": 2,
+          "text": "Finding the answer may hold the key to understanding the present crisis and shaping a better future."
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "id": "13f2d94c-b342-4579-bac9-3598f14dae62",
+      "columns": 1,
+      "alignment": "center",
+      "type": "Page",
+      "category": "The Five Parts",
+      "variant": "book-parts",
+      "title1": {
+        "text": "The Five Parts of the Book",
+        "fontSize": "clamp(26px,2.6vw,40px)",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": null,
+      "content": [
+        {
+          "type": "image",
+          "column": 1,
+          "image": {
+            "src": "assets/book-parts.jpeg",
+            "alt": "Infographic showing all five parts of the book Rise of Democratic Socialism and Kerala Model of Development"
+          },
+          "imagePosition": "before"
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "id": "6e4dc2a0-c15a-47e6-8bae-ba3666f3eadf",
+      "columns": 1,
+      "alignment": "center",
+      "type": "Page",
+      "category": "Contact",
+      "variant": "contact",
+      "title1": {
+        "text": "Get in Touch",
+        "fontSize": "clamp(26px,2.6vw,40px)",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": null,
+      "content": [
+        {
+          "type": "link",
+          "column": 1,
+          "text": "karsh@arafkarsh.com",
+          "href": "mailto:karsh@arafkarsh.com"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "id": "15800c26-2fb7-4dff-b301-038a52308362",
+      "columns": 1,
+      "alignment": "center",
+      "type": "Page",
+      "category": "Closing Reflection",
+      "variant": "quote",
+      "title1": null,
+      "title2": null,
+      "content": [
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "Nature sustains life; life must protect nature. Neither can thrive at the expense of the other."
+        }
+      ]
     }
-  },
-  "links": {
-    "section_link_001": {
-      "href": "origin.html"
-    }
-  },
-  "attributes": {
-    "section_attribute_001": {
-      "attribute": "aria-label",
-      "value": "Author photograph awaiting placement"
-    }
-  }
+  ],
+  "references": []
 }

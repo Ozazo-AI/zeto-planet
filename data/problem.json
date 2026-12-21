@@ -1,904 +1,697 @@
 {
+  "schemaVersion": "1.0",
   "page": "problem",
   "title": "The Problem · ZETO Planet",
-  "content": {
-    "page_hero_text_001": "THE PROBLEM",
-    "page_hero_text_002": "We are creating more wealth.",
-    "page_hero_text_003": "Who is it serving?",
-    "page_hero_text_004": "Humanity has extraordinary productive power. Yet the rewards of progress, the security of basic needs and the benefits of automation remain unevenly distributed.",
-    "page_hero_text_005": "Explore the argument ↓",
-    "page_hero_text_006": "Explore the proposed response ↗",
-    "fact_band_text_001": "300,000",
-    "fact_band_text_002": "Approximate years of ",
-    "fact_band_text_003": "Homo sapiens",
-    "fact_band_text_004": " history",
-    "fact_band_text_005": "1863",
-    "fact_band_text_006": "Lincoln's Gettysburg Address",
-    "fact_band_text_007": "One question",
-    "fact_band_text_008": "Whose interests should government serve?",
-    "reading_section_text_001": "ON THIS PAGE",
-    "reading_section_text_002": "The age of capitalism",
-    "reading_section_text_003": "Government for whom?",
-    "reading_section_text_004": "Democracy and government",
-    "reading_section_text_005": "References",
-    "article_body_text_001": "Future of the World: Democratic Socialism",
-    "article_body_text_002": "Where the mind is without fear and the head is held high;\nWhere knowledge is free;",
-    "article_body_text_003": "— ",
-    "article_body_text_004": "Rabindranath Tagore",
-    "article_body_text_005": ", Gitanjali, Poem 35.",
-    "article_body_text_006": "Capitalism",
-    "article_body_text_007": "Capitalism occupies approximately 0.17% of the 300,000-year history of Homo Sapiens, if 1500 CE is taken as the approximate beginning of early modern commercial capitalism. The remaining 99.83% of human history preceded it. [1] [2] [3]",
-    "article_body_text_008": "Capitalism did not invent agriculture, trade, money, private property, banking, science, or technological innovation. These institutions and activities existed long before capitalism emerged as a distinct economic system. [2] [3]",
-    "article_body_text_009": "Nevertheless, capitalism made substantial contributions to human development, particularly during the Industrial Revolution beginning in the eighteenth century. Private investment, mechanised production, industrial enterprises, competition, and expanding international markets accelerated productivity, manufacturing, transportation, and technological development. The unprecedented expansion of productive capacity over the past two centuries contributed to rising material living standards and the availability of goods and services on a scale previously unknown in human history. [3] [4] [5]",
-    "article_body_text_010": "However, the expansion of economic production did not automatically ensure that its benefits reached everyone",
-    "article_body_text_011": ".",
-    "article_body_text_012": "Industrialisation was accompanied by dangerous working conditions, child labour, economic inequality, and recurring financial crises. The expansion of public education, health care, labour rights, pensions, social security, and other welfare measures resulted from political struggles, democratic reforms, organised labour movements, and government intervention. These developments demonstrated the importance of public institutions alongside economic production in improving human welfare. [6] [7]",
-    "article_body_text_013": "The twentieth century witnessed the emergence and expansion of different economic arrangements, including capitalist economies, socialist economies, and mixed economies combining private enterprise with public ownership, regulation, and social welfare. Democratic movements and labour organisations played significant roles in extending political participation, strengthening workers' rights, and establishing public services. Democratic socialism emerged as one of the political traditions advocating democratic governance, social ownership, economic equality, and the extension of democratic principles into economic life. [8] [9]",
-    "article_body_text_014": "After 300,000 years of human history, humanity possesses productive capabilities, scientific knowledge, and technological resources unimaginable to earlier generations. ",
-    "article_body_text_015": "Yet access to essential requirements such as food, housing, education, health care, and economic security remains unequal",
-    "article_body_text_016": ". The central question for the future is therefore not merely how much wealth humanity can produce, but how economic institutions and democratic governance can ensure that the benefits of human progress are shared across society. [1] [4] [10]",
-    "article_body_text_017": "The future of the world raises a fundamental question: Can democratic socialism combine the productive achievements of modern economic development with democratic participation, social ownership, economic security, and universal access to the necessities of life?",
-    "article_body_text_018": " This question forms the basis for examining democratic socialism as a possible direction for the next phase of human development. [9] [10]",
-    "article_body_text_019": "The contrast between technological advancement in the household and in the workplace reveals a fundamental question about the distribution of productivity gains. In a modern household, appliances such as refrigerators, ovens, washing machines and grinders have reduced the time and physical effort required for domestic work, creating opportunities for family life, leisure and personal development. However, the same principle has not been consistently extended to the workplace. Although automation has dramatically increased productive capacity over the past two centuries, workers have not necessarily received a proportionate share of these gains through increased income, accumulated wealth or reduced working hours. ",
-    "article_body_text_020": "When productivity gains are predominantly captured by the owners of capital, technological advancement becomes a mechanism for accelerating wealth accumulation rather than expanding human freedom.",
-    "article_body_text_021": " [4] [22] [33] [35]",
-    "article_body_text_022": "Technology itself does not determine who benefits from increased productivity; the economic and institutional framework within which it operates determines how those benefits are distributed. Ownership structures, taxation, labour laws and public policies shape whether technological progress contributes to concentrated private wealth or shared prosperity. This brings the discussion beyond the economics of capitalism to the responsibility of democratic governance.",
-    "article_body_text_023": "If humanity possesses the technological capability to produce greater wealth with less human labour, why should the benefits of that advancement accumulate predominantly in the hands of a small minority rather than improve the quality of life of society as a whole?",
-    "article_body_text_024": " The answer requires an examination of the role, responsibilities and fundamental purpose of government. [7] [9] [33] [35]",
-    "article_body_text_025": "Government for Whom?",
-    "article_body_text_026": "Chapter 20, ",
-    "article_body_text_027": "Wealth Accumulation and Birth of Oligarchy",
-    "article_body_text_028": ", examined the extraordinary concentration of wealth in the hands of a small minority. The following infographic summarises Oxfam's findings on global wealth inequality, three of which are particularly relevant to understanding the role of government in shaping economic outcomes.",
-    "article_body_text_029": "Concentration of Wealth:",
-    "article_body_text_030": " The world's 12 richest billionaires own more wealth than the poorest half of humanity combined — approximately 4.1 billion people. [33]",
-    "article_body_text_031": "Untaxed Offshore Wealth:",
-    "article_body_text_032": " In 2024, the wealthiest 0.1% of the world's population held an estimated US$2.84 trillion in untaxed offshore wealth, exceeding the combined net wealth of the poorest half of humanity. [34]",
-    "article_body_text_033": "Private Wealth versus Public Wealth:",
-    "article_body_text_034": " Between 1980 and 2024, a period encompassing the rise of neoliberal economic policies championed by US President Ronald Reagan, approximately 90% of the additional wealth accumulated globally was private wealth, while only 10% was public wealth — encompassing public assets such as schools, hospitals and infrastructure. [35] [36]",
-    "article_body_text_035": "How could wealth have become concentrated on such an extraordinary scale without the policies, laws and regulatory frameworks established or permitted by governments?",
-    "article_body_text_036": "These findings bring us to a fundamental question:",
-    "article_body_text_037": "Whose interests is a democratically elected government meant to serve?",
-    "article_body_text_038": "To understand the purpose of government, let us revisit ",
-    "article_body_text_039": "Abraham Lincoln's Gettysburg Address of 1863",
-    "article_body_text_040": " and its enduring vision of government ",
-    "article_body_text_041": "of the people, by the people, for the people",
-    "article_body_text_042": ". [11]",
-    "article_body_text_043": "Concept of Government",
-    "article_body_text_044": "On 19 November 1863, Abraham Lincoln, the 16th President of the United States, delivered the Gettysburg Address at the dedication of a national cemetery in Gettysburg, Pennsylvania, during the American Civil War (1861-1865). ",
-    "article_body_text_045": "The ceremony was held to honour Union soldiers who had lost their lives in the battle at Gettysburg earlier that year",
-    "article_body_text_046": ". Lincoln used the occasion not merely to commemorate their sacrifice, but to explain the wider significance of the conflict for the survival of democratic government. [11] [27]",
-    "article_body_text_047": "Following Lincoln's election in 1860, ",
-    "article_body_text_048": "eleven Southern states seceded from the United States and formed the Confederacy. The preservation and expansion of slavery lay at the heart of the crisis that led to the Civil War",
-    "article_body_text_049": ". While the Union's initial objective was to preserve the United States, emancipation became an increasingly central purpose of the war. ",
-    "article_body_text_050": "On 1 January 1863, Lincoln issued the Emancipation Proclamation",
-    "article_body_text_051": ", declaring freedom for enslaved people in areas in rebellion against the United States, subject to its specified exemptions. ",
-    "article_body_text_052": "Slavery was subsequently abolished",
-    "article_body_text_053": " throughout the United States through the ratification of the ",
-    "article_body_text_054": "Thirteenth Amendment in December 1865",
-    "article_body_text_055": ", except as punishment for a crime following conviction. [27] [28] [29]",
-    "article_body_text_056": "Lincoln began his Gettysburg Address by referring to the founding of the United States 87 years earlier, in 1776. The reference was to the ",
-    "article_body_text_057": "Declaration of Independence, which proclaimed human equality, recognised fundamental rights and established the consent of the governed as the source of legitimate government",
-    "article_body_text_058": ". Yet slavery continued to exist in the newly established republic, creating a fundamental contradiction between the ideals articulated in the Declaration and the conditions under which many people lived. [11] [27] [30]",
-    "article_body_text_059": "In the Gettysburg Address, Lincoln presented the Civil War as a test of whether a nation founded on liberty and equality could endure. He called upon the living to continue the unfinished work of those who had died and envisioned a renewal of freedom. The speech concluded with a statement that has become one of the most enduring expressions of democratic government:",
-    "article_body_text_060": "\"Government of the people, by the people, for the people, shall not perish from the earth.\"",
-    "article_body_text_061": "— Abraham Lincoln, Gettysburg Address, 19 November 1863. [11]",
-    "article_body_text_062": "Government of the People, by the People, for the People",
-    "article_body_text_063": "The significance of Lincoln's statement lies in the three distinct but inseparable principles it expresses: ",
-    "article_body_text_064": "the source of governmental authority, the manner in which that authority is exercised, and the purpose for which government exists.",
-    "article_body_text_065": " Considered in the context of modern democratic governance, these principles can be understood as follows. [11] [12] [30]",
-    "article_body_text_066": "Of the People — The Source of Political Authority",
-    "article_body_text_067": "Government derives its legitimacy from the people. ",
-    "article_body_text_068": "Political authority does not belong inherently to a monarch, a hereditary ruling class, a political party, or any economically privileged section of society",
-    "article_body_text_069": ". Elected representatives exercise the authority entrusted to them by citizens and are accountable to those citizens. All citizens must enjoy equal political rights and equal protection under the law, irrespective of their wealth, caste, religion, race, gender or social position. The people are therefore not merely subjects governed by the state; they are the source of its democratic authority. [12] [30]",
-    "article_body_text_070": "By the People — The Exercise of Political Authority",
-    "article_body_text_071": "Democracy requires more than the opportunity to elect a government at periodic elections. It requires the continuing participation of citizens in public affairs through ",
-    "article_body_text_072": "freedom of speech and expression, peaceful assembly, independent journalism, public deliberation and democratic institutions",
-    "article_body_text_073": ". People must be able to question the government, influence public policy, participate in local decision-making, scrutinise the exercise of public power and peacefully replace their elected representatives. ",
-    "article_body_text_074": "The protection of dissent and the rights of minorities is as important as the expression of the majority's will",
-    "article_body_text_075": ". Democratic participation, therefore, should extend throughout the life of a government, rather than being confined to election day. [12]",
-    "article_body_text_076": "For the People — The Purpose of Political Authority",
-    "article_body_text_077": "The ultimate purpose of government is to serve the people whose authority it exercises. ",
-    "article_body_text_078": "Public policy should be directed towards securing fundamental rights, improving the quality of life and creating conditions in which every person can live with dignity",
-    "article_body_text_079": ". In the context of modern democratic governance, this includes access to food, housing, education, healthcare, social security and opportunities for productive employment. ",
-    "article_body_text_080": "The Universal Declaration of Human Rights, adopted in 1948, subsequently recognised both political freedoms and these wider social and economic rights",
-    "article_body_text_081": ". A government's performance must therefore be assessed not only through economic growth, but also through the extent to which ",
-    "article_body_text_082": "development translates into improved living conditions and opportunities for the people",
-    "article_body_text_083": ". [12]",
-    "article_body_text_084": "The Significance of Lincoln's Statement for Democratic Governance",
-    "article_body_text_085": "The historical importance of the Gettysburg Address is reinforced by the fact that the democratic ideal Lincoln expressed was not fully realised in the United States of 1863. Enslavement remained in existence, and political participation was denied or restricted for substantial sections of the population. The Fifteenth Amendment in 1870 prohibited denial of voting rights on the basis of race, the Nineteenth Amendment in 1920 prohibited denial on the basis of sex, and the Voting Rights Act of 1965 addressed discriminatory barriers that had continued to prevent many African Americans from voting. These developments illustrate the long struggle to extend the practical meaning of government of the people to those previously excluded from political power. [29] [31] [32]",
-    "article_body_text_086": "Taken together, Lincoln's three principles establish a coherent test of democratic government. ",
-    "article_body_text_087": "Of the people",
-    "article_body_text_088": " asks who possesses legitimate political authority; ",
-    "article_body_text_089": "by the people",
-    "article_body_text_090": " asks whether citizens can genuinely participate in its exercise; and ",
-    "article_body_text_091": "for the people",
-    "article_body_text_092": " asks whose interests its policies and institutions ultimately serve. An electoral mandate establishes the authority to govern, but that authority must remain accountable to the people and be exercised for their benefit. The three principles cannot be separated without diminishing the meaning of democracy. [11] [12] [30]",
-    "article_body_text_093": "Lincoln's address did not prescribe a particular economic model or programme of public services. Nevertheless, its democratic principles provide a foundation for the central question addressed in this book: how can political democracy be extended into the organisation of economic life so that the benefits of development reach the people whose collective efforts make that development possible? The concept of Democratic Socialism examines this relationship between political freedom, economic participation and social well-being. The following section explores ",
-    "article_body_text_094": "ZETO Planet",
-    "article_body_text_095": " as a proposed economic and constitutional framework through which these objectives could be pursued while placing the protection of nature at the centre of development. [9] [12] [13]",
-    "article_body_text_096": "Abraham Lincoln's vision of a ",
-    "article_body_text_097": "government of the people, by the people, and for the people",
-    "article_body_text_098": " raises a fundamental question for the future of democracy: can political democracy fulfil its purpose without extending democratic principles into economic life? If governments derive their authority from the people, economic development and technological advancement must also serve the people while protecting the natural systems that sustain life. ",
-    "article_body_text_099": "ZETO Planet",
-    "article_body_text_100": " explores how these principles can be translated into a comprehensive constitutional, economic and institutional framework for the future of humanity. [11] [13]"
-  },
-  "media": {
-    "article_body_image_001": {
-      "src": "assets/human-history.jpeg",
-      "alt": "history-of-homosapiens"
+  "sections": [
+    {
+      "order": 1,
+      "id": "b0bcb35e-0781-553b-9757-a82788c271a0",
+      "columns": 1,
+      "alignment": "left",
+      "type": "Page",
+      "category": "THE PROBLEM",
+      "variant": "hero",
+      "title1": {
+        "text": "We are creating more wealth.",
+        "fontSize": "clamp(43px,5.2vw,73px)",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": {
+        "text": "Who is it serving?",
+        "fontSize": "clamp(43px,5.2vw,73px)",
+        "color": "#278648",
+        "bold": true,
+        "italic": true
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Humanity has extraordinary productive power. Yet the rewards of progress, the security of basic needs and the benefits of automation remain unevenly distributed."
+        },
+        {
+          "type": "link",
+          "text": "Explore the argument ↓",
+          "href": "#read"
+        },
+        {
+          "type": "link",
+          "text": "Explore the proposed solution ↗",
+          "href": "solution.html"
+        }
+      ]
     },
-    "article_body_image_002": {
-      "src": "assets/productivity.jpeg",
-      "alt": "zeto-issue"
+    {
+      "order": 2,
+      "id": "f6dd5af0-a6a0-58b5-8cdc-26ff4eeef7c1",
+      "columns": 3,
+      "alignment": "left",
+      "type": "Card",
+      "category": "Key facts",
+      "variant": "facts",
+      "title1": null,
+      "title2": null,
+      "content": [
+        {
+          "type": "fact",
+          "number": "300,000",
+          "description": "Approximate years of <em>Homo sapiens</em> history"
+        },
+        {
+          "type": "fact",
+          "number": "1863",
+          "description": "Lincoln's Gettysburg Address"
+        },
+        {
+          "type": "fact",
+          "number": "One question",
+          "description": "Whose interests should government serve?"
+        }
+      ]
     },
-    "article_body_image_003": {
-      "src": "assets/oxfam-wealth.jpeg",
-      "alt": "zeto-oxfam"
+    {
+      "order": 3,
+      "id": "a028da1f-22ba-58c7-97a5-322564f9c485",
+      "columns": 1,
+      "alignment": "left",
+      "type": "Page",
+      "category": "Future of the World: Democratic Socialism",
+      "variant": "article",
+      "title1": {
+        "text": "Future of the World: Democratic Socialism",
+        "fontSize": "32px",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": null,
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "<strong>Where the mind is without fear and the head is held high;\nWhere knowledge is free;</strong>"
+        },
+        {
+          "type": "paragraph",
+          "text": "— <strong>Rabindranath Tagore</strong>, Gitanjali, Poem 35."
+        }
+      ],
+      "anchor": "future-democratic-socialism"
+    },
+    {
+      "order": 4,
+      "id": "2e61b154-dd2b-5ec9-96ac-b94e309b1cca",
+      "columns": 1,
+      "alignment": "left",
+      "type": "Page",
+      "category": "Capitalism",
+      "variant": "article",
+      "title1": {
+        "text": "Capitalism",
+        "fontSize": "30px",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": null,
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Capitalism occupies approximately 0.17% of the 300,000-year history of Homo Sapiens, if 1500 CE is taken as the approximate beginning of early modern commercial capitalism. The remaining 99.83% of human history preceded it. [1] [2] [3]"
+        },
+        {
+          "type": "quote",
+          "text": "Capitalism did not invent agriculture, trade, money, private property, banking, science, or technological innovation. These institutions and activities existed long before capitalism emerged as a distinct economic system. [2] [3]"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nevertheless, capitalism made substantial contributions to human development, particularly during the Industrial Revolution beginning in the eighteenth century. Private investment, mechanised production, industrial enterprises, competition, and expanding international markets accelerated productivity, manufacturing, transportation, and technological development. The unprecedented expansion of productive capacity over the past two centuries contributed to rising material living standards and the availability of goods and services on a scale previously unknown in human history. [3] [4] [5]"
+        },
+        {
+          "type": "quote",
+          "text": "<strong>However, the expansion of economic production did not automatically ensure that its benefits reached everyone</strong>."
+        },
+        {
+          "type": "paragraph",
+          "text": "Industrialisation was accompanied by dangerous working conditions, child labour, economic inequality, and recurring financial crises. The expansion of public education, health care, labour rights, pensions, social security, and other welfare measures resulted from political struggles, democratic reforms, organised labour movements, and government intervention. These developments demonstrated the importance of public institutions alongside economic production in improving human welfare. [6] [7]"
+        },
+        {
+          "type": "paragraph",
+          "text": "The twentieth century witnessed the emergence and expansion of different economic arrangements, including capitalist economies, socialist economies, and mixed economies combining private enterprise with public ownership, regulation, and social welfare. Democratic movements and labour organisations played significant roles in extending political participation, strengthening workers&#x27; rights, and establishing public services. Democratic socialism emerged as one of the political traditions advocating democratic governance, social ownership, economic equality, and the extension of democratic principles into economic life. [8] [9]"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "assets/human-history.jpeg",
+            "alt": "history-of-homosapiens"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "After 300,000 years of human history, humanity possesses productive capabilities, scientific knowledge, and technological resources unimaginable to earlier generations. <strong>Yet access to essential requirements such as food, housing, education, health care, and economic security remains unequal</strong>. The central question for the future is therefore not merely how much wealth humanity can produce, but how economic institutions and democratic governance can ensure that the benefits of human progress are shared across society. [1] [4] [10]"
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>The future of the world raises a fundamental question: Can democratic socialism combine the productive achievements of modern economic development with democratic participation, social ownership, economic security, and universal access to the necessities of life?</strong> This question forms the basis for examining democratic socialism as a possible direction for the next phase of human development. [9] [10]"
+        },
+        {
+          "type": "paragraph",
+          "text": "The contrast between technological advancement in the household and in the workplace reveals a fundamental question about the distribution of productivity gains. In a modern household, appliances such as refrigerators, ovens, washing machines and grinders have reduced the time and physical effort required for domestic work, creating opportunities for family life, leisure and personal development. However, the same principle has not been consistently extended to the workplace. Although automation has dramatically increased productive capacity over the past two centuries, workers have not necessarily received a proportionate share of these gains through increased income, accumulated wealth or reduced working hours. <strong>When productivity gains are predominantly captured by the owners of capital, technological advancement becomes a mechanism for accelerating wealth accumulation rather than expanding human freedom.</strong> [4] [22] [33] [35]"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "assets/productivity.jpeg",
+            "alt": "zeto-issue"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Technology itself does not determine who benefits from increased productivity; the economic and institutional framework within which it operates determines how those benefits are distributed. Ownership structures, taxation, labour laws and public policies shape whether technological progress contributes to concentrated private wealth or shared prosperity. This brings the discussion beyond the economics of capitalism to the responsibility of democratic governance."
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>If humanity possesses the technological capability to produce greater wealth with less human labour, why should the benefits of that advancement accumulate predominantly in the hands of a small minority rather than improve the quality of life of society as a whole?</strong> The answer requires an examination of the role, responsibilities and fundamental purpose of government. [7] [9] [33] [35]"
+        }
+      ],
+      "anchor": "capitalism"
+    },
+    {
+      "order": 5,
+      "id": "d48771e2-4c40-593f-b438-66d779663739",
+      "columns": 1,
+      "alignment": "left",
+      "type": "Page",
+      "category": "Government for Whom?",
+      "variant": "article",
+      "title1": {
+        "text": "Government for Whom?",
+        "fontSize": "30px",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": null,
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Chapter 20, <em>Wealth Accumulation and Birth of Oligarchy</em>, examined the extraordinary concentration of wealth in the hands of a small minority. The following infographic summarises Oxfam&#x27;s findings on global wealth inequality, three of which are particularly relevant to understanding the role of government in shaping economic outcomes."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "assets/oxfam-wealth.jpeg",
+            "alt": "zeto-oxfam"
+          }
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "<strong>Concentration of Wealth:</strong> The world&#x27;s 12 richest billionaires own more wealth than the poorest half of humanity combined — approximately 4.1 billion people. [33]",
+            "<strong>Untaxed Offshore Wealth:</strong> In 2024, the wealthiest 0.1% of the world&#x27;s population held an estimated US$2.84 trillion in untaxed offshore wealth, exceeding the combined net wealth of the poorest half of humanity. [34]",
+            "<strong>Private Wealth versus Public Wealth:</strong> Between 1980 and 2024, a period encompassing the rise of neoliberal economic policies championed by US President Ronald Reagan, approximately 90% of the additional wealth accumulated globally was private wealth, while only 10% was public wealth — encompassing public assets such as schools, hospitals and infrastructure. [35] [36]"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>How could wealth have become concentrated on such an extraordinary scale without the policies, laws and regulatory frameworks established or permitted by governments?</strong>"
+        },
+        {
+          "type": "paragraph",
+          "text": "These findings bring us to a fundamental question:"
+        },
+        {
+          "type": "quote",
+          "text": "<strong>Whose interests is a democratically elected government meant to serve?</strong>"
+        },
+        {
+          "type": "paragraph",
+          "text": "To understand the purpose of government, let us revisit <strong>Abraham Lincoln&#x27;s Gettysburg Address of 1863</strong> and its enduring vision of government <em>of the people, by the people, for the people</em>. [11]"
+        }
+      ],
+      "anchor": "government-for-whom"
+    },
+    {
+      "order": 6,
+      "id": "f39e5b98-bf80-5c6e-a3f4-edc399f6080c",
+      "columns": 1,
+      "alignment": "left",
+      "type": "Page",
+      "category": "Concept of Government",
+      "variant": "article",
+      "title1": {
+        "text": "Concept of Government",
+        "fontSize": "30px",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": null,
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "On 19 November 1863, Abraham Lincoln, the 16th President of the United States, delivered the Gettysburg Address at the dedication of a national cemetery in Gettysburg, Pennsylvania, during the American Civil War (1861-1865). <strong>The ceremony was held to honour Union soldiers who had lost their lives in the battle at Gettysburg earlier that year</strong>. Lincoln used the occasion not merely to commemorate their sacrifice, but to explain the wider significance of the conflict for the survival of democratic government. [11] [27]"
+        },
+        {
+          "type": "paragraph",
+          "text": "Following Lincoln&#x27;s election in 1860, <strong>eleven Southern states seceded from the United States and formed the Confederacy. The preservation and expansion of slavery lay at the heart of the crisis that led to the Civil War</strong>. While the Union&#x27;s initial objective was to preserve the United States, emancipation became an increasingly central purpose of the war. <strong>On 1 January 1863, Lincoln issued the Emancipation Proclamation</strong>, declaring freedom for enslaved people in areas in rebellion against the United States, subject to its specified exemptions. <strong>Slavery was subsequently abolished</strong> throughout the United States through the ratification of the <strong>Thirteenth Amendment in December 1865</strong>, except as punishment for a crime following conviction. [27] [28] [29]"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lincoln began his Gettysburg Address by referring to the founding of the United States 87 years earlier, in 1776. The reference was to the <strong>Declaration of Independence, which proclaimed human equality, recognised fundamental rights and established the consent of the governed as the source of legitimate government</strong>. Yet slavery continued to exist in the newly established republic, creating a fundamental contradiction between the ideals articulated in the Declaration and the conditions under which many people lived. [11] [27] [30]"
+        },
+        {
+          "type": "paragraph",
+          "text": "In the Gettysburg Address, Lincoln presented the Civil War as a test of whether a nation founded on liberty and equality could endure. He called upon the living to continue the unfinished work of those who had died and envisioned a renewal of freedom. The speech concluded with a statement that has become one of the most enduring expressions of democratic government:"
+        },
+        {
+          "type": "quote",
+          "text": "<strong>&quot;Government of the people, by the people, for the people, shall not perish from the earth.&quot;</strong>\n— Abraham Lincoln, Gettysburg Address, 19 November 1863. [11]"
+        },
+        {
+          "type": "heading",
+          "level": 5,
+          "anchor": "25-2-1-government-of-the-people-by-the-people-for-the-people",
+          "text": "Government of the People, by the People, for the People"
+        },
+        {
+          "type": "paragraph",
+          "text": "The significance of Lincoln&#x27;s statement lies in the three distinct but inseparable principles it expresses: <strong>the source of governmental authority, the manner in which that authority is exercised, and the purpose for which government exists.</strong> Considered in the context of modern democratic governance, these principles can be understood as follows. [11] [12] [30]"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "<strong>Of the People — The Source of Political Authority</strong><br>Government derives its legitimacy from the people. <strong>Political authority does not belong inherently to a monarch, a hereditary ruling class, a political party, or any economically privileged section of society</strong>. Elected representatives exercise the authority entrusted to them by citizens and are accountable to those citizens. All citizens must enjoy equal political rights and equal protection under the law, irrespective of their wealth, caste, religion, race, gender or social position. The people are therefore not merely subjects governed by the state; they are the source of its democratic authority. [12] [30]",
+            "<strong>By the People — The Exercise of Political Authority</strong><br>Democracy requires more than the opportunity to elect a government at periodic elections. It requires the continuing participation of citizens in public affairs through <strong>freedom of speech and expression, peaceful assembly, independent journalism, public deliberation and democratic institutions</strong>. People must be able to question the government, influence public policy, participate in local decision-making, scrutinise the exercise of public power and peacefully replace their elected representatives. <strong>The protection of dissent and the rights of minorities is as important as the expression of the majority&#x27;s will</strong>. Democratic participation, therefore, should extend throughout the life of a government, rather than being confined to election day. [12]",
+            "<strong>For the People — The Purpose of Political Authority</strong><br>The ultimate purpose of government is to serve the people whose authority it exercises. <strong>Public policy should be directed towards securing fundamental rights, improving the quality of life and creating conditions in which every person can live with dignity</strong>. In the context of modern democratic governance, this includes access to food, housing, education, healthcare, social security and opportunities for productive employment. <strong>The Universal Declaration of Human Rights, adopted in 1948, subsequently recognised both political freedoms and these wider social and economic rights</strong>. A government&#x27;s performance must therefore be assessed not only through economic growth, but also through the extent to which <strong>development translates into improved living conditions and opportunities for the people</strong>. [12]"
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 5,
+          "anchor": "25-2-2-the-significance-of-lincoln-s-statement-for-democratic-gov",
+          "text": "The Significance of Lincoln's Statement for Democratic Governance"
+        },
+        {
+          "type": "paragraph",
+          "text": "The historical importance of the Gettysburg Address is reinforced by the fact that the democratic ideal Lincoln expressed was not fully realised in the United States of 1863. Enslavement remained in existence, and political participation was denied or restricted for substantial sections of the population. The Fifteenth Amendment in 1870 prohibited denial of voting rights on the basis of race, the Nineteenth Amendment in 1920 prohibited denial on the basis of sex, and the Voting Rights Act of 1965 addressed discriminatory barriers that had continued to prevent many African Americans from voting. These developments illustrate the long struggle to extend the practical meaning of government of the people to those previously excluded from political power. [29] [31] [32]"
+        },
+        {
+          "type": "paragraph",
+          "text": "Taken together, Lincoln&#x27;s three principles establish a coherent test of democratic government. <strong>Of the people</strong> asks who possesses legitimate political authority; <strong>by the people</strong> asks whether citizens can genuinely participate in its exercise; and <strong>for the people</strong> asks whose interests its policies and institutions ultimately serve. An electoral mandate establishes the authority to govern, but that authority must remain accountable to the people and be exercised for their benefit. The three principles cannot be separated without diminishing the meaning of democracy. [11] [12] [30]"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lincoln&#x27;s address did not prescribe a particular economic model or programme of public services. Nevertheless, its democratic principles provide a foundation for the central question addressed in this book: how can political democracy be extended into the organisation of economic life so that the benefits of development reach the people whose collective efforts make that development possible? The concept of Democratic Socialism examines this relationship between political freedom, economic participation and social well-being. The following section explores <strong>ZETO Planet</strong> as a proposed economic and constitutional framework through which these objectives could be pursued while placing the protection of nature at the centre of development. [9] [12] [13]"
+        },
+        {
+          "type": "quote",
+          "text": "Abraham Lincoln&#x27;s vision of a <strong>government of the people, by the people, and for the people</strong> raises a fundamental question for the future of democracy: can political democracy fulfil its purpose without extending democratic principles into economic life? If governments derive their authority from the people, economic development and technological advancement must also serve the people while protecting the natural systems that sustain life. <strong>ZETO Planet</strong> explores how these principles can be translated into a comprehensive constitutional, economic and institutional framework for the future of humanity. [11] [13]"
+        },
+        {
+          "type": "link",
+          "text": "Explore the proposed solution ↗",
+          "href": "solution.html"
+        }
+      ],
+      "anchor": "concept-of-government"
+    },
+    {
+      "order": 7,
+      "id": "e878a1d7-73c2-5a75-8d27-4db3802f4175",
+      "columns": 1,
+      "alignment": "left",
+      "type": "Page",
+      "category": "References",
+      "variant": "references",
+      "title1": null,
+      "title2": null,
+      "content": [],
+      "anchor": "references"
     }
-  },
-  "links": {
-    "page_hero_link_001": {
-      "href": "#read"
-    },
-    "page_hero_link_002": {
-      "href": "origin.html"
-    },
-    "reading_section_link_001": {
-      "href": "#capitalism"
-    },
-    "reading_section_link_002": {
-      "href": "#government-for-whom"
-    },
-    "reading_section_link_003": {
-      "href": "#concept-of-government"
-    },
-    "reading_section_link_004": {
-      "href": "#references"
-    }
-  },
-  "attributes": {
-    "reading_section_attribute_001": {
-      "attribute": "aria-label",
-      "value": "References"
-    }
-  },
+  ],
   "references": [
     {
-      "id": "25.1",
-      "parts": [
-        {
-          "text": "[1]",
-          "style": "strong"
-        },
-        {
-          "text": "Smithsonian Institution, Human Origins Program, \"Homo sapiens\"",
-          "href": "https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens"
-        },
-        {
-          "text": " — Dates the emergence of "
-        },
-        {
-          "text": "Homo sapiens",
-          "style": "em"
-        },
-        {
-          "text": " in Africa to approximately 300,000 years ago and outlines early subsistence and human adaptations."
-        }
-      ]
+      "id": "a3a66702-aa29-55bc-9014-1132741def40",
+      "number": "[1]",
+      "bold": true,
+      "italic": false,
+      "citation": "<a href=\"https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens\">Smithsonian Institution, Human Origins Program, &quot;Homo sapiens&quot;</a> — Dates the emergence of <em>Homo sapiens</em> in Africa to approximately 300,000 years ago and outlines early subsistence and human adaptations.",
+      "hyperlinkText": "Smithsonian Institution, Human Origins Program, \"Homo sapiens\"",
+      "hyperlink": "https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens",
+      "remarks": ""
     },
     {
-      "id": "25.2",
-      "parts": [
-        {
-          "text": "[2]",
-          "style": "strong"
-        },
-        {
-          "text": "The Oxford Handbook of Capitalism",
-          "style": "em",
-          "href": "https://academic.oup.com/edited-volume/38626/chapter-abstract/335247165"
-        },
-        {
-          "text": ", \"The Modern Capitalist World Economy: A Historical Overview\"",
-          "href": "https://academic.oup.com/edited-volume/38626/chapter-abstract/335247165"
-        },
-        {
-          "text": " — Places the development of the modern capitalist world economy across the sixteenth to eighteenth centuries. The use of 1500 CE in the text is an illustrative starting date, not a universally agreed birth year. The 0.17% figure is approximate: 526 years from 1500 to 2026 divided by 300,000 years is about 0.175% (approximately 0.18% rounded to two decimal places)."
-        }
-      ]
+      "id": "14bfee65-a987-55d6-a500-bdee7c226405",
+      "number": "[2]",
+      "bold": true,
+      "italic": false,
+      "citation": "<a href=\"https://academic.oup.com/edited-volume/38626/chapter-abstract/335247165\"><em>The Oxford Handbook of Capitalism</em></a><a href=\"https://academic.oup.com/edited-volume/38626/chapter-abstract/335247165\">, &quot;The Modern Capitalist World Economy: A Historical Overview&quot;</a> — Places the development of the modern capitalist world economy across the sixteenth to eighteenth centuries. The use of 1500 CE in the text is an illustrative starting date, not a universally agreed birth year. The 0.17% figure is approximate: 526 years from 1500 to 2026 divided by 300,000 years is about 0.175% (approximately 0.18% rounded to two decimal places).",
+      "hyperlinkText": "The Oxford Handbook of Capitalism",
+      "hyperlink": "https://academic.oup.com/edited-volume/38626/chapter-abstract/335247165",
+      "remarks": ""
     },
     {
-      "id": "25.3",
-      "parts": [
-        {
-          "text": "[3]",
-          "style": "strong"
-        },
-        {
-          "text": "Encyclopaedia Britannica",
-          "style": "em",
-          "href": "https://www.britannica.com/money/capitalism"
-        },
-        {
-          "text": ", \"Capitalism\"",
-          "href": "https://www.britannica.com/money/capitalism"
-        },
-        {
-          "text": " — Reviews the evolution of capitalism, its antecedents in earlier societies, and the relationship of capital accumulation and industrialisation; the emergence of capitalism did not imply the invention of pre-existing economic practices."
-        }
-      ]
+      "id": "9feecc52-3858-595a-942d-3183d678b769",
+      "number": "[3]",
+      "bold": true,
+      "italic": false,
+      "citation": "<a href=\"https://www.britannica.com/money/capitalism\"><em>Encyclopaedia Britannica</em></a><a href=\"https://www.britannica.com/money/capitalism\">, &quot;Capitalism&quot;</a> — Reviews the evolution of capitalism, its antecedents in earlier societies, and the relationship of capital accumulation and industrialisation; the emergence of capitalism did not imply the invention of pre-existing economic practices.",
+      "hyperlinkText": "Encyclopaedia Britannica",
+      "hyperlink": "https://www.britannica.com/money/capitalism",
+      "remarks": ""
     },
     {
-      "id": "25.4",
-      "parts": [
-        {
-          "text": "[4]",
-          "style": "strong"
-        },
-        {
-          "text": "OECD, ",
-          "href": "https://www.oecd.org/en/publications/how-was-life-volume-ii_3d96efc5-en.html"
-        },
-        {
-          "text": "How Was Life? Volume II: New Perspectives on Well-being and Global Inequality since 1820",
-          "style": "em",
-          "href": "https://www.oecd.org/en/publications/how-was-life-volume-ii_3d96efc5-en.html"
-        },
-        {
-          "text": " (2021)",
-          "href": "https://www.oecd.org/en/publications/how-was-life-volume-ii_3d96efc5-en.html"
-        },
-        {
-          "text": " — Documents long-run changes in economic output and material living standards since the Industrial Revolution, while distinguishing growth from its distribution across societies."
-        }
-      ]
+      "id": "2ecb29c1-4ccd-5ee6-8512-11550cc4ade3",
+      "number": "[4]",
+      "bold": true,
+      "italic": false,
+      "citation": "<a href=\"https://www.oecd.org/en/publications/how-was-life-volume-ii_3d96efc5-en.html\">OECD, </a><a href=\"https://www.oecd.org/en/publications/how-was-life-volume-ii_3d96efc5-en.html\"><em>How Was Life? Volume II: New Perspectives on Well-being and Global Inequality since 1820</em></a><a href=\"https://www.oecd.org/en/publications/how-was-life-volume-ii_3d96efc5-en.html\"> (2021)</a> — Documents long-run changes in economic output and material living standards since the Industrial Revolution, while distinguishing growth from its distribution across societies.",
+      "hyperlinkText": "OECD, ",
+      "hyperlink": "https://www.oecd.org/en/publications/how-was-life-volume-ii_3d96efc5-en.html",
+      "remarks": ""
     },
     {
-      "id": "25.5",
-      "parts": [
-        {
-          "text": "[5]",
-          "style": "strong"
-        },
-        {
-          "text": "Our World in Data, \"Economic Growth\"",
-          "href": "https://ourworldindata.org/economic-growth"
-        },
-        {
-          "text": " — Explains historical changes in production, technology and living standards, and why economic growth is an important but incomplete dimension of human development."
-        }
-      ]
+      "id": "65d8c92f-457e-51ee-9f31-48f7e0f84562",
+      "number": "[5]",
+      "bold": true,
+      "italic": false,
+      "citation": "<a href=\"https://ourworldindata.org/economic-growth\">Our World in Data, &quot;Economic Growth&quot;</a> — Explains historical changes in production, technology and living standards, and why economic growth is an important but incomplete dimension of human development.",
+      "hyperlinkText": "Our World in Data, \"Economic Growth\"",
+      "hyperlink": "https://ourworldindata.org/economic-growth",
+      "remarks": ""
     },
     {
-      "id": "25.6",
-      "parts": [
-        {
-          "text": "[6]",
-          "style": "strong"
-        },
-        {
-          "text": "UK National Archives, \"1833 Factory Act\"",
-          "href": "https://www.nationalarchives.gov.uk/education/resources/1833-factory-act/"
-        },
-        {
-          "text": " — Primary-source educational material on harsh industrial working conditions, child labour and subsequent statutory protection."
-        }
-      ]
+      "id": "1a34648e-51ca-51c5-9e26-1cb61713723f",
+      "number": "[6]",
+      "bold": true,
+      "italic": false,
+      "citation": "<a href=\"https://www.nationalarchives.gov.uk/education/resources/1833-factory-act/\">UK National Archives, &quot;1833 Factory Act&quot;</a> — Primary-source educational material on harsh industrial working conditions, child labour and subsequent statutory protection.",
+      "hyperlinkText": "UK National Archives, \"1833 Factory Act\"",
+      "hyperlink": "https://www.nationalarchives.gov.uk/education/resources/1833-factory-act/",
+      "remarks": ""
     },
     {
-      "id": "25.7",
-      "parts": [
-        {
-          "text": "[7]",
-          "style": "strong"
-        },
-        {
-          "text": "International Labour Organization, \"History of the ILO\"",
-          "href": "https://www.ilo.org/about-ilo/history-ilo"
-        },
-        {
-          "text": " — Documents organised international action on working conditions, social justice and labour protection alongside national reform and labour movements."
-        }
-      ]
+      "id": "3eb7b88c-0675-5f9d-978f-80b6f6dd8528",
+      "number": "[7]",
+      "bold": true,
+      "italic": false,
+      "citation": "<a href=\"https://www.ilo.org/about-ilo/history-ilo\">International Labour Organization, &quot;History of the ILO&quot;</a> — Documents organised international action on working conditions, social justice and labour protection alongside national reform and labour movements.",
+      "hyperlinkText": "International Labour Organization, \"History of the ILO\"",
+      "hyperlink": "https://www.ilo.org/about-ilo/history-ilo",
+      "remarks": ""
     },
     {
-      "id": "25.8",
-      "parts": [
-        {
-          "text": "[8]",
-          "style": "strong"
-        },
-        {
-          "text": "OpenStax, ",
-          "href": "https://openstax.org/books/introduction-business-2e/pages/1-3-how-business-and-economics-work"
-        },
-        {
-          "text": "Introduction to Business 2e",
-          "style": "em",
-          "href": "https://openstax.org/books/introduction-business-2e/pages/1-3-how-business-and-economics-work"
-        },
-        {
-          "text": ", \"How Business and Economics Work\"",
-          "href": "https://openstax.org/books/introduction-business-2e/pages/1-3-how-business-and-economics-work"
-        },
-        {
-          "text": " — Explains capitalist, socialist and mixed economic arrangements and the differing roles of private enterprise, state institutions and public policy."
-        }
-      ]
+      "id": "93bf3aa2-5b3f-51cd-a527-58ca4158fb22",
+      "number": "[8]",
+      "bold": true,
+      "italic": false,
+      "citation": "<a href=\"https://openstax.org/books/introduction-business-2e/pages/1-3-how-business-and-economics-work\">OpenStax, </a><a href=\"https://openstax.org/books/introduction-business-2e/pages/1-3-how-business-and-economics-work\"><em>Introduction to Business 2e</em></a><a href=\"https://openstax.org/books/introduction-business-2e/pages/1-3-how-business-and-economics-work\">, &quot;How Business and Economics Work&quot;</a> — Explains capitalist, socialist and mixed economic arrangements and the differing roles of private enterprise, state institutions and public policy.",
+      "hyperlinkText": "OpenStax, ",
+      "hyperlink": "https://openstax.org/books/introduction-business-2e/pages/1-3-how-business-and-economics-work",
+      "remarks": ""
     },
     {
-      "id": "25.9",
-      "parts": [
-        {
-          "text": "[9]",
-          "style": "strong"
-        },
-        {
-          "text": "Stanford Encyclopedia of Philosophy, \"Socialism\"",
-          "href": "https://plato.stanford.edu/entries/socialism/"
-        },
-        {
-          "text": " — Defines socialist commitments concerning social or democratic control of productive assets and examines democratic socialism, economic equality and the extension of democratic participation into economic life."
-        }
-      ]
+      "id": "605a4aae-b8e8-5ef1-a796-c6fa397ae338",
+      "number": "[9]",
+      "bold": true,
+      "italic": false,
+      "citation": "<a href=\"https://plato.stanford.edu/entries/socialism/\">Stanford Encyclopedia of Philosophy, &quot;Socialism&quot;</a> — Defines socialist commitments concerning social or democratic control of productive assets and examines democratic socialism, economic equality and the extension of democratic participation into economic life.",
+      "hyperlinkText": "Stanford Encyclopedia of Philosophy, \"Socialism\"",
+      "hyperlink": "https://plato.stanford.edu/entries/socialism/",
+      "remarks": ""
     },
     {
-      "id": "25.10",
-      "parts": [
-        {
-          "text": "[10]",
-          "style": "strong"
-        },
-        {
-          "text": "United Nations, ",
-          "href": "https://desapublications.un.org/publications/sustainable-development-goals-report-2025"
-        },
-        {
-          "text": "The Sustainable Development Goals Report 2025",
-          "style": "em",
-          "href": "https://desapublications.un.org/publications/sustainable-development-goals-report-2025"
-        },
-        {
-          "text": " — Documents continuing global shortfalls in food security, poverty reduction, housing, health and essential services despite substantial long-run human development."
-        }
-      ]
+      "id": "94bc2bb4-c003-59ef-ae2a-71d4e5768737",
+      "number": "[10]",
+      "bold": true,
+      "italic": false,
+      "citation": "<a href=\"https://desapublications.un.org/publications/sustainable-development-goals-report-2025\">United Nations, </a><a href=\"https://desapublications.un.org/publications/sustainable-development-goals-report-2025\"><em>The Sustainable Development Goals Report 2025</em></a> — Documents continuing global shortfalls in food security, poverty reduction, housing, health and essential services despite substantial long-run human development.",
+      "hyperlinkText": "United Nations, ",
+      "hyperlink": "https://desapublications.un.org/publications/sustainable-development-goals-report-2025",
+      "remarks": ""
     },
     {
-      "id": "25.11",
-      "parts": [
-        {
-          "text": "[11]",
-          "style": "strong"
-        },
-        {
-          "text": "Library of Congress, \"Gettysburg Address\"",
-          "href": "https://www.loc.gov/exhibits/gettysburg-address/ext/trans-nicolay-inscribed.html"
-        },
-        {
-          "text": " — Primary-source text of Abraham Lincoln's 19 November 1863 speech, including the phrase \"government of the people, by the people, for the people.\" The chapter's three explanatory bullets are authorial interpretations of the phrase, not statements Lincoln made individually."
-        }
-      ]
+      "id": "b065da07-a167-50bc-8466-8069288eafe2",
+      "number": "[11]",
+      "bold": true,
+      "italic": false,
+      "citation": "<a href=\"https://www.loc.gov/exhibits/gettysburg-address/ext/trans-nicolay-inscribed.html\">Library of Congress, &quot;Gettysburg Address&quot;</a> — Primary-source text of Abraham Lincoln&#x27;s 19 November 1863 speech, including the phrase &quot;government of the people, by the people, for the people.&quot; The chapter&#x27;s three explanatory bullets are authorial interpretations of the phrase, not statements Lincoln made individually.",
+      "hyperlinkText": "Library of Congress, \"Gettysburg Address\"",
+      "hyperlink": "https://www.loc.gov/exhibits/gettysburg-address/ext/trans-nicolay-inscribed.html",
+      "remarks": ""
     },
     {
-      "id": "25.12",
-      "parts": [
-        {
-          "text": "[12]",
-          "style": "strong"
-        },
-        {
-          "text": "United Nations, ",
-          "href": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
-        },
-        {
-          "text": "Universal Declaration of Human Rights",
-          "style": "em",
-          "href": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
-        },
-        {
-          "text": " (1948)",
-          "href": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
-        },
-        {
-          "text": " — Articles 19-21 cover expression, peaceful assembly, participation and genuine elections; Articles 22 and 25 address social security and an adequate standard of living, including food, housing, medical care and necessary social services. These provisions support the chapter's explanation of government's public responsibilities."
-        }
-      ]
+      "id": "753e6bf1-1c25-5308-9af2-2216373ce77e",
+      "number": "[12]",
+      "bold": true,
+      "italic": false,
+      "citation": "<a href=\"https://www.un.org/en/about-us/universal-declaration-of-human-rights\">United Nations, </a><a href=\"https://www.un.org/en/about-us/universal-declaration-of-human-rights\"><em>Universal Declaration of Human Rights</em></a><a href=\"https://www.un.org/en/about-us/universal-declaration-of-human-rights\"> (1948)</a> — Articles 19-21 cover expression, peaceful assembly, participation and genuine elections; Articles 22 and 25 address social security and an adequate standard of living, including food, housing, medical care and necessary social services. These provisions support the chapter&#x27;s explanation of government&#x27;s public responsibilities.",
+      "hyperlinkText": "United Nations, ",
+      "hyperlink": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+      "remarks": ""
     },
     {
-      "id": "25.13",
-      "parts": [
-        {
-          "text": "[13]",
-          "style": "strong"
-        },
-        {
-          "text": " Hamid, araf Karsh (2026), "
-        },
-        {
-          "text": "ZETO Planet Model 3.3:  A 50-Year Economic Constitution, Rule Book, and Institutional Framework",
-          "style": "em"
-        },
-        {
-          "text": ". Unpublished model manuscript, particularly Sections A-C, Parts II-VI and VIII, and Articles I-XX. Associated figure: "
-        },
-        {
-          "text": "ZETO Planet - The Origin",
-          "style": "em"
-        },
-        {
-          "text": ". Source for the proposed ZETO mechanisms."
-        }
-      ]
+      "id": "037826c7-09f3-5359-96f8-237498a57255",
+      "number": "[13]",
+      "bold": true,
+      "italic": false,
+      "citation": " Hamid, araf Karsh (2026), <em>ZETO Planet Model 3.3:  A 50-Year Economic Constitution, Rule Book, and Institutional Framework</em>. Unpublished model manuscript, particularly Sections A-C, Parts II-VI and VIII, and Articles I-XX. Associated figure: <em>ZETO Planet - The Origin</em>. Source for the proposed ZETO mechanisms.",
+      "hyperlinkText": "",
+      "hyperlink": "",
+      "remarks": ""
     },
     {
-      "id": "25.14",
-      "parts": [
-        {
-          "text": "[14]",
-          "style": "strong"
-        },
-        {
-          "text": " Hamid, araf Karsh (2026), "
-        },
-        {
-          "text": "ZETO Constitution",
-          "style": "em"
-        },
-        {
-          "text": ", Version 04. Companion manuscript — The Preamble, fundamental freedoms, 20 constitutional Articles, Structural Risk Book, Automation Rule Book and democratic constitutional renewal."
-        }
-      ]
+      "id": "5e6e3cc5-d11d-54b4-9103-116f6c7bcc82",
+      "number": "[14]",
+      "bold": true,
+      "italic": false,
+      "citation": " Hamid, araf Karsh (2026), <em>ZETO Constitution</em>, Version 04. Companion manuscript — The Preamble, fundamental freedoms, 20 constitutional Articles, Structural Risk Book, Automation Rule Book and democratic constitutional renewal.",
+      "hyperlinkText": "",
+      "hyperlink": "",
+      "remarks": ""
     },
     {
-      "id": "25.15",
-      "parts": [
-        {
-          "text": "[15]",
-          "style": "strong"
-        },
-        {
-          "text": " Hamid, araf Karsh (2026), "
-        },
-        {
-          "text": "ZETO Prosperity Index (ZPI)",
-          "style": "em"
-        },
-        {
-          "text": ", Version 01. Companion manuscript — The proposed three-dimensional measurement framework, weights, indicator groups, constitutional prosperity test and reporting periods."
-        }
-      ]
+      "id": "1f3cb8e5-dabb-5c14-8f7b-19cb1fb72c77",
+      "number": "[15]",
+      "bold": true,
+      "italic": false,
+      "citation": " Hamid, araf Karsh (2026), <em>ZETO Prosperity Index (ZPI)</em>, Version 01. Companion manuscript — The proposed three-dimensional measurement framework, weights, indicator groups, constitutional prosperity test and reporting periods.",
+      "hyperlinkText": "",
+      "hyperlink": "",
+      "remarks": ""
     },
     {
-      "id": "25.16",
-      "parts": [
-        {
-          "text": "[16]",
-          "style": "strong"
-        },
-        {
-          "text": " Hamid, araf Karsh (2026), "
-        },
-        {
-          "text": "ZETO AI (ZAI)",
-          "style": "em"
-        },
-        {
-          "text": ", Version 01. Companion manuscript — The proposed intelligence capability, institutional accountability, predictive analysis, human oversight and constitutional safeguards."
-        }
-      ]
+      "id": "bbd02956-f1eb-5679-a633-07d92e3bd343",
+      "number": "[16]",
+      "bold": true,
+      "italic": false,
+      "citation": " Hamid, araf Karsh (2026), <em>ZETO AI (ZAI)</em>, Version 01. Companion manuscript — The proposed intelligence capability, institutional accountability, predictive analysis, human oversight and constitutional safeguards.",
+      "hyperlinkText": "",
+      "hyperlink": "",
+      "remarks": ""
     },
     {
-      "id": "25.17",
-      "parts": [
-        {
-          "text": "[17]",
-          "style": "strong"
-        },
-        {
-          "text": " Hamid, araf Karsh (2026), "
-        },
-        {
-          "text": "ZETO Planet - The Origin",
-          "style": "em"
-        },
-        {
-          "text": ", Version 01. Companion manuscript — Intellectual influences, including Karl Marx, John Maynard Keynes, Elinor Ostrom, Amartya Sen, Herman Daly and Kate Raworth, and ZETO's relationship to democratic socialism."
-        }
-      ]
+      "id": "836243f2-2bd9-5882-a298-449701587a87",
+      "number": "[17]",
+      "bold": true,
+      "italic": false,
+      "citation": " Hamid, araf Karsh (2026), <em>ZETO Planet - The Origin</em>, Version 01. Companion manuscript — Intellectual influences, including Karl Marx, John Maynard Keynes, Elinor Ostrom, Amartya Sen, Herman Daly and Kate Raworth, and ZETO&#x27;s relationship to democratic socialism.",
+      "hyperlinkText": "",
+      "hyperlink": "",
+      "remarks": ""
     },
     {
-      "id": "25.18",
-      "parts": [
-        {
-          "text": "[18]",
-          "style": "strong"
-        },
-        {
-          "text": " Daly, Herman E. (1992), "
-        },
-        {
-          "text": "Allocation, distribution, and scale: towards an economics that is efficient, just, and sustainable",
-          "href": "https://doi.org/10.1016/0921-8009(92"
-        },
-        {
-          "text": "90024-M), "
-        },
-        {
-          "text": "Ecological Economics",
-          "style": "em"
-        },
-        {
-          "text": ", 6(3), 185-193 — Sustainable ecological scale, fair distribution and efficient allocation."
-        }
-      ]
+      "id": "6eaee5fa-f441-5d91-8a03-c252453c62ba",
+      "number": "[18]",
+      "bold": true,
+      "italic": false,
+      "citation": " Daly, Herman E. (1992), <a href=\"https://doi.org/10.1016/0921-8009(92\">Allocation, distribution, and scale: towards an economics that is efficient, just, and sustainable</a>90024-M), <em>Ecological Economics</em>, 6(3), 185-193 — Sustainable ecological scale, fair distribution and efficient allocation.",
+      "hyperlinkText": "Allocation, distribution, and scale: towards an economics that is efficient, just, and sustainable",
+      "hyperlink": "https://doi.org/10.1016/0921-8009(92",
+      "remarks": ""
     },
     {
-      "id": "25.19",
-      "parts": [
-        {
-          "text": "[19]",
-          "style": "strong"
-        },
-        {
-          "text": " Raworth, Kate (2012), "
-        },
-        {
-          "text": "A Safe and Just Space for Humanity: Can We Live Within the Doughnut?",
-          "style": "em",
-          "href": "https://policy-practice.oxfam.org/resources/a-safe-and-just-space-for-humanity-can-we-live-within-the-doughnut-210490/"
-        },
-        {
-          "text": ", Oxfam Discussion Paper — The relationship between social needs and ecological boundaries."
-        }
-      ]
+      "id": "7be509c5-a139-5f69-a60f-241484dd5c91",
+      "number": "[19]",
+      "bold": true,
+      "italic": false,
+      "citation": " Raworth, Kate (2012), <a href=\"https://policy-practice.oxfam.org/resources/a-safe-and-just-space-for-humanity-can-we-live-within-the-doughnut-210490/\"><em>A Safe and Just Space for Humanity: Can We Live Within the Doughnut?</em></a>, Oxfam Discussion Paper — The relationship between social needs and ecological boundaries.",
+      "hyperlinkText": "A Safe and Just Space for Humanity: Can We Live Within the Doughnut?",
+      "hyperlink": "https://policy-practice.oxfam.org/resources/a-safe-and-just-space-for-humanity-can-we-live-within-the-doughnut-210490/",
+      "remarks": ""
     },
     {
-      "id": "25.20",
-      "parts": [
-        {
-          "text": "[20]",
-          "style": "strong"
-        },
-        {
-          "text": " Drèze, Jean and Amartya Sen (2002), "
-        },
-        {
-          "text": "India: Development and Participation",
-          "style": "em",
-          "href": "https://academic.oup.com/book/6815"
-        },
-        {
-          "text": ", Oxford University Press — Social opportunities, public action and democratic participation."
-        }
-      ]
+      "id": "18c079c9-c1f2-58cd-a816-c6db56685b1d",
+      "number": "[20]",
+      "bold": true,
+      "italic": false,
+      "citation": " Drèze, Jean and Amartya Sen (2002), <a href=\"https://academic.oup.com/book/6815\"><em>India: Development and Participation</em></a>, Oxford University Press — Social opportunities, public action and democratic participation.",
+      "hyperlinkText": "India: Development and Participation",
+      "hyperlink": "https://academic.oup.com/book/6815",
+      "remarks": ""
     },
     {
-      "id": "25.21",
-      "parts": [
-        {
-          "text": "[21]",
-          "style": "strong"
-        },
-        {
-          "text": " Ostrom, Elinor (1990), "
-        },
-        {
-          "text": "Governing the Commons: The Evolution of Institutions for Collective Action",
-          "style": "em",
-          "href": "https://doi.org/10.1017/CBO9780511807763"
-        },
-        {
-          "text": ", Cambridge University Press — Collective governance and institutional arrangements for shared resources."
-        }
-      ]
+      "id": "dcd2effc-1659-5114-9f09-25c6d5649bcd",
+      "number": "[21]",
+      "bold": true,
+      "italic": false,
+      "citation": " Ostrom, Elinor (1990), <a href=\"https://doi.org/10.1017/CBO9780511807763\"><em>Governing the Commons: The Evolution of Institutions for Collective Action</em></a>, Cambridge University Press — Collective governance and institutional arrangements for shared resources.",
+      "hyperlinkText": "Governing the Commons: The Evolution of Institutions for Collective Action",
+      "hyperlink": "https://doi.org/10.1017/CBO9780511807763",
+      "remarks": ""
     },
     {
-      "id": "25.22",
-      "parts": [
-        {
-          "text": "[22]",
-          "style": "strong"
-        },
-        {
-          "text": " Keynes, John Maynard (1930), "
-        },
-        {
-          "text": "Economic Possibilities for our Grandchildren",
-          "style": "em",
-          "href": "https://www.econ.yale.edu/smith/econ116a/keynes1.pdf"
-        },
-        {
-          "text": " — Technological abundance and the prospect of shorter working hours."
-        }
-      ]
+      "id": "ec577a18-b4d9-5380-8ab0-3880fe905089",
+      "number": "[22]",
+      "bold": true,
+      "italic": false,
+      "citation": " Keynes, John Maynard (1930), <a href=\"https://www.econ.yale.edu/smith/econ116a/keynes1.pdf\"><em>Economic Possibilities for our Grandchildren</em></a> — Technological abundance and the prospect of shorter working hours.",
+      "hyperlinkText": "Economic Possibilities for our Grandchildren",
+      "hyperlink": "https://www.econ.yale.edu/smith/econ116a/keynes1.pdf",
+      "remarks": ""
     },
     {
-      "id": "25.23",
-      "parts": [
-        {
-          "text": "[23]",
-          "style": "strong"
-        },
-        {
-          "text": " United Nations Development Programme (1990), "
-        },
-        {
-          "text": "Human Development Report 1990: Concept and Measurement of Human Development",
-          "style": "em",
-          "href": "https://hdr.undp.org/content/human-development-report-1990"
-        },
-        {
-          "text": " — Development assessed through human capabilities and opportunities rather than economic output alone."
-        }
-      ]
+      "id": "d4efeab2-0f6b-528e-b913-3d7f45380943",
+      "number": "[23]",
+      "bold": true,
+      "italic": false,
+      "citation": " United Nations Development Programme (1990), <a href=\"https://hdr.undp.org/content/human-development-report-1990\"><em>Human Development Report 1990: Concept and Measurement of Human Development</em></a> — Development assessed through human capabilities and opportunities rather than economic output alone.",
+      "hyperlinkText": "Human Development Report 1990: Concept and Measurement of Human Development",
+      "hyperlink": "https://hdr.undp.org/content/human-development-report-1990",
+      "remarks": ""
     },
     {
-      "id": "25.24",
-      "parts": [
-        {
-          "text": "[24]",
-          "style": "strong"
-        },
-        {
-          "text": " Stiglitz, Joseph E., Amartya Sen and Jean-Paul Fitoussi (2009), "
-        },
-        {
-          "text": "Report by the Commission on the Measurement of Economic Performance and Social Progress",
-          "style": "em",
-          "href": "https://www.cbs.nl/-/media/imported/documents/2011/36/stiglitzsenfitoussireport_2009.pdf?sc_lang=en-gb"
-        },
-        {
-          "text": " — A wider framework for assessing well-being and sustainability."
-        }
-      ]
+      "id": "84b4cf9d-737c-5f1b-96c5-befbf48d4d70",
+      "number": "[24]",
+      "bold": true,
+      "italic": false,
+      "citation": " Stiglitz, Joseph E., Amartya Sen and Jean-Paul Fitoussi (2009), <a href=\"https://www.cbs.nl/-/media/imported/documents/2011/36/stiglitzsenfitoussireport_2009.pdf?sc_lang=en-gb\"><em>Report by the Commission on the Measurement of Economic Performance and Social Progress</em></a> — A wider framework for assessing well-being and sustainability.",
+      "hyperlinkText": "Report by the Commission on the Measurement of Economic Performance and Social Progress",
+      "hyperlink": "https://www.cbs.nl/-/media/imported/documents/2011/36/stiglitzsenfitoussireport_2009.pdf?sc_lang=en-gb",
+      "remarks": ""
     },
     {
-      "id": "25.25",
-      "parts": [
-        {
-          "text": "[25]",
-          "style": "strong"
-        },
-        {
-          "text": " UNESCO (2021), "
-        },
-        {
-          "text": "Recommendation on the Ethics of Artificial Intelligence",
-          "style": "em",
-          "href": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence"
-        },
-        {
-          "text": " — Human rights, oversight, environmental responsibility and accountability in AI systems."
-        }
-      ]
+      "id": "d0f0ee6a-e575-540b-a1c9-6ea8c9fd8852",
+      "number": "[25]",
+      "bold": true,
+      "italic": false,
+      "citation": " UNESCO (2021), <a href=\"https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence\"><em>Recommendation on the Ethics of Artificial Intelligence</em></a> — Human rights, oversight, environmental responsibility and accountability in AI systems.",
+      "hyperlinkText": "Recommendation on the Ethics of Artificial Intelligence",
+      "hyperlink": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",
+      "remarks": ""
     },
     {
-      "id": "25.26",
-      "parts": [
-        {
-          "text": "[26]",
-          "style": "strong"
-        },
-        {
-          "text": " National Institute of Standards and Technology (2023), "
-        },
-        {
-          "text": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
-          "style": "em",
-          "href": "https://doi.org/10.6028/NIST.AI.100-1"
-        },
-        {
-          "text": " — Governance, identification, measurement and management of artificial-intelligence risks."
-        }
-      ]
+      "id": "3be4eb06-aa82-59ab-be57-420d5787f15f",
+      "number": "[26]",
+      "bold": true,
+      "italic": false,
+      "citation": " National Institute of Standards and Technology (2023), <a href=\"https://doi.org/10.6028/NIST.AI.100-1\"><em>Artificial Intelligence Risk Management Framework (AI RMF 1.0)</em></a> — Governance, identification, measurement and management of artificial-intelligence risks.",
+      "hyperlinkText": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+      "hyperlink": "https://doi.org/10.6028/NIST.AI.100-1",
+      "remarks": ""
     },
     {
-      "id": "25.27",
-      "parts": [
-        {
-          "text": "[27]",
-          "style": "strong"
-        },
-        {
-          "text": " US National Park Service, "
-        },
-        {
-          "text": "Lincoln at Gettysburg",
-          "style": "em",
-          "href": "https://home.nps.gov/gett/learn/education/a-nation-at-war-traveling-trunk-table-6-lincoln-at-gettysburg.htm"
-        },
-        {
-          "text": " and "
-        },
-        {
-          "text": "Slavery as a Cause of the Civil War",
-          "style": "em",
-          "href": "https://www.nps.gov/liho/learn/historyculture/slavery-cause-civil-war.htm"
-        },
-        {
-          "text": " — Historical context of the Gettysburg Address, the secession of Southern states, slavery and the American Civil War."
-        }
-      ]
+      "id": "557f8023-6dd0-5075-a6cf-522145e51707",
+      "number": "[27]",
+      "bold": true,
+      "italic": false,
+      "citation": " US National Park Service, <a href=\"https://home.nps.gov/gett/learn/education/a-nation-at-war-traveling-trunk-table-6-lincoln-at-gettysburg.htm\"><em>Lincoln at Gettysburg</em></a> and <a href=\"https://www.nps.gov/liho/learn/historyculture/slavery-cause-civil-war.htm\"><em>Slavery as a Cause of the Civil War</em></a> — Historical context of the Gettysburg Address, the secession of Southern states, slavery and the American Civil War.",
+      "hyperlinkText": "Lincoln at Gettysburg",
+      "hyperlink": "https://home.nps.gov/gett/learn/education/a-nation-at-war-traveling-trunk-table-6-lincoln-at-gettysburg.htm",
+      "remarks": ""
     },
     {
-      "id": "25.28",
-      "parts": [
-        {
-          "text": "[28]",
-          "style": "strong"
-        },
-        {
-          "text": " US National Archives, "
-        },
-        {
-          "text": "Emancipation Proclamation (1863)",
-          "style": "em",
-          "href": "https://www.archives.gov/milestone-documents/emancipation-proclamation"
-        },
-        {
-          "text": " — Abraham Lincoln's proclamation of 1 January 1863 declaring freedom for enslaved people in areas in rebellion against the United States."
-        }
-      ]
+      "id": "9747628e-bdd2-599b-826b-d7f1c1ef0a74",
+      "number": "[28]",
+      "bold": true,
+      "italic": false,
+      "citation": " US National Archives, <a href=\"https://www.archives.gov/milestone-documents/emancipation-proclamation\"><em>Emancipation Proclamation (1863)</em></a> — Abraham Lincoln&#x27;s proclamation of 1 January 1863 declaring freedom for enslaved people in areas in rebellion against the United States.",
+      "hyperlinkText": "Emancipation Proclamation (1863)",
+      "hyperlink": "https://www.archives.gov/milestone-documents/emancipation-proclamation",
+      "remarks": ""
     },
     {
-      "id": "25.29",
-      "parts": [
-        {
-          "text": "[29]",
-          "style": "strong"
-        },
-        {
-          "text": " US National Archives, "
-        },
-        {
-          "text": "13th Amendment to the US Constitution: Abolition of Slavery (1865)",
-          "style": "em",
-          "href": "https://www.archives.gov/milestone-documents/13th-amendment"
-        },
-        {
-          "text": " — Constitutional abolition of slavery, ratified on 6 December 1865, with the specified exception for punishment following criminal conviction."
-        }
-      ]
+      "id": "22ebd7b1-ef2f-5028-8c29-87749000ca66",
+      "number": "[29]",
+      "bold": true,
+      "italic": false,
+      "citation": " US National Archives, <a href=\"https://www.archives.gov/milestone-documents/13th-amendment\"><em>13th Amendment to the US Constitution: Abolition of Slavery (1865)</em></a> — Constitutional abolition of slavery, ratified on 6 December 1865, with the specified exception for punishment following criminal conviction.",
+      "hyperlinkText": "13th Amendment to the US Constitution: Abolition of Slavery (1865)",
+      "hyperlink": "https://www.archives.gov/milestone-documents/13th-amendment",
+      "remarks": ""
     },
     {
-      "id": "25.30",
-      "parts": [
-        {
-          "text": "[30]",
-          "style": "strong"
-        },
-        {
-          "text": " US National Archives, "
-        },
-        {
-          "text": "Declaration of Independence (1776)",
-          "style": "em",
-          "href": "https://www.archives.gov/founding-docs/declaration-transcript"
-        },
-        {
-          "text": " — Foundational principles of human equality, unalienable rights and the consent of the governed as the source of legitimate governmental authority."
-        }
-      ]
+      "id": "619bd1cb-0651-540c-8843-4139de5daaca",
+      "number": "[30]",
+      "bold": true,
+      "italic": false,
+      "citation": " US National Archives, <a href=\"https://www.archives.gov/founding-docs/declaration-transcript\"><em>Declaration of Independence (1776)</em></a> — Foundational principles of human equality, unalienable rights and the consent of the governed as the source of legitimate governmental authority.",
+      "hyperlinkText": "Declaration of Independence (1776)",
+      "hyperlink": "https://www.archives.gov/founding-docs/declaration-transcript",
+      "remarks": ""
     },
     {
-      "id": "25.31",
-      "parts": [
-        {
-          "text": "[31]",
-          "style": "strong"
-        },
-        {
-          "text": " US National Archives, "
-        },
-        {
-          "text": "The Constitution: Amendments 11-27",
-          "style": "em",
-          "href": "https://www.archives.gov/founding-docs/amendments-11-27"
-        },
-        {
-          "text": " — The Fifteenth Amendment (1870) and Nineteenth Amendment (1920), prohibiting the denial of voting rights on grounds of race and sex, respectively."
-        }
-      ]
+      "id": "d7988b92-e944-5045-82c7-2af23ef2f260",
+      "number": "[31]",
+      "bold": true,
+      "italic": false,
+      "citation": " US National Archives, <a href=\"https://www.archives.gov/founding-docs/amendments-11-27\"><em>The Constitution: Amendments 11-27</em></a> — The Fifteenth Amendment (1870) and Nineteenth Amendment (1920), prohibiting the denial of voting rights on grounds of race and sex, respectively.",
+      "hyperlinkText": "The Constitution: Amendments 11-27",
+      "hyperlink": "https://www.archives.gov/founding-docs/amendments-11-27",
+      "remarks": ""
     },
     {
-      "id": "25.32",
-      "parts": [
-        {
-          "text": "[32]",
-          "style": "strong"
-        },
-        {
-          "text": " US National Archives, "
-        },
-        {
-          "text": "Voting Rights Act (1965)",
-          "style": "em",
-          "href": "https://www.archives.gov/milestone-documents/voting-rights-act"
-        },
-        {
-          "text": " — Landmark legislation addressing discriminatory barriers to the exercise of voting rights."
-        }
-      ]
+      "id": "00547cc3-373a-5dfa-b3e2-bc07c6d0a59d",
+      "number": "[32]",
+      "bold": true,
+      "italic": false,
+      "citation": " US National Archives, <a href=\"https://www.archives.gov/milestone-documents/voting-rights-act\"><em>Voting Rights Act (1965)</em></a> — Landmark legislation addressing discriminatory barriers to the exercise of voting rights.",
+      "hyperlinkText": "Voting Rights Act (1965)",
+      "hyperlink": "https://www.archives.gov/milestone-documents/voting-rights-act",
+      "remarks": ""
     },
     {
-      "id": "25.33",
-      "parts": [
-        {
-          "text": "[33]",
-          "style": "strong"
-        },
-        {
-          "text": " Oxfam (January 2026), "
-        },
-        {
-          "text": "Resisting the Rule of the Rich: Protecting Freedom from Billionaire Power — Key Findings",
-          "style": "em",
-          "href": "https://webassets.oxfamamerica.org/media/documents/FINAL_Oxfam_Resisting_the_Rule_of_the_Rich_key_findings.pdf#page=1"
-        },
-        {
-          "text": " — Compares the wealth of the 12 richest billionaires with that of the poorest half of humanity."
-        }
-      ]
+      "id": "deda2066-6d9c-5182-bb49-6e39751b8a19",
+      "number": "[33]",
+      "bold": true,
+      "italic": false,
+      "citation": " Oxfam (January 2026), <a href=\"https://webassets.oxfamamerica.org/media/documents/FINAL_Oxfam_Resisting_the_Rule_of_the_Rich_key_findings.pdf#page=1\"><em>Resisting the Rule of the Rich: Protecting Freedom from Billionaire Power — Key Findings</em></a> — Compares the wealth of the 12 richest billionaires with that of the poorest half of humanity.",
+      "hyperlinkText": "Resisting the Rule of the Rich: Protecting Freedom from Billionaire Power — Key Findings",
+      "hyperlink": "https://webassets.oxfamamerica.org/media/documents/FINAL_Oxfam_Resisting_the_Rule_of_the_Rich_key_findings.pdf#page=1",
+      "remarks": ""
     },
     {
-      "id": "25.34",
-      "parts": [
-        {
-          "text": "[34]",
-          "style": "strong"
-        },
-        {
-          "text": " Oxfam International (2 April 2026), "
-        },
-        {
-          "text": "Untaxed wealth hidden offshore by richest 0.1% surpasses entire wealth of the poorest half of humanity",
-          "style": "em",
-          "href": "https://www.oxfam.org/en/press-releases/untaxed-wealth-hidden-offshore-richest-01-surpasses-entire-wealth-poorest-half"
-        },
-        {
-          "text": " — Estimates untaxed offshore wealth held by the richest 0.1% at US$2.84 trillion in 2024."
-        }
-      ]
+      "id": "186cf523-2804-5777-a423-2d7f4df9cc48",
+      "number": "[34]",
+      "bold": true,
+      "italic": false,
+      "citation": " Oxfam International (2 April 2026), <a href=\"https://www.oxfam.org/en/press-releases/untaxed-wealth-hidden-offshore-richest-01-surpasses-entire-wealth-poorest-half\"><em>Untaxed wealth hidden offshore by richest 0.1% surpasses entire wealth of the poorest half of humanity</em></a> — Estimates untaxed offshore wealth held by the richest 0.1% at US$2.84 trillion in 2024.",
+      "hyperlinkText": "Untaxed wealth hidden offshore by richest 0.1% surpasses entire wealth of the poorest half of humanity",
+      "hyperlink": "https://www.oxfam.org/en/press-releases/untaxed-wealth-hidden-offshore-richest-01-surpasses-entire-wealth-poorest-half",
+      "remarks": ""
     },
     {
-      "id": "25.35",
-      "parts": [
-        {
-          "text": "[35]",
-          "style": "strong"
-        },
-        {
-          "text": " Oxfam (January 2026), "
-        },
-        {
-          "text": "Methodology Note — Resisting the Rule of the Rich",
-          "style": "em",
-          "href": "https://www.oxfam.org.nz/wp-content/uploads/2026/01/EN-2026-Methodology-Note.pdf#page=9"
-        },
-        {
-          "text": ", Statistic 13 — Calculates private and public shares of additional global wealth between 1980 and 2024 as 91.5% and 8.5%, respectively."
-        }
-      ]
+      "id": "d9067e3b-e313-5313-b67d-3e9c2af2a666",
+      "number": "[35]",
+      "bold": true,
+      "italic": false,
+      "citation": " Oxfam (January 2026), <a href=\"https://www.oxfam.org.nz/wp-content/uploads/2026/01/EN-2026-Methodology-Note.pdf#page=9\"><em>Methodology Note — Resisting the Rule of the Rich</em></a>, Statistic 13 — Calculates private and public shares of additional global wealth between 1980 and 2024 as 91.5% and 8.5%, respectively.",
+      "hyperlinkText": "Methodology Note — Resisting the Rule of the Rich",
+      "hyperlink": "https://www.oxfam.org.nz/wp-content/uploads/2026/01/EN-2026-Methodology-Note.pdf#page=9",
+      "remarks": ""
     },
     {
-      "id": "25.36",
-      "parts": [
-        {
-          "text": "[36]",
-          "style": "strong"
-        },
-        {
-          "text": " Ronald Reagan Presidential Library (18 February 1981), "
-        },
-        {
-          "text": "Message to the Congress Transmitting the Proposed Package on the Program for Economic Recovery",
-          "style": "em",
-          "href": "https://www.reaganlibrary.gov/archives/speech/message-congress-transmitting-proposed-package-program-economic-recovery"
-        },
-        {
-          "text": " — Primary source outlining Reagan's proposed tax reductions, restraint on federal expenditure and regulatory relief."
-        }
-      ]
+      "id": "51238ad0-b5ea-5912-a500-a07cf0c2e6e1",
+      "number": "[36]",
+      "bold": true,
+      "italic": false,
+      "citation": " Ronald Reagan Presidential Library (18 February 1981), <a href=\"https://www.reaganlibrary.gov/archives/speech/message-congress-transmitting-proposed-package-program-economic-recovery\"><em>Message to the Congress Transmitting the Proposed Package on the Program for Economic Recovery</em></a> — Primary source outlining Reagan&#x27;s proposed tax reductions, restraint on federal expenditure and regulatory relief.",
+      "hyperlinkText": "Message to the Congress Transmitting the Proposed Package on the Program for Economic Recovery",
+      "hyperlink": "https://www.reaganlibrary.gov/archives/speech/message-congress-transmitting-proposed-package-program-economic-recovery",
+      "remarks": ""
     }
   ]
 }

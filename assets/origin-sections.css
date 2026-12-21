@@ -1,0 +1,13 @@
+/* Origin-only presentation. Global styles remain in assets/styles.css. */
+.origin-section-page .origin-hero { background: linear-gradient(145deg,#fff 55%,#f0f7ef); }
+.origin-section-page .origin-hero .origin-action { display:inline-block; margin-top:12px; color:#278648; font-weight:700; }
+.origin-section-page .origin-thinker { display:flex; flex-direction:column;gap:4px; }
+.origin-section-page .origin-article-section { scroll-margin-top:100px; }
+.origin-section-page .origin-article-section > h4:first-child { margin-top:58px; }
+.origin-section-page .origin-article-section:first-child > h3 {margin-top:0;}
+.origin-section-page .origin-formula { text-align:center; white-space:pre-wrap; font-size:1.2rem; font-weight:700; }
+.origin-section-page .origin-references { border-top:1px solid #dfe5e0;padding-top:28px;margin-top:46px;scroll-margin-top:100px; }
+.origin-section-page .origin-reference-list{ padding-left:22px; }
+.origin-section-page .origin-reference-list li{ margin-bottom:12px;line-height:1.7;overflow-wrap:anywhere; }
+.origin-section-page .source-figure img{max-width:100%;height:auto;}
+@media(max-width:740px){.origin-section-page .origin-reference-list{padding-left:20px;}}

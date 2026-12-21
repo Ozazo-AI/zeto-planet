@@ -1,0 +1,16 @@
+/* Isolated page rules; retain the existing site-wide assets/styles.css. */
+.problem-reading-layout {display:grid;grid-template-columns:220px minmax(0,1fr);gap:80px;align-items:start;}
+.problem-article-section {scroll-margin-top:105px;}
+.problem-article-section h3,.problem-article-section h4 {margin:2.2rem 0 1.1rem;}
+.problem-article-section:first-child h3 {margin-top:0;}
+.problem-article-section .source-figure {margin:1.6rem 0;}
+.problem-article-section .source-figure img {display:block;width:100%;height:auto;object-fit:contain;}
+.problem-article-section blockquote {border-left:4px solid #69b58a;background:#f3faf5;padding:1.1rem 1.45rem;margin:1.6rem 0;}
+.problem-article-section blockquote p {margin-bottom:0;white-space:pre-line;}
+.problem-article-section li {margin-bottom:0.8rem;}
+.problem-references {scroll-margin-top:105px;margin:3rem 0 0;padding-top:1.4rem;border-top:1px solid #dce7df;}
+.problem-reference-list {list-style:none;padding:0;margin:0;overflow-wrap:anywhere;}
+.problem-reference-list li {line-height:1.65;margin:0 0 1rem;}
+.problem-reference-number {color:#19352f;}
+@media(max-width:1040px){.problem-reading-layout {grid-template-columns:175px minmax(0,1fr);gap:40px;}}
+@media(max-width:760px){.problem-reading-layout {grid-template-columns:minmax(0,1fr);}.problem-reading-layout .article-sidebar{display:none;}}

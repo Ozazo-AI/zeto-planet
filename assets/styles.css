@@ -187,3 +187,37 @@ main{flex:1}
   #framework .framework-grid article { padding: 13px 14px; }
   #framework .framework-grid article > span:first-child { font-size: 24px; }
 }
+
+/* v28: Restore compact spacing and show JSON-driven Preamble heading. */
+.home-preamble-section { padding-top: 22px; padding-bottom: 52px; }
+.home-preamble-section .home-preamble-wrap { margin-top: 0; }
+.home-preamble-title { margin: 0 0 20px; line-height: 1.25; letter-spacing: -.035em; }
+@media (max-width: 760px) {
+  .home-preamble-section { padding-top: 18px; padding-bottom: 38px; }
+  .home-preamble-title { margin-bottom: 16px; }
+}
+
+/* v29: Home-only fixes. Prevent excessive white space before Preamble. */
+main[data-content="index"] .section:has(.framework-grid) { padding-bottom: 24px; }
+main[data-content="index"] .home-preamble-section { padding-top: 16px; }
+main[data-content="index"] .home-preamble-title { display: block !important; visibility: visible !important; opacity: 1 !important; color: #19352f !important; font-weight: 800 !important; font-size: clamp(25px, 2.5vw, 34px) !important; margin: 0 0 18px !important; }
+/* On phones, separate the two floating hero callouts from the centre logo. */
+@media(max-width:760px) {
+  main[data-content="index"] .hero-visual .note-one { top: -14px !important; right: -82px !important; bottom: auto !important; left: auto !important; }
+  main[data-content="index"] .hero-visual .note-two { bottom: -8px !important; left: -82px !important; top: auto !important; right: auto !important; }
+  main[data-content="index"] .hero-visual .floating-note { padding: 10px 12px; max-width: 210px; }
+  main[data-content="index"] .home-preamble-section { padding-top: 14px; }
+}
+
+/* v30: Theme colors supplied by individual JSON section objects. */
+main[data-content="index"] .home-statement-themed,
+main[data-content="index"] .home-journey-themed {
+  background: var(--section-bg, #1b4535);
+  color: var(--section-text, #ffffff);
+}
+main[data-content="index"] .home-statement-themed .kicker,
+main[data-content="index"] .home-journey-themed .kicker { color: var(--section-eyebrow, #a0d2b0); }
+main[data-content="index"] .home-statement-themed p,
+main[data-content="index"] .home-journey-themed h2 { color: var(--section-text, #ffffff); }
+main[data-content="index"] .home-statement-themed p strong,
+main[data-content="index"] .home-statement-themed p b { color: var(--section-emphasis, #a0d2b0); }
