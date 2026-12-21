@@ -1,490 +1,1043 @@
 {
+  "schemaVersion": "1.0",
   "page": "origin",
   "title": "The Origin · ZETO Planet",
-  "content": {
-    "page_hero_text_001": "THE ORIGIN",
-    "page_hero_text_002": "Different ideas.",
-    "page_hero_text_003": "A shared question.",
-    "page_hero_text_004": "How can we organise economic and social life so that technology, institutions and collective resources advance human freedom within ecological limits?",
-    "page_hero_text_005": "Explore the research ↓",
-    "thinkers_section_text_001": "SIX INTELLECTUAL INFLUENCES",
-    "thinkers_section_text_002": "Karl Marx",
-    "thinkers_section_text_003": "Ownership & freedom",
-    "thinkers_section_text_004": "J. M. Keynes",
-    "thinkers_section_text_005": "Technology & time",
-    "thinkers_section_text_006": "Elinor Ostrom",
-    "thinkers_section_text_007": "Collective governance",
-    "thinkers_section_text_008": "Amartya Sen",
-    "thinkers_section_text_009": "Human capabilities",
-    "thinkers_section_text_010": "Herman Daly",
-    "thinkers_section_text_011": "Ecological limits",
-    "thinkers_section_text_012": "Kate Raworth",
-    "thinkers_section_text_013": "Social & ecological bounds",
-    "reading_section_text_001": "ON THIS PAGE",
-    "reading_section_text_002": "Karl Marx",
-    "reading_section_text_003": "John Maynard Keynes",
-    "reading_section_text_004": "Elinor Ostrom",
-    "reading_section_text_005": "Amartya Sen",
-    "reading_section_text_006": "Herman Daly",
-    "reading_section_text_007": "Kate Raworth",
-    "reading_section_text_008": "References",
-    "article_body_text_001": "ZETO Planet - The Origin",
-    "article_body_text_002": "1. From Economic Growth to the Progress of Civilization",
-    "article_body_text_003": "The history of democratic socialism raises a fundamental question about development: ",
-    "article_body_text_004": "should the economy be evaluated primarily by the wealth it produces, or by the freedom, security and opportunities it creates for people?",
-    "article_body_text_005": " The Kerala Model of Development provides a context for examining the role of public action, education, healthcare and democratic participation in human development. ZETO Planet extends this inquiry into a hypothetical planetary civilization in which the well-being of humanity and nature becomes the objective of economic activity. [1][2][3]",
-    "article_body_text_006": "Figure E.1 — ZETO Planet and Socialism: ideological relationships, economic mechanisms and intellectual influences. [1]",
-    "article_body_text_007": "ZETO Planet is a proposed constitutional, cooperative and ecological economic model. It combines democratic worker ownership of essential production, regulated private enterprise in non-essential sectors, universal public services, collective accumulation of Public Wealth and the distribution of technological gains.",
-    "article_body_text_008": "1.1 The Two Guiding Dimensions of ZETO",
-    "article_body_text_009": "ZETO Planet draws a philosophical parallel with the ancient Chinese concept of ",
-    "article_body_text_010": "Yin-Yang",
-    "article_body_text_011": ", which represents the ",
-    "article_body_text_012": "interdependence of complementary forces and the dynamic balance through which harmony is maintained",
-    "article_body_text_013": ". Rather than existing in isolation, these forces coexist, interact and influence one another. Similarly, ZETO's two guiding dimensions are inseparable objectives that together define the purpose of human civilisation. [1][23]",
-    "article_body_text_014": "The two dimensions provide a common framework for evaluating the consequences of human activity. For example, agricultural development must be assessed not merely by its ability to increase food production, but also by its capacity to preserve soil fertility, water resources and biodiversity, while ensuring the dignity, economic security and freedom of agricultural workers. ",
-    "article_body_text_015": "Ecological sustainability and freedom from exploitation thus become complementary criteria for evaluating every economic, technological and institutional decision within ZETO Planet.",
-    "article_body_text_016": " [1][9][19]",
-    "article_body_text_017": "This balance does not imply a compromise between ecological protection and economic growth. Instead, it establishes a harmonious relationship in which economic activity, technological advancement and social institutions operate within ecological boundaries while advancing the well-being of all living organisms. [1][9][19][20]",
-    "article_body_text_018": "Nature sustains life; life must protect nature. Neither can thrive at the expense of the other.",
-    "article_body_text_019": "Its 20 constitutional articles,",
-    "article_body_text_020": "20 structural-risk rules and",
-    "article_body_text_021": "7 automation rules",
-    "article_body_text_022": "are designed to translate these objectives into enforceable institutions. [1]",
-    "article_body_text_023": "The intellectual foundations of this proposal can be examined through ",
-    "article_body_text_024": "six thinkers: Karl Marx on ownership and freedom from necessary labour; John Maynard Keynes on technological progress and working time; Elinor Ostrom on collective governance; Amartya Sen on human capabilities and freedom; Herman Daly on the ecological limits of economic activity; and Kate Raworth on social foundations and ecological ceilings",
-    "article_body_text_025": ". Their contributions arise from different intellectual traditions. ZETO brings selected ideas into a common framework without treating those traditions as identical. [4][5][6][7][8][9][10]",
-    "article_body_text_026": "2. Karl Marx (1818-1883) — Ownership, Exploitation and Human Freedom",
-    "article_body_text_027": "2.1 Ownership of the Means of Production",
-    "article_body_text_028": "In ",
-    "article_body_text_029": "Capital",
-    "article_body_text_030": ", Volume I (1867), Karl Marx examined the relationship between capital and labour under capitalist production. His theory of surplus value distinguishes the value of labour-power from the value created through its use in production. In this analysis, workers sell their labour-power for wages while owners of capital control the production process and appropriate surplus value. The issue is therefore not merely the distribution of income after production, but the social relations through which production itself is organized. [4]",
-    "article_body_text_031": "Marx's analysis provides an intellectual basis for asking who owns the productive assets that make technological progress possible and who receives the resulting gains. Machinery can increase output per unit of labour, but the ownership and organization of production influence whether that improvement results in higher profits, higher wages, shorter working hours or displacement of workers. Marx examined the contradictory consequences of machinery under capitalist production in Chapter 15 of ",
-    "article_body_text_032": "Capital",
-    "article_body_text_033": ", Volume I. [4]",
-    "article_body_text_034": "ZETO addresses this question through democratic worker ownership in designated essential sectors, including agriculture, dairy, food processing, storage and distribution. Workers participate in the governance of productive institutions and the allocation of their surpluses. Private enterprises remain permissible in non-essential sectors, subject to rules against exploitation and concentration of economic power. This is a selective application of social ownership rather than the abolition of all capitalist ownership. [1][4][11]",
-    "article_body_text_035": "2.2 The Realm of Freedom",
-    "article_body_text_036": "In ",
-    "article_body_text_037": "Capital",
-    "article_body_text_038": ", Volume III, Chapter 48, Marx distinguished the realm of necessity from the realm of freedom. Even an association of producers must undertake material production to sustain life. Freedom within this sphere involves collectively and rationally regulating production and minimizing the expenditure of human energy under conditions worthy of human beings. Beyond necessary labour lies the opportunity for the development of human capacities as an end in itself. ",
-    "article_body_text_039": "Marx identified the shortening of the working day as a basic prerequisite for this freedom",
-    "article_body_text_040": ". [5]",
-    "article_body_text_041": "Article XIX of ZETO's Constitution translates this aspiration into the Automation Rule Book. ",
-    "article_body_text_042": "Verified productivity improvements are intended to reduce necessary working time while protecting ordinary income and employment",
-    "article_body_text_043": ". Workers whose tasks become obsolete are entitled to suitable redeployment or paid transition rather than a guarantee that every obsolete task will continue indefinitely. The objective is to distribute the benefits of technological progress in the form of time as well as material prosperity. [1][5]",
-    "article_body_text_044": "2.3 Distribution According to Need",
-    "article_body_text_045": "In the ",
-    "article_body_text_046": "Critique of the Gotha Programme",
-    "article_body_text_047": " (1875), Marx distinguished the lower and higher phases of communist society. ",
-    "article_body_text_048": "The higher phase envisages a society in which productive capacity and social conditions permit distribution according to need rather than an individual's labour contribution alone",
-    "article_body_text_049": ". Marx did not present this principle as an immediate administrative rule applicable regardless of productive capacity. [12]",
-    "article_body_text_050": "ZETO incorporates a limited form of need-based provision through universal education, healthcare and free urban public transport",
-    "article_body_text_051": ". Access to these services is not conditional on employment or private wealth. However, ",
-    "article_body_text_052": "ZETO retains currency, markets, prices and private enterprise in non-essential sectors",
-    "article_body_text_053": ". Its constitutional arrangements therefore share some of Marx's aspirations without constituting the higher phase of communist society described in the ",
-    "article_body_text_054": "Critique of the Gotha Programme",
-    "article_body_text_055": ". [1][12]",
-    "article_body_text_056": "3. John Maynard Keynes (1883-1946) — Technology and the Fifteen-Hour Working Week",
-    "article_body_text_057": "3.1 Economic Possibilities for Future Generations",
-    "article_body_text_058": "In his 1930 essay ",
-    "article_body_text_059": "Economic Possibilities for our Grandchildren",
-    "article_body_text_060": ", John Maynard Keynes examined how capital accumulation and technological improvement might transform the economic conditions of future generations. He envisaged the possibility that, over approximately a century, rising productive capacity could substantially reduce the burden of satisfying material needs. In that context ",
-    "article_body_text_061": "he discussed three-hour shifts or a fifteen-hour working week as a possible way of sharing the remaining necessary work",
-    "article_body_text_062": ". This was a conditional vision, not a guaranteed prediction. [6]",
-    "article_body_text_063": "Keynes distinguished absolute needs from relative needs associated with one's position in society",
-    "article_body_text_064": ". He anticipated that satisfying absolute needs could create opportunities to devote more energy to non-economic purposes, while recognizing that the pursuit of relative status might continue. His essay consequently raised a question beyond the mechanics of production: how would humanity use the freedom made possible by economic abundance? [6]",
-    "article_body_text_065": "3.2 From Productivity Gains to an Automation Dividend",
-    "article_body_text_066": "ZETO converts the ",
-    "article_body_text_067": "possibility of shorter working hours into a proposed institutional obligation",
-    "article_body_text_068": ". If a factory produces the same output with half the labour hours after automation, the productivity gain creates scope for reducing working time. Whether that reduction can be sustained with protected pay depends on investment costs, maintenance, output demand and the distribution of the resulting surplus. ZETO requires these factors to be assessed rather than assuming that every technological improvement automatically releases an identical amount of leisure. [1][6]",
-    "article_body_text_069": "The ",
-    "article_body_text_070": "Automation Rule Book establishes employment continuity, a time dividend, income protection, worker voice, lifelong learning, fair entry and investment continuity",
-    "article_body_text_071": ". These seven safeguards seek to ensure that the benefits of automation are not confined to existing owners or incumbent cooperative members. They also recognize that care, education and other labour-intensive services may require additional staffing and public investment to achieve comparable improvements in working conditions. [1]",
-    "article_body_text_072": "3.3 Employment and Economic Stability",
-    "article_body_text_073": "In ",
-    "article_body_text_074": "The General Theory of Employment, Interest and Money",
-    "article_body_text_075": " (1936), Keynes challenged the assumption that a market economy necessarily generates full employment. His analysis of effective demand and investment established a theoretical basis for understanding persistent involuntary unemployment and the role of macroeconomic policy. ",
-    "article_body_text_076": "Keynes's contribution is distinct from Marx's analysis of ownership: it addresses how an economy can operate below its productive and employment potential",
-    "article_body_text_077": ". [13]",
-    "article_body_text_078": "ZETO combines ",
-    "article_body_text_079": "employment protection with macroeconomic coordination, productive investment and a sovereign fiat currency",
-    "article_body_text_080": ". Its monetary framework seeks long-run price-level stability, while recognizing that spending must be constrained by real productive capacity and ecological limits. These arrangements are ZETO's own proposals; its MMT-informed monetary framework should not be attributed directly to Keynes. [1][13]",
-    "article_body_text_081": "4. Elinor Ostrom (1933-2012) — Collective Governance and Economic Democracy",
-    "article_body_text_082": "4.1 Beyond the State and the Market",
-    "article_body_text_083": "In ",
-    "article_body_text_084": "Governing the Commons",
-    "article_body_text_085": " (1990), Elinor Ostrom examined ",
-    "article_body_text_086": "how communities manage common-pool resources such as irrigation systems, fisheries and forests. Her research challenged the assumption that shared resources must invariably be privatized or controlled by a centralized state to prevent depletion",
-    "article_body_text_087": ". She documented institutional arrangements through which resource users could establish rules, monitor behaviour and resolve conflicts collectively. [7]",
-    "article_body_text_088": "Ostrom identified recurring design principles in long-enduring institutions, including clearly defined boundaries, locally appropriate rules, participation in rule-making, accountable monitoring, graduated sanctions, accessible conflict-resolution mechanisms, recognition of the right to organize and nested institutions for larger systems. ",
-    "article_body_text_089": "These principles were derived from the study of common-pool resource governance, rather than proposed as a universal blueprint for every enterprise",
-    "article_body_text_090": ". [7][14]",
-    "article_body_text_091": "4.2 Worker Cooperatives and Community Stewardship",
-    "article_body_text_092": "ZETO's ",
-    "article_body_text_093": "cooperative economy shares Ostrom's emphasis on participation, locally informed rules and accountable institutions",
-    "article_body_text_094": ". Essential production is ",
-    "article_body_text_095": "organized through democratically governed worker cooperatives, while regional institutions retain authority over practical service delivery",
-    "article_body_text_096": ". Planetary institutions coordinate common standards, strategic reserves and responses to systemic emergencies. The intention is to combine local knowledge and participation with coordination at the scale required by the problem. [1][7][14]",
-    "article_body_text_097": "Collective ownership alone does not guarantee democratic governance. ",
-    "article_body_text_098": "A cooperative can exclude new members, accumulate monopoly power or become dominated by its management. ZETO's structural-risk rules therefore provide for transparent accounts, open and fair membership, independent oversight, corrective action and judicial review",
-    "article_body_text_099": ". These safeguards extend Ostrom's institutional insights into a different setting; the success of common-pool resource governance does not by itself establish the viability of an entire cooperative planetary economy. [1][7]",
-    "article_body_text_100": "5. Amartya Sen (1933-) — Development as Freedom",
-    "article_body_text_101": "5.1 From Income to Human Capabilities",
-    "article_body_text_102": "Amartya Sen's capability approach distinguishes the resources people possess from the substantive opportunities they have to live lives they value. Income is an important means, but individuals differ in their ability to convert income and resources into health, mobility, education and participation. In ",
-    "article_body_text_103": "Development as Freedom",
-    "article_body_text_104": " (1999), Sen examined ",
-    "article_body_text_105": "development as the expansion of substantive freedoms, including political freedoms, economic facilities, social opportunities, transparency guarantees and protective security",
-    "article_body_text_106": ". [8]",
-    "article_body_text_107": "This perspective helps explain why GDP and GDP per capita cannot provide a complete account of development.",
-    "article_body_text_108": "An increase in average output does not establish whether individuals can obtain healthcare, participate in public life or live without avoidable deprivation. ",
-    "article_body_text_109": "The Human Development Index, introduced in the UNDP's ",
-    "article_body_text_110": "Human Development Report 1990",
-    "article_body_text_111": ", broadened conventional income-based measurement by emphasizing health, education and income",
-    "article_body_text_112": ". [8][15]",
-    "article_body_text_113": "5.2 Entitlements and Access to Essential Goods",
-    "article_body_text_114": "In ",
-    "article_body_text_115": "Poverty and Famines",
-    "article_body_text_116": " (1981), Sen examined famine through the concept of entitlements: the alternative bundles of goods a person can command through production, exchange and other recognized arrangements. His analysis showed why food availability alone is insufficient to explain starvation; people may lose the ability to acquire food even when aggregate supplies have not declined proportionately. [16]",
-    "article_body_text_117": "ZETO responds to this distinction ",
-    "article_body_text_118": "by treating essential-goods security as a question of actual access as well as production",
-    "article_body_text_119": ". Strategic reserves, reliable distribution and emergency need-based allocation are ",
-    "article_body_text_120": "intended to prevent shortages from becoming exclusion through scarcity-driven price increases",
-    "article_body_text_121": ". Universal education, healthcare and urban mobility similarly seek to ensure that access to fundamental services is not determined solely by purchasing power. [1][16]",
-    "article_body_text_122": "5.3 Democracy, Public Action and Freedom of Time",
-    "article_body_text_123": "In ",
-    "article_body_text_124": "India: Development and Participation",
-    "article_body_text_125": " (2002), Jean Drèze and Amartya Sen examined the importance of social opportunities, public action and democratic participation in development. Their work provides a connection between the study of Kerala's development experience and the broader capability approach. Public provision and democratic participation matter because they can expand what individuals are actually able to do, rather than merely increasing aggregate income. [2][8]",
-    "article_body_text_126": "ZETO extends ",
-    "article_body_text_127": "this perspective through its Human Well-being Index, which includes health, education, material security, equality, mental well-being, mobility, personal safety, fundamental freedoms, democratic participation and freedom of time",
-    "article_body_text_128": ". The latter recognizes that the time released through technological advancement can expand opportunities for family life, learning, recreation and community participation. These are proposed ZETO indicators informed by the capability perspective, not an index developed by Sen himself. [1][8]",
-    "article_body_text_129": "6. Herman Daly (1938-2022) — The Economy Within Nature",
-    "article_body_text_130": "6.1 Sustainable Scale, Fair Distribution and Efficient Allocation",
-    "article_body_text_131": "Herman Daly's ecological economics treats the ",
-    "article_body_text_132": "economy as a subsystem of a finite ecological system",
-    "article_body_text_133": ". In ",
-    "article_body_text_134": "Beyond Growth",
-    "article_body_text_135": " (1996), Daly distinguished the physical expansion of the economy from qualitative development. An economy cannot indefinitely expand its material and energy throughput within a finite biosphere, although improvements in knowledge, efficiency and quality of life remain possible. [9]",
-    "article_body_text_136": "Daly distinguished three economic problems: sustainable scale, fair distribution and efficient allocation",
-    "article_body_text_137": ". Market prices can assist allocation, but efficient allocation alone does not determine whether the total scale of resource use is ecologically sustainable or whether the distribution of resources is just. These are distinct objectives requiring distinct institutional arrangements. [9][17]",
-    "article_body_text_138": "6.2 Nature First — ZETO's Constitutional Hierarchy",
-    "article_body_text_139": "ZETO places ecological integrity first, human well-being second, sustainable production third, and wealth and economic growth fourth",
-    "article_body_text_140": ". Economic growth remains permissible where it improves human outcomes and respects ecological limits. It is not an independent justification for destroying ecosystems or transferring environmental costs to future generations. This constitutional hierarchy reflects a parallel with Daly's distinction between sustainable scale and economic allocation. [1][9][17]",
-    "article_body_text_141": "The Nature Well-being Index operationalizes this priority through indicators covering climate stability, air quality, freshwater, forests, biodiversity, soils, oceans, clean energy, circular resource use and ecological restoration",
-    "article_body_text_142": ". ZETO's constitutional prosperity test further requires binding ecological limits to be respected even when the composite prosperity score increases. The numerical weights and enforcement mechanisms are specific to ZETO and remain subject to scientific assessment and democratic approval. [1][18]",
-    "article_body_text_143": "7. Kate Raworth (1970-) — Social Foundations and Ecological Ceilings",
-    "article_body_text_144": "7.1 Doughnut Economics",
-    "article_body_text_145": "Kate Raworth's 2012 Oxfam discussion paper ",
-    "article_body_text_146": "A Safe and Just Space for Humanity",
-    "article_body_text_147": " and her 2017 book ",
-    "article_body_text_148": "Doughnut Economics",
-    "article_body_text_149": " combine a social foundation with an ecological ceiling. ",
-    "article_body_text_150": "The social foundation represents the conditions necessary for people to live with dignity, while the ecological ceiling represents limits beyond which human activity risks destabilizing Earth's life-support systems",
-    "article_body_text_151": ". The space between them represents a proposed safe and just space for humanity. [10][19]",
-    "article_body_text_152": "The framework draws on the ",
-    "article_body_text_153": "planetary boundaries research initiated by Johan Rockström and colleagues in 2009",
-    "article_body_text_154": ". It changes the question ",
-    "article_body_text_155": "from how to maximize economic growth to how to meet human needs within ecological limits",
-    "article_body_text_156": ". Raworth also emphasizes designing economies to be distributive and regenerative, rather than treating redistribution and environmental repair solely as responses to damage already created. [19][20]",
-    "article_body_text_157": "7.2 From a Safe and Just Space to a Constitutional Framework",
-    "article_body_text_158": "ZETO shares the objective of meeting human needs without exceeding ecological limits. Its universal services and essential-goods guarantees correspond broadly to the social foundation, while its Nature First principle and ecological stewardship obligations correspond to the ecological ceiling",
-    "article_body_text_159": ". Its worker cooperatives, automation dividend and Public Wealth mechanisms seek to distribute economic gains through the organization of production and ownership as well as through taxation. [1][19]",
-    "article_body_text_160": "ZETO adds a proposed constitutional and institutional architecture: enforceable rights, independent accountability, a structural-risk rule book, periodic constitutional renewal and a composite prosperity index. These are ZETO's own design choices, not provisions prescribed by Doughnut Economics. The two frameworks share objectives but differ in their scope and institutional specificity. [1][19]",
-    "article_body_text_161": "8. The Convergence of Six Intellectual Traditions",
-    "article_body_text_162": "The six thinkers address different dimensions of the same broad inquiry: ",
-    "article_body_text_163": "the ownership of production, the distribution of technological gains, the governance of shared resources, the expansion of human freedom, the sustainable scale of the economy and the relationship between social needs and ecological boundaries",
-    "article_body_text_164": ". Their ideas need not be accepted as a single ideological doctrine to inform the design of ZETO. [4][5][6][7][8][9][19]",
-    "article_body_text_165": "9. Where Does ZETO Lie — From Socialism to Democratic Socialism to Communism?",
-    "article_body_text_166": "Socialism is a broad family of traditions concerned with social ownership or control of productive resources. Democratic socialism combines socialist objectives with democratic governance and political freedom. Social democracy generally retains a predominantly capitalist economy while pursuing social protection, redistribution and regulation. ",
-    "article_body_text_167": "Communism, in Marx's higher-phase conception, envisages common ownership and distribution according to need in a classless society",
-    "article_body_text_168": ". These are not necessarily successive stages through which every society must pass. [11][12]",
-    "article_body_text_169": "ZETO shares the universal-service commitments of social democracy, the worker ownership of cooperative socialism, the political and economic democracy of democratic socialism, and the long-term aspirations of communism concerning freedom from necessary labour and the elimination of class divisions. The retention of regulated private enterprise in non-essential sectors, markets and sovereign currency represents a transitional economic arrangement rather than a permanent commitment to capitalist ownership.",
-    "article_body_text_170": "By placing the means of production of essential goods and services under collective ownership and democratic control, ZETO establishes the institutional foundation for this transition. ",
-    "article_body_text_171": "As its economic, social and democratic institutions mature, the means of production in non-essential sectors can progressively move towards collective ownership through democratic processes, positioning ZETO Planet as an evolutionary bridge between socialism and communism.",
-    "article_body_text_172": " [1][5][11][12]",
-    "article_body_text_173": "A possible descriptive term for ZETO is ",
-    "article_body_text_174": "Constitutional Ecological Democratic Socialism (CEDS)",
-    "article_body_text_175": ".",
-    "article_body_text_176": "Constitutional refers to enforceable rights and independent accountability;",
-    "article_body_text_177": "Ecological refers to the primacy of nature;",
-    "article_body_text_178": "Democratic refers to political freedom and worker participation; and",
-    "article_body_text_179": "Socialism refers to social ownership of essential production and the expansion of collective wealth.",
-    "article_body_text_180": "This is a proposed analytical description, not an established school of economic thought. Whether ZETO meets definitions requiring predominantly social ownership would depend on the eventual ownership structure of its economy. [1][11]",
-    "article_body_text_181": "10. From Intellectual Ideas to Measurable Prosperity",
-    "article_body_text_182": "The ZETO Prosperity Index (ZPI) combines the Economic Strength Index (ESI), Human Well-being Index (HWI) and Nature Well-being Index (NWI). Each component is normalized to a scale of 0-100 and aggregated through a weighted geometric mean, assigning 25% to economic strength, 35% to human well-being and 40% to nature well-being. The weighting reflects ZETO's constitutional priorities rather than empirically established optimal weights. [1][18]",
-    "article_body_text_183": "$$\nZPI = ESI^{0.25} \\times HWI^{0.35} \\times NWI^{0.40}\n$$",
-    "article_body_text_184": "The index is intended to measure quarterly and annual progress through 30 indicator groups. Unlike GDP alone, it can register improvements in human freedom, material security and ecological health even when economic output remains unchanged. Its separate constitutional prosperity test prevents an increase in the numerical score from being certified as compliant prosperity if binding ecological limits or constitutional guarantees are violated. Quarterly estimates, annual verification and public disclosure are necessary to make the framework accountable. [1][18]",
-    "article_body_text_185": "The proposed framework draws on the broader movement towards measuring development beyond GDP, including human development, environmental-economic accounting and the recommendations of the Commission on the Measurement of Economic Performance and Social Progress. Its comparative advantage is conceptual breadth and the explicit constitutional safeguard; its statistical reliability and practical superiority over existing indices have yet to be demonstrated. [15][18][21][22]",
-    "article_body_text_186": "11. Conclusion — What Should Civilization Aspire To?",
-    "article_body_text_187": "The study of democratic socialism and the Kerala Model of Development leads to a wider inquiry into the purpose of economic institutions. ",
-    "article_body_text_188": "Marx's examination of ownership and necessary labour, Keynes's vision of technological abundance, Ostrom's research on collective governance, Sen's conception of development as freedom, Daly's ecological economics and Raworth's safe and just space offer different intellectual foundations for that inquiry",
-    "article_body_text_189": ". ZETO Planet brings these perspectives together in a proposed constitutional framework rather than treating any single thinker as the source of all its mechanisms. [1][2][4][5][6][7][8][9][19]",
-    "article_body_text_190": "ZETO does not reject production, innovation, markets or wealth creation. It seeks to redefine their purpose and establish rules governing their relationship to humanity and nature",
-    "article_body_text_191": ".",
-    "article_body_text_192": "Its long-term direction is to reduce dependence on wage labour for basic survival, expand collectively owned wealth, distribute the benefits of automation and strengthen democratic community stewardship. Whether these objectives can be achieved depends on productive capacity, effective institutions, ecological science and the ability to prevent new concentrations of power. Drawing upon the historical evidence and development experiences documented throughout this book, across different societies, geographical regions and historical periods, ZETO Planet integrates principles, policies and institutional practices that have demonstrated their effectiveness in diverse contexts into a comprehensive framework for the future of humanity [1][11][12]",
-    "article_body_text_193": "The question for future generations is therefore not simply how much wealth civilization can create, but what that wealth makes possible: how much necessary labour can be reduced, how widely freedom and security can be shared, and how effectively the natural systems that sustain life can be protected. [1][5][6][8][9][19]",
-    "article_body_text_194": "Economic strength is the means, human well-being is the purpose, and ecological integrity is the foundation.",
-    "article_body_text_195": "Sources and further reading: ",
-    "article_body_text_196": "Epilogue: Zeto Planet - The Origin",
-    "article_body_text_197": ".",
-    "reading_section_text_009": "\nReferences\n\n",
-    "article_body_text_198": "[1]",
-    "article_body_text_199": " Hamid, araf Karsh (2026). ",
-    "article_body_text_200": "ZETO Planet Model 3.3: A 50-Year Economic Constitution, Rule Book, and Institutional Framework",
-    "article_body_text_201": ". Unpublished model manuscript, particularly Sections A-C, Parts II-VI and VIII, and Articles I-XX. Associated figure: ",
-    "article_body_text_202": "ZETO Planet  - The Origin",
-    "article_body_text_203": ". Source for the proposed ZETO mechanisms.",
-    "article_body_text_204": "[2]",
-    "article_body_text_205": " Drèze, Jean and Amartya Sen (2002). ",
-    "article_body_text_206": "India: Development and Participation",
-    "article_body_text_207": ". Oxford University Press. Discussions of social opportunities, public action and democratic participation. ",
-    "article_body_text_208": "Oxford Academic",
-    "article_body_text_209": "[3]",
-    "article_body_text_210": " Franke, Richard W. and Barbara H. Chasin (1994). ",
-    "article_body_text_211": "Kerala: Radical Reform as Development in an Indian State",
-    "article_body_text_212": ". Second edition. Food First Books. ",
-    "article_body_text_213": "ERIC — full text (PDF)",
-    "article_body_text_214": "[4]",
-    "article_body_text_215": " Marx, Karl (1867). ",
-    "article_body_text_216": "Capital: A Critique of Political Economy",
-    "article_body_text_217": ", Volume I, especially Chapters 6-9 and 15. ",
-    "article_body_text_218": "Marxists Internet Archive — Capital, Volume I",
-    "article_body_text_219": ".",
-    "article_body_text_220": "[5]",
-    "article_body_text_221": " Marx, Karl (1894). ",
-    "article_body_text_222": "Capital",
-    "article_body_text_223": ", Volume III, Chapter 48, The Trinity Formula. Edited by Friedrich Engels. ",
-    "article_body_text_224": "Primary text",
-    "article_body_text_225": ".",
-    "article_body_text_226": "[6]",
-    "article_body_text_227": " Keynes, John Maynard (1930). Economic Possibilities for our Grandchildren. Subsequently collected in ",
-    "article_body_text_228": "Essays in Persuasion",
-    "article_body_text_229": " (1931). Primary essay, especially the discussion of absolute and relative needs and the fifteen-hour week. ",
-    "article_body_text_230": "Yale University — original essay (PDF)",
-    "article_body_text_231": "[7]",
-    "article_body_text_232": " Ostrom, Elinor (1990). ",
-    "article_body_text_233": "Governing the Commons: The Evolution of Institutions for Collective Action",
-    "article_body_text_234": ". Cambridge University Press, especially Chapter 3. ",
-    "article_body_text_235": "DOI: 10.1017/CBO9780511807763",
-    "article_body_text_236": ".",
-    "article_body_text_237": "[8]",
-    "article_body_text_238": " Sen, Amartya (1999). ",
-    "article_body_text_239": "Development as Freedom",
-    "article_body_text_240": ". Alfred A. Knopf / Oxford University Press. Introduction and Chapters 1-2. ",
-    "article_body_text_241": "Oxford University Press — book page",
-    "article_body_text_242": "[9]",
-    "article_body_text_243": " Daly, Herman E. (1996). ",
-    "article_body_text_244": "Beyond Growth: The Economics of Sustainable Development",
-    "article_body_text_245": ". Beacon Press. ",
-    "article_body_text_246": "Beacon Press — paperback edition (1997)",
-    "article_body_text_247": "[10]",
-    "article_body_text_248": " Raworth, Kate (2012). ",
-    "article_body_text_249": "A Safe and Just Space for Humanity: Can We Live Within the Doughnut?",
-    "article_body_text_250": " Oxfam Discussion Paper. ",
-    "article_body_text_251": "Oxfam Policy & Practice",
-    "article_body_text_252": ".",
-    "article_body_text_253": "[11]",
-    "article_body_text_254": "Stanford Encyclopedia of Philosophy",
-    "article_body_text_255": ". Socialism. Sections on socialist principles, capitalism and institutional models. ",
-    "article_body_text_256": "Academic reference",
-    "article_body_text_257": ".",
-    "article_body_text_258": "[12]",
-    "article_body_text_259": " Marx, Karl (1875). ",
-    "article_body_text_260": "Critique of the Gotha Programme",
-    "article_body_text_261": ", Part I. ",
-    "article_body_text_262": "Primary text",
-    "article_body_text_263": ".",
-    "article_body_text_264": "[13]",
-    "article_body_text_265": " Keynes, John Maynard (1936). ",
-    "article_body_text_266": "The General Theory of Employment, Interest and Money",
-    "article_body_text_267": ". Macmillan, especially Chapters 2-3. ",
-    "article_body_text_268": "Duke University — selected chapters (PDF)",
-    "article_body_text_269": "[14]",
-    "article_body_text_270": " Ostrom, Elinor (2009). ",
-    "article_body_text_271": "Beyond Markets and States: Polycentric Governance of Complex Economic Systems",
-    "article_body_text_272": ". Nobel Prize lecture, 8 December 2009. ",
-    "article_body_text_273": "Nobel Prize",
-    "article_body_text_274": ".",
-    "article_body_text_275": "[15]",
-    "article_body_text_276": " United Nations Development Programme (1990). ",
-    "article_body_text_277": "Human Development Report 1990: Concept and Measurement of Human Development",
-    "article_body_text_278": ". ",
-    "article_body_text_279": "UNDP report",
-    "article_body_text_280": ".",
-    "article_body_text_281": "[16]",
-    "article_body_text_282": " Sen, Amartya (1981). ",
-    "article_body_text_283": "Poverty and Famines: An Essay on Entitlement and Deprivation",
-    "article_body_text_284": ". Clarendon Press, especially Chapters 1-2. ",
-    "article_body_text_285": "Oxford Academic — book DOI (1983 edition)",
-    "article_body_text_286": "[17]",
-    "article_body_text_287": " Daly, Herman E. (1992). Allocation, distribution, and scale: towards an economics that is efficient, just, and sustainable. ",
-    "article_body_text_288": "Ecological Economics",
-    "article_body_text_289": ", 6(3), 185-193. ",
-    "article_body_text_290": "DOI: 10.1016/0921-8009(92)90024-M",
-    "article_body_text_291": "90024-M).",
-    "article_body_text_292": "[18]",
-    "article_body_text_293": " Hamid, araf Karsh (2026). ",
-    "article_body_text_294": "ZETO Prosperity Index (ZPI), Version 01",
-    "article_body_text_295": ". Unpublished proposed measurement framework. Source for the equation, weights, indicators and constitutional test.",
-    "article_body_text_296": "[19]",
-    "article_body_text_297": " Raworth, Kate (2017). ",
-    "article_body_text_298": "Doughnut Economics: Seven Ways to Think Like a 21st-Century Economist",
-    "article_body_text_299": ". Random House Business / Chelsea Green Publishing. ",
-    "article_body_text_300": "Chelsea Green Publishing — paperback edition (2018)",
-    "article_body_text_301": "[20]",
-    "article_body_text_302": " Rockström, Johan et al. (2009). A safe operating space for humanity. ",
-    "article_body_text_303": "Nature",
-    "article_body_text_304": ", 461, 472-475. ",
-    "article_body_text_305": "DOI: 10.1038/461472a",
-    "article_body_text_306": ".",
-    "article_body_text_307": "[21]",
-    "article_body_text_308": " Stiglitz, Joseph E., Amartya Sen and Jean-Paul Fitoussi (2009). ",
-    "article_body_text_309": "Report by the Commission on the Measurement of Economic Performance and Social Progress",
-    "article_body_text_310": ". ",
-    "article_body_text_311": "Statistics Netherlands — full report (PDF)",
-    "article_body_text_312": "[22]",
-    "article_body_text_313": " United Nations et al. (2021). ",
-    "article_body_text_314": "System of Environmental-Economic Accounting — Ecosystem Accounting",
-    "article_body_text_315": ". ",
-    "article_body_text_316": "UN SEEA",
-    "article_body_text_317": ".",
-    "article_body_text_318": "[23]",
-    "article_body_text_319": " Wang, Robin R. ",
-    "article_body_text_320": "Yinyang (Yin-Yang)",
-    "article_body_text_321": ". Internet Encyclopedia of Philosophy — Explains the Chinese philosophical concept of complementary forces, their interdependence, interaction, harmony and dynamic balance. ",
-    "article_body_text_322": "Internet Encyclopedia of Philosophy",
-    "article_body_text_323": "."
-  },
-  "media": {
-    "article_body_image_001": {
-      "src": "assets/zeto-socialism.jpeg",
-      "alt": "ZETO Planet and Socialism"
+  "sections": [
+    {
+      "order": 1,
+      "id": "ce166cd5-e3a6-4828-86da-667b028525cc",
+      "columns": 1,
+      "alignment": "left",
+      "type": "Page",
+      "category": "THE ORIGIN",
+      "variant": "hero",
+      "title1": {
+        "text": "Different ideas.",
+        "fontSize": "clamp(43px,5.2vw,73px)",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": {
+        "text": "A shared question.",
+        "fontSize": "clamp(43px,5.2vw,73px)",
+        "color": "#278648",
+        "bold": true,
+        "italic": true
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "How can we organise economic and social life so that technology, institutions and collective resources advance human freedom within ecological limits?"
+        },
+        {
+          "type": "link",
+          "column": 1,
+          "text": "Explore the research ↓",
+          "href": "#read"
+        }
+      ]
     },
-    "article_body_image_002": {
-      "src": "assets/zeto-yin-yang.jpeg",
-      "alt": "zeto-banner"
+    {
+      "order": 2,
+      "id": "2c74b4c1-520c-42a4-b96f-73e3556a0000",
+      "columns": 3,
+      "alignment": "left",
+      "type": "Card",
+      "category": "SIX INTELLECTUAL INFLUENCES",
+      "variant": "thinkers",
+      "title1": null,
+      "title2": null,
+      "content": [
+        {
+          "type": "person",
+          "column": 1,
+          "name": "Karl Marx",
+          "description": "Ownership & freedom"
+        },
+        {
+          "type": "person",
+          "column": 2,
+          "name": "J. M. Keynes",
+          "description": "Technology & time"
+        },
+        {
+          "type": "person",
+          "column": 3,
+          "name": "Elinor Ostrom",
+          "description": "Collective governance"
+        },
+        {
+          "type": "person",
+          "column": 1,
+          "name": "Amartya Sen",
+          "description": "Human capabilities"
+        },
+        {
+          "type": "person",
+          "column": 2,
+          "name": "Herman Daly",
+          "description": "Ecological limits"
+        },
+        {
+          "type": "person",
+          "column": 3,
+          "name": "Kate Raworth",
+          "description": "Social & ecological bounds"
+        }
+      ]
     },
-    "article_body_image_003": {
-      "src": "assets/marx.jpeg",
-      "alt": "zeto-i1"
+    {
+      "order": 3,
+      "id": "13f97c4e-f50d-408a-9664-c817c079c9ba",
+      "columns": 1,
+      "alignment": "left",
+      "type": "Page",
+      "category": "Introduction",
+      "variant": "article",
+      "title1": {
+        "text": "ZETO Planet - The Origin",
+        "fontSize": "30px",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": null,
+      "content": [
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "1. From Economic Growth to the Progress of Civilization",
+          "anchor": "1-from-economic-growth-to-the-progress-of-civilization"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "The history of democratic socialism raises a fundamental question about development: <strong>should the economy be evaluated primarily by the wealth it produces, or by the freedom, security and opportunities it creates for people?</strong> The Kerala Model of Development provides a context for examining the role of public action, education, healthcare and democratic participation in human development. ZETO Planet extends this inquiry into a hypothetical planetary civilization in which the well-being of humanity and nature becomes the objective of economic activity. [1][2][3]"
+        },
+        {
+          "type": "image",
+          "column": 1,
+          "image": {
+            "src": "assets/zeto-socialism.jpeg",
+            "alt": "ZETO Planet and Socialism"
+          }
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "<em>Figure E.1 — ZETO Planet and Socialism: ideological relationships, economic mechanisms and intellectual influences. [1]</em>"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "ZETO Planet is a proposed constitutional, cooperative and ecological economic model. It combines democratic worker ownership of essential production, regulated private enterprise in non-essential sectors, universal public services, collective accumulation of Public Wealth and the distribution of technological gains."
+        },
+        {
+          "type": "heading",
+          "level": 5,
+          "text": "1.1 The Two Guiding Dimensions of ZETO",
+          "anchor": "1-1-the-two-guiding-dimensions-of-zeto"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "ZETO Planet draws a philosophical parallel with the ancient Chinese concept of <strong>Yin-Yang</strong>, which represents the <strong>interdependence of complementary forces and the dynamic balance through which harmony is maintained</strong>. Rather than existing in isolation, these forces coexist, interact and influence one another. Similarly, ZETO's two guiding dimensions are inseparable objectives that together define the purpose of human civilisation. [1][23]"
+        },
+        {
+          "type": "image",
+          "column": 1,
+          "image": {
+            "src": "assets/zeto-yin-yang.jpeg",
+            "alt": "zeto-banner"
+          }
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "The two dimensions provide a common framework for evaluating the consequences of human activity. For example, agricultural development must be assessed not merely by its ability to increase food production, but also by its capacity to preserve soil fertility, water resources and biodiversity, while ensuring the dignity, economic security and freedom of agricultural workers. <strong>Ecological sustainability and freedom from exploitation thus become complementary criteria for evaluating every economic, technological and institutional decision within ZETO Planet.</strong> [1][9][19]"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "This balance does not imply a compromise between ecological protection and economic growth. Instead, it establishes a harmonious relationship in which economic activity, technological advancement and social institutions operate within ecological boundaries while advancing the well-being of all living organisms. [1][9][19][20]"
+        },
+        {
+          "type": "quote",
+          "column": 1,
+          "text": "\n<strong>Nature sustains life; life must protect nature. Neither can thrive at the expense of the other.</strong>\n"
+        },
+        {
+          "type": "list",
+          "column": 1,
+          "ordered": false,
+          "items": [
+            "Its 20 constitutional articles,",
+            "20 structural-risk rules and",
+            "7 automation rules"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "are designed to translate these objectives into enforceable institutions. [1]"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "The intellectual foundations of this proposal can be examined through <strong>six thinkers: Karl Marx on ownership and freedom from necessary labour; John Maynard Keynes on technological progress and working time; Elinor Ostrom on collective governance; Amartya Sen on human capabilities and freedom; Herman Daly on the ecological limits of economic activity; and Kate Raworth on social foundations and ecological ceilings</strong>. Their contributions arise from different intellectual traditions. ZETO brings selected ideas into a common framework without treating those traditions as identical. [4][5][6][7][8][9][10]"
+        }
+      ],
+      "anchor": "1-from-economic-growth-to-the-progress-of-civilization",
+      "headingLevel": 3
     },
-    "article_body_image_004": {
-      "src": "assets/keynes.jpeg",
-      "alt": "zeto-i2"
+    {
+      "order": 4,
+      "id": "aad43073-d805-4700-869f-8cfb850e79cb",
+      "columns": 1,
+      "alignment": "left",
+      "type": "Page",
+      "category": "Karl Marx (1818-1883) — Ownership, Exploitation and Human Freedom",
+      "variant": "article",
+      "title1": {
+        "text": "2. Karl Marx (1818-1883) — Ownership, Exploitation and Human Freedom",
+        "fontSize": "30px",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": null,
+      "content": [
+        {
+          "type": "image",
+          "column": 1,
+          "image": {
+            "src": "assets/marx.jpeg",
+            "alt": "zeto-i1"
+          }
+        },
+        {
+          "type": "heading",
+          "level": 5,
+          "text": "2.1 Ownership of the Means of Production",
+          "anchor": "2-1-ownership-of-the-means-of-production"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "In <em>Capital</em>, Volume I (1867), Karl Marx examined the relationship between capital and labour under capitalist production. His theory of surplus value distinguishes the value of labour-power from the value created through its use in production. In this analysis, workers sell their labour-power for wages while owners of capital control the production process and appropriate surplus value. The issue is therefore not merely the distribution of income after production, but the social relations through which production itself is organized. [4]"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "Marx's analysis provides an intellectual basis for asking who owns the productive assets that make technological progress possible and who receives the resulting gains. Machinery can increase output per unit of labour, but the ownership and organization of production influence whether that improvement results in higher profits, higher wages, shorter working hours or displacement of workers. Marx examined the contradictory consequences of machinery under capitalist production in Chapter 15 of <em>Capital</em>, Volume I. [4]"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "ZETO addresses this question through democratic worker ownership in designated essential sectors, including agriculture, dairy, food processing, storage and distribution. Workers participate in the governance of productive institutions and the allocation of their surpluses. Private enterprises remain permissible in non-essential sectors, subject to rules against exploitation and concentration of economic power. This is a selective application of social ownership rather than the abolition of all capitalist ownership. [1][4][11]"
+        },
+        {
+          "type": "heading",
+          "level": 5,
+          "text": "2.2 The Realm of Freedom",
+          "anchor": "2-2-the-realm-of-freedom"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "In <em>Capital</em>, Volume III, Chapter 48, Marx distinguished the realm of necessity from the realm of freedom. Even an association of producers must undertake material production to sustain life. Freedom within this sphere involves collectively and rationally regulating production and minimizing the expenditure of human energy under conditions worthy of human beings. Beyond necessary labour lies the opportunity for the development of human capacities as an end in itself. <strong>Marx identified the shortening of the working day as a basic prerequisite for this freedom</strong>. [5]"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "Article XIX of ZETO's Constitution translates this aspiration into the Automation Rule Book. <strong>Verified productivity improvements are intended to reduce necessary working time while protecting ordinary income and employment</strong>. Workers whose tasks become obsolete are entitled to suitable redeployment or paid transition rather than a guarantee that every obsolete task will continue indefinitely. The objective is to distribute the benefits of technological progress in the form of time as well as material prosperity. [1][5]"
+        },
+        {
+          "type": "heading",
+          "level": 5,
+          "text": "2.3 Distribution According to Need",
+          "anchor": "2-3-distribution-according-to-need"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "In the <em>Critique of the Gotha Programme</em> (1875), Marx distinguished the lower and higher phases of communist society. <strong>The higher phase envisages a society in which productive capacity and social conditions permit distribution according to need rather than an individual's labour contribution alone</strong>. Marx did not present this principle as an immediate administrative rule applicable regardless of productive capacity. [12]"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "<strong>ZETO incorporates a limited form of need-based provision through universal education, healthcare and free urban public transport</strong>. Access to these services is not conditional on employment or private wealth. However, <strong>ZETO retains currency, markets, prices and private enterprise in non-essential sectors</strong>. Its constitutional arrangements therefore share some of Marx's aspirations without constituting the higher phase of communist society described in the <em>Critique of the Gotha Programme</em>. [1][12]"
+        }
+      ],
+      "anchor": "karl-marx",
+      "headingLevel": 4
     },
-    "article_body_image_005": {
-      "src": "assets/ostrom.jpeg",
-      "alt": "zeto-i3"
+    {
+      "order": 5,
+      "id": "97e9d0bd-b47f-4f69-88f4-b36cf1744986",
+      "columns": 1,
+      "alignment": "left",
+      "type": "Page",
+      "category": "John Maynard Keynes (1883-1946) — Technology and the Fifteen-Hour Working Week",
+      "variant": "article",
+      "title1": {
+        "text": "3. John Maynard Keynes (1883-1946) — Technology and the Fifteen-Hour Working Week",
+        "fontSize": "30px",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": null,
+      "content": [
+        {
+          "type": "image",
+          "column": 1,
+          "image": {
+            "src": "assets/keynes.jpeg",
+            "alt": "zeto-i2"
+          }
+        },
+        {
+          "type": "heading",
+          "level": 5,
+          "text": "3.1 Economic Possibilities for Future Generations",
+          "anchor": "3-1-economic-possibilities-for-future-generations"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "In his 1930 essay <em>Economic Possibilities for our Grandchildren</em>, John Maynard Keynes examined how capital accumulation and technological improvement might transform the economic conditions of future generations. He envisaged the possibility that, over approximately a century, rising productive capacity could substantially reduce the burden of satisfying material needs. In that context <strong>he discussed three-hour shifts or a fifteen-hour working week as a possible way of sharing the remaining necessary work</strong>. This was a conditional vision, not a guaranteed prediction. [6]"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "<strong>Keynes distinguished absolute needs from relative needs associated with one's position in society</strong>. He anticipated that satisfying absolute needs could create opportunities to devote more energy to non-economic purposes, while recognizing that the pursuit of relative status might continue. His essay consequently raised a question beyond the mechanics of production: how would humanity use the freedom made possible by economic abundance? [6]"
+        },
+        {
+          "type": "heading",
+          "level": 5,
+          "text": "3.2 From Productivity Gains to an Automation Dividend",
+          "anchor": "3-2-from-productivity-gains-to-an-automation-dividend"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "ZETO converts the <strong>possibility of shorter working hours into a proposed institutional obligation</strong>. If a factory produces the same output with half the labour hours after automation, the productivity gain creates scope for reducing working time. Whether that reduction can be sustained with protected pay depends on investment costs, maintenance, output demand and the distribution of the resulting surplus. ZETO requires these factors to be assessed rather than assuming that every technological improvement automatically releases an identical amount of leisure. [1][6]"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "The <strong>Automation Rule Book establishes employment continuity, a time dividend, income protection, worker voice, lifelong learning, fair entry and investment continuity</strong>. These seven safeguards seek to ensure that the benefits of automation are not confined to existing owners or incumbent cooperative members. They also recognize that care, education and other labour-intensive services may require additional staffing and public investment to achieve comparable improvements in working conditions. [1]"
+        },
+        {
+          "type": "heading",
+          "level": 5,
+          "text": "3.3 Employment and Economic Stability",
+          "anchor": "3-3-employment-and-economic-stability"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "In <em>The General Theory of Employment, Interest and Money</em> (1936), Keynes challenged the assumption that a market economy necessarily generates full employment. His analysis of effective demand and investment established a theoretical basis for understanding persistent involuntary unemployment and the role of macroeconomic policy. <strong>Keynes's contribution is distinct from Marx's analysis of ownership: it addresses how an economy can operate below its productive and employment potential</strong>. [13]"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "ZETO combines <strong>employment protection with macroeconomic coordination, productive investment and a sovereign fiat currency</strong>. Its monetary framework seeks long-run price-level stability, while recognizing that spending must be constrained by real productive capacity and ecological limits. These arrangements are ZETO's own proposals; its MMT-informed monetary framework should not be attributed directly to Keynes. [1][13]"
+        }
+      ],
+      "anchor": "john-maynard-keynes",
+      "headingLevel": 4
     },
-    "article_body_image_006": {
-      "src": "assets/sen.jpeg",
-      "alt": "zeto-i4"
+    {
+      "order": 6,
+      "id": "f63633fd-77f4-46ad-98ea-1f74acf8877e",
+      "columns": 1,
+      "alignment": "left",
+      "type": "Page",
+      "category": "Elinor Ostrom (1933-2012) — Collective Governance and Economic Democracy",
+      "variant": "article",
+      "title1": {
+        "text": "4. Elinor Ostrom (1933-2012) — Collective Governance and Economic Democracy",
+        "fontSize": "30px",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": null,
+      "content": [
+        {
+          "type": "image",
+          "column": 1,
+          "image": {
+            "src": "assets/ostrom.jpeg",
+            "alt": "zeto-i3"
+          }
+        },
+        {
+          "type": "heading",
+          "level": 5,
+          "text": "4.1 Beyond the State and the Market",
+          "anchor": "4-1-beyond-the-state-and-the-market"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "In <em>Governing the Commons</em> (1990), Elinor Ostrom examined <strong>how communities manage common-pool resources such as irrigation systems, fisheries and forests. Her research challenged the assumption that shared resources must invariably be privatized or controlled by a centralized state to prevent depletion</strong>. She documented institutional arrangements through which resource users could establish rules, monitor behaviour and resolve conflicts collectively. [7]"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "Ostrom identified recurring design principles in long-enduring institutions, including clearly defined boundaries, locally appropriate rules, participation in rule-making, accountable monitoring, graduated sanctions, accessible conflict-resolution mechanisms, recognition of the right to organize and nested institutions for larger systems. <strong>These principles were derived from the study of common-pool resource governance, rather than proposed as a universal blueprint for every enterprise</strong>. [7][14]"
+        },
+        {
+          "type": "heading",
+          "level": 5,
+          "text": "4.2 Worker Cooperatives and Community Stewardship",
+          "anchor": "4-2-worker-cooperatives-and-community-stewardship"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "ZETO's <strong>cooperative economy shares Ostrom's emphasis on participation, locally informed rules and accountable institutions</strong>. Essential production is <strong>organized through democratically governed worker cooperatives, while regional institutions retain authority over practical service delivery</strong>. Planetary institutions coordinate common standards, strategic reserves and responses to systemic emergencies. The intention is to combine local knowledge and participation with coordination at the scale required by the problem. [1][7][14]"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "Collective ownership alone does not guarantee democratic governance. <strong>A cooperative can exclude new members, accumulate monopoly power or become dominated by its management. ZETO's structural-risk rules therefore provide for transparent accounts, open and fair membership, independent oversight, corrective action and judicial review</strong>. These safeguards extend Ostrom's institutional insights into a different setting; the success of common-pool resource governance does not by itself establish the viability of an entire cooperative planetary economy. [1][7]"
+        }
+      ],
+      "anchor": "elinor-ostrom",
+      "headingLevel": 4
     },
-    "article_body_image_007": {
-      "src": "assets/daly.jpeg",
-      "alt": "zeto-i5"
+    {
+      "order": 7,
+      "id": "3720865e-ca40-4ef2-ac58-ea31470b43ac",
+      "columns": 1,
+      "alignment": "left",
+      "type": "Page",
+      "category": "Amartya Sen (1933-) — Development as Freedom",
+      "variant": "article",
+      "title1": {
+        "text": "5. Amartya Sen (1933-) — Development as Freedom",
+        "fontSize": "30px",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": null,
+      "content": [
+        {
+          "type": "image",
+          "column": 1,
+          "image": {
+            "src": "assets/sen.jpeg",
+            "alt": "zeto-i4"
+          }
+        },
+        {
+          "type": "heading",
+          "level": 5,
+          "text": "5.1 From Income to Human Capabilities",
+          "anchor": "5-1-from-income-to-human-capabilities"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "Amartya Sen's capability approach distinguishes the resources people possess from the substantive opportunities they have to live lives they value. Income is an important means, but individuals differ in their ability to convert income and resources into health, mobility, education and participation. In <em>Development as Freedom</em> (1999), Sen examined <strong>development as the expansion of substantive freedoms, including political freedoms, economic facilities, social opportunities, transparency guarantees and protective security</strong>. [8]"
+        },
+        {
+          "type": "quote",
+          "column": 1,
+          "text": "\nThis perspective helps explain why GDP and GDP per capita cannot provide a complete account of development.\n"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "An increase in average output does not establish whether individuals can obtain healthcare, participate in public life or live without avoidable deprivation. <strong>The Human Development Index, introduced in the UNDP's <em>Human Development Report 1990</em>, broadened conventional income-based measurement by emphasizing health, education and income</strong>. [8][15]"
+        },
+        {
+          "type": "heading",
+          "level": 5,
+          "text": "5.2 Entitlements and Access to Essential Goods",
+          "anchor": "5-2-entitlements-and-access-to-essential-goods"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "In <em>Poverty and Famines</em> (1981), Sen examined famine through the concept of entitlements: the alternative bundles of goods a person can command through production, exchange and other recognized arrangements. His analysis showed why food availability alone is insufficient to explain starvation; people may lose the ability to acquire food even when aggregate supplies have not declined proportionately. [16]"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "ZETO responds to this distinction <strong>by treating essential-goods security as a question of actual access as well as production</strong>. Strategic reserves, reliable distribution and emergency need-based allocation are <strong>intended to prevent shortages from becoming exclusion through scarcity-driven price increases</strong>. Universal education, healthcare and urban mobility similarly seek to ensure that access to fundamental services is not determined solely by purchasing power. [1][16]"
+        },
+        {
+          "type": "heading",
+          "level": 5,
+          "text": "5.3 Democracy, Public Action and Freedom of Time",
+          "anchor": "5-3-democracy-public-action-and-freedom-of-time"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "In <em>India: Development and Participation</em> (2002), Jean Drèze and Amartya Sen examined the importance of social opportunities, public action and democratic participation in development. Their work provides a connection between the study of Kerala's development experience and the broader capability approach. Public provision and democratic participation matter because they can expand what individuals are actually able to do, rather than merely increasing aggregate income. [2][8]"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "ZETO extends <strong>this perspective through its Human Well-being Index, which includes health, education, material security, equality, mental well-being, mobility, personal safety, fundamental freedoms, democratic participation and freedom of time</strong>. The latter recognizes that the time released through technological advancement can expand opportunities for family life, learning, recreation and community participation. These are proposed ZETO indicators informed by the capability perspective, not an index developed by Sen himself. [1][8]"
+        }
+      ],
+      "anchor": "amartya-sen",
+      "headingLevel": 4
     },
-    "article_body_image_008": {
-      "src": "assets/raworth.jpeg",
-      "alt": "zeto-i6"
+    {
+      "order": 8,
+      "id": "33464e8f-15e0-4d49-90bc-411a3e99f078",
+      "columns": 1,
+      "alignment": "left",
+      "type": "Page",
+      "category": "Herman Daly (1938-2022) — The Economy Within Nature",
+      "variant": "article",
+      "title1": {
+        "text": "6. Herman Daly (1938-2022) — The Economy Within Nature",
+        "fontSize": "30px",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": null,
+      "content": [
+        {
+          "type": "image",
+          "column": 1,
+          "image": {
+            "src": "assets/daly.jpeg",
+            "alt": "zeto-i5"
+          }
+        },
+        {
+          "type": "heading",
+          "level": 5,
+          "text": "6.1 Sustainable Scale, Fair Distribution and Efficient Allocation",
+          "anchor": "6-1-sustainable-scale-fair-distribution-and-efficient-allocation"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "Herman Daly's ecological economics treats the <strong>economy as a subsystem of a finite ecological system</strong>. In <em>Beyond Growth</em> (1996), Daly distinguished the physical expansion of the economy from qualitative development. An economy cannot indefinitely expand its material and energy throughput within a finite biosphere, although improvements in knowledge, efficiency and quality of life remain possible. [9]"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "<strong>Daly distinguished three economic problems: sustainable scale, fair distribution and efficient allocation</strong>. Market prices can assist allocation, but efficient allocation alone does not determine whether the total scale of resource use is ecologically sustainable or whether the distribution of resources is just. These are distinct objectives requiring distinct institutional arrangements. [9][17]"
+        },
+        {
+          "type": "heading",
+          "level": 5,
+          "text": "6.2 Nature First — ZETO's Constitutional Hierarchy",
+          "anchor": "6-2-nature-first-zeto-s-constitutional-hierarchy"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "<strong>ZETO places ecological integrity first, human well-being second, sustainable production third, and wealth and economic growth fourth</strong>. Economic growth remains permissible where it improves human outcomes and respects ecological limits. It is not an independent justification for destroying ecosystems or transferring environmental costs to future generations. This constitutional hierarchy reflects a parallel with Daly's distinction between sustainable scale and economic allocation. [1][9][17]"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "<strong>The Nature Well-being Index operationalizes this priority through indicators covering climate stability, air quality, freshwater, forests, biodiversity, soils, oceans, clean energy, circular resource use and ecological restoration</strong>. ZETO's constitutional prosperity test further requires binding ecological limits to be respected even when the composite prosperity score increases. The numerical weights and enforcement mechanisms are specific to ZETO and remain subject to scientific assessment and democratic approval. [1][18]"
+        }
+      ],
+      "anchor": "herman-daly",
+      "headingLevel": 4
     },
-    "article_body_image_009": {
-      "src": "assets/six-thinkers.jpeg",
-      "alt": "zeto-6"
+    {
+      "order": 9,
+      "id": "8a0acff6-b5c9-4127-98f4-e846dce4596a",
+      "columns": 1,
+      "alignment": "left",
+      "type": "Page",
+      "category": "Kate Raworth (1970-) — Social Foundations and Ecological Ceilings",
+      "variant": "article",
+      "title1": {
+        "text": "7. Kate Raworth (1970-) — Social Foundations and Ecological Ceilings",
+        "fontSize": "30px",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": null,
+      "content": [
+        {
+          "type": "image",
+          "column": 1,
+          "image": {
+            "src": "assets/raworth.jpeg",
+            "alt": "zeto-i6"
+          }
+        },
+        {
+          "type": "heading",
+          "level": 5,
+          "text": "7.1 Doughnut Economics",
+          "anchor": "7-1-doughnut-economics"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "Kate Raworth's 2012 Oxfam discussion paper <em>A Safe and Just Space for Humanity</em> and her 2017 book <em>Doughnut Economics</em> combine a social foundation with an ecological ceiling. <strong>The social foundation represents the conditions necessary for people to live with dignity, while the ecological ceiling represents limits beyond which human activity risks destabilizing Earth's life-support systems</strong>. The space between them represents a proposed safe and just space for humanity. [10][19]"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "The framework draws on the <strong>planetary boundaries research initiated by Johan Rockström and colleagues in 2009</strong>. It changes the question <strong>from how to maximize economic growth to how to meet human needs within ecological limits</strong>. Raworth also emphasizes designing economies to be distributive and regenerative, rather than treating redistribution and environmental repair solely as responses to damage already created. [19][20]"
+        },
+        {
+          "type": "heading",
+          "level": 5,
+          "text": "7.2 From a Safe and Just Space to a Constitutional Framework",
+          "anchor": "7-2-from-a-safe-and-just-space-to-a-constitutional-framework"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "<strong>ZETO shares the objective of meeting human needs without exceeding ecological limits. Its universal services and essential-goods guarantees correspond broadly to the social foundation, while its Nature First principle and ecological stewardship obligations correspond to the ecological ceiling</strong>. Its worker cooperatives, automation dividend and Public Wealth mechanisms seek to distribute economic gains through the organization of production and ownership as well as through taxation. [1][19]"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "ZETO adds a proposed constitutional and institutional architecture: enforceable rights, independent accountability, a structural-risk rule book, periodic constitutional renewal and a composite prosperity index. These are ZETO's own design choices, not provisions prescribed by Doughnut Economics. The two frameworks share objectives but differ in their scope and institutional specificity. [1][19]"
+        }
+      ],
+      "anchor": "kate-raworth",
+      "headingLevel": 4
     },
-    "article_body_image_010": {
-      "src": "assets/zeto-position.jpeg",
-      "alt": "zeto-position"
+    {
+      "order": 10,
+      "id": "f48540dc-d847-415f-bb26-cc8908fdab02",
+      "columns": 1,
+      "alignment": "left",
+      "type": "Page",
+      "category": "The Convergence of Six Intellectual Traditions",
+      "variant": "article",
+      "title1": {
+        "text": "8. The Convergence of Six Intellectual Traditions",
+        "fontSize": "30px",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": null,
+      "content": [
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "The six thinkers address different dimensions of the same broad inquiry: <strong>the ownership of production, the distribution of technological gains, the governance of shared resources, the expansion of human freedom, the sustainable scale of the economy and the relationship between social needs and ecological boundaries</strong>. Their ideas need not be accepted as a single ideological doctrine to inform the design of ZETO. [4][5][6][7][8][9][19]"
+        },
+        {
+          "type": "image",
+          "column": 1,
+          "image": {
+            "src": "assets/six-thinkers.jpeg",
+            "alt": "zeto-6"
+          }
+        }
+      ],
+      "anchor": "8-the-convergence-of-six-intellectual-traditions",
+      "headingLevel": 4
+    },
+    {
+      "order": 11,
+      "id": "aa343265-5dca-408a-9b22-e8c446d6f377",
+      "columns": 1,
+      "alignment": "left",
+      "type": "Page",
+      "category": "Where Does ZETO Lie — From Socialism to Democratic Socialism to Communism?",
+      "variant": "article",
+      "title1": {
+        "text": "9. Where Does ZETO Lie — From Socialism to Democratic Socialism to Communism?",
+        "fontSize": "30px",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": null,
+      "content": [
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "Socialism is a broad family of traditions concerned with social ownership or control of productive resources. Democratic socialism combines socialist objectives with democratic governance and political freedom. Social democracy generally retains a predominantly capitalist economy while pursuing social protection, redistribution and regulation. <strong>Communism, in Marx's higher-phase conception, envisages common ownership and distribution according to need in a classless society</strong>. These are not necessarily successive stages through which every society must pass. [11][12]"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "ZETO shares the universal-service commitments of social democracy, the worker ownership of cooperative socialism, the political and economic democracy of democratic socialism, and the long-term aspirations of communism concerning freedom from necessary labour and the elimination of class divisions. The retention of regulated private enterprise in non-essential sectors, markets and sovereign currency represents a transitional economic arrangement rather than a permanent commitment to capitalist ownership."
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "By placing the means of production of essential goods and services under collective ownership and democratic control, ZETO establishes the institutional foundation for this transition. <strong>As its economic, social and democratic institutions mature, the means of production in non-essential sectors can progressively move towards collective ownership through democratic processes, positioning ZETO Planet as an evolutionary bridge between socialism and communism.</strong> [1][5][11][12]"
+        },
+        {
+          "type": "image",
+          "column": 1,
+          "image": {
+            "src": "assets/zeto-position.jpeg",
+            "alt": "zeto-position"
+          }
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "A possible descriptive term for ZETO is <strong>Constitutional Ecological Democratic Socialism (CEDS)</strong>."
+        },
+        {
+          "type": "list",
+          "column": 1,
+          "ordered": true,
+          "items": [
+            "Constitutional refers to enforceable rights and independent accountability;",
+            "Ecological refers to the primacy of nature;",
+            "Democratic refers to political freedom and worker participation; and",
+            "Socialism refers to social ownership of essential production and the expansion of collective wealth."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "This is a proposed analytical description, not an established school of economic thought. Whether ZETO meets definitions requiring predominantly social ownership would depend on the eventual ownership structure of its economy. [1][11]"
+        }
+      ],
+      "anchor": "9-where-does-zeto-lie-from-socialism-to-democratic-socialism-to-c",
+      "headingLevel": 4
+    },
+    {
+      "order": 12,
+      "id": "dc90d83a-1556-4ef6-a004-0ad55d2d7fcd",
+      "columns": 1,
+      "alignment": "left",
+      "type": "Page",
+      "category": "From Intellectual Ideas to Measurable Prosperity",
+      "variant": "article",
+      "title1": {
+        "text": "10. From Intellectual Ideas to Measurable Prosperity",
+        "fontSize": "30px",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": null,
+      "content": [
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "The ZETO Prosperity Index (ZPI) combines the Economic Strength Index (ESI), Human Well-being Index (HWI) and Nature Well-being Index (NWI). Each component is normalized to a scale of 0-100 and aggregated through a weighted geometric mean, assigning 25% to economic strength, 35% to human well-being and 40% to nature well-being. The weighting reflects ZETO's constitutional priorities rather than empirically established optimal weights. [1][18]"
+        },
+        {
+          "type": "formula",
+          "column": 1,
+          "text": "$$\nZPI = ESI^{0.25} \\times HWI^{0.35} \\times NWI^{0.40}\n$$"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "The index is intended to measure quarterly and annual progress through 30 indicator groups. Unlike GDP alone, it can register improvements in human freedom, material security and ecological health even when economic output remains unchanged. Its separate constitutional prosperity test prevents an increase in the numerical score from being certified as compliant prosperity if binding ecological limits or constitutional guarantees are violated. Quarterly estimates, annual verification and public disclosure are necessary to make the framework accountable. [1][18]"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "The proposed framework draws on the broader movement towards measuring development beyond GDP, including human development, environmental-economic accounting and the recommendations of the Commission on the Measurement of Economic Performance and Social Progress. Its comparative advantage is conceptual breadth and the explicit constitutional safeguard; its statistical reliability and practical superiority over existing indices have yet to be demonstrated. [15][18][21][22]"
+        }
+      ],
+      "anchor": "10-from-intellectual-ideas-to-measurable-prosperity",
+      "headingLevel": 4
+    },
+    {
+      "order": 13,
+      "id": "1a7da975-66ce-4b6b-a1bc-f21ec7e8f64e",
+      "columns": 1,
+      "alignment": "left",
+      "type": "Page",
+      "category": "Conclusion — What Should Civilization Aspire To?",
+      "variant": "article",
+      "title1": {
+        "text": "11. Conclusion — What Should Civilization Aspire To?",
+        "fontSize": "30px",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": null,
+      "content": [
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "The study of democratic socialism and the Kerala Model of Development leads to a wider inquiry into the purpose of economic institutions. <strong>Marx's examination of ownership and necessary labour, Keynes's vision of technological abundance, Ostrom's research on collective governance, Sen's conception of development as freedom, Daly's ecological economics and Raworth's safe and just space offer different intellectual foundations for that inquiry</strong>. ZETO Planet brings these perspectives together in a proposed constitutional framework rather than treating any single thinker as the source of all its mechanisms. [1][2][4][5][6][7][8][9][19]"
+        },
+        {
+          "type": "quote",
+          "column": 1,
+          "text": "\n<strong>ZETO does not reject production, innovation, markets or wealth creation. It seeks to redefine their purpose and establish rules governing their relationship to humanity and nature</strong>.\n"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "Its long-term direction is to reduce dependence on wage labour for basic survival, expand collectively owned wealth, distribute the benefits of automation and strengthen democratic community stewardship. Whether these objectives can be achieved depends on productive capacity, effective institutions, ecological science and the ability to prevent new concentrations of power. Drawing upon the historical evidence and development experiences documented throughout this book, across different societies, geographical regions and historical periods, ZETO Planet integrates principles, policies and institutional practices that have demonstrated their effectiveness in diverse contexts into a comprehensive framework for the future of humanity [1][11][12]"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "The question for future generations is therefore not simply how much wealth civilization can create, but what that wealth makes possible: how much necessary labour can be reduced, how widely freedom and security can be shared, and how effectively the natural systems that sustain life can be protected. [1][5][6][8][9][19]"
+        },
+        {
+          "type": "quote",
+          "column": 1,
+          "text": "\n<strong>Economic strength is the means, human well-being is the purpose, and ecological integrity is the foundation.</strong>\n"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "<em>Sources and further reading: <a href=\"#references-epilogue\">References: Zeto Planet - The Origin</a>.</em>"
+        }
+      ],
+      "anchor": "11-conclusion-what-should-civilization-aspire-to",
+      "headingLevel": 4
     }
-  },
-  "links": {
-    "page_hero_link_001": {
-      "href": "#read"
+  ],
+  "references": [
+    {
+      "id": "origin-ref-01",
+      "number": "[1]",
+      "bold": true,
+      "italic": false,
+      "hyperlinkText": "",
+      "hyperlink": "",
+      "citation": " Hamid, araf Karsh (2026). <em>ZETO Planet Model 3.3: A 50-Year Economic Constitution, Rule Book, and Institutional Framework</em>. Unpublished model manuscript, particularly Sections A-C, Parts II-VI and VIII, and Articles I-XX. Associated figure: <em>ZETO Planet  - The Origin</em>. Source for the proposed ZETO mechanisms.",
+      "remarks": ""
     },
-    "reading_section_link_001": {
-      "href": "#karl-marx"
+    {
+      "id": "origin-ref-02",
+      "number": "[2]",
+      "bold": true,
+      "italic": false,
+      "hyperlinkText": "Oxford Academic",
+      "hyperlink": "https://academic.oup.com/book/6815",
+      "citation": " Drèze, Jean and Amartya Sen (2002). <em>India: Development and Participation</em>. Oxford University Press. Discussions of social opportunities, public action and democratic participation. ",
+      "remarks": ""
     },
-    "reading_section_link_002": {
-      "href": "#john-maynard-keynes"
+    {
+      "id": "origin-ref-03",
+      "number": "[3]",
+      "bold": true,
+      "italic": false,
+      "hyperlinkText": "ERIC — full text (PDF)",
+      "hyperlink": "https://files.eric.ed.gov/fulltext/ED400149.pdf",
+      "citation": " Franke, Richard W. and Barbara H. Chasin (1994). <em>Kerala: Radical Reform as Development in an Indian State</em>. Second edition. Food First Books. ",
+      "remarks": ""
     },
-    "reading_section_link_003": {
-      "href": "#elinor-ostrom"
+    {
+      "id": "origin-ref-04",
+      "number": "[4]",
+      "bold": true,
+      "italic": false,
+      "hyperlinkText": "Marxists Internet Archive — Capital, Volume I",
+      "hyperlink": "https://www.marxists.org/archive/marx/works/1867-c1/",
+      "citation": " Marx, Karl (1867). <em>Capital: A Critique of Political Economy</em>, Volume I, especially Chapters 6-9 and 15. ",
+      "remarks": "."
     },
-    "reading_section_link_004": {
-      "href": "#amartya-sen"
+    {
+      "id": "origin-ref-05",
+      "number": "[5]",
+      "bold": true,
+      "italic": false,
+      "hyperlinkText": "Primary text",
+      "hyperlink": "https://www.marxists.org/archive/marx/works/1894-c3/ch48.htm",
+      "citation": " Marx, Karl (1894). <em>Capital</em>, Volume III, Chapter 48, The Trinity Formula. Edited by Friedrich Engels. ",
+      "remarks": "."
     },
-    "reading_section_link_005": {
-      "href": "#herman-daly"
+    {
+      "id": "origin-ref-06",
+      "number": "[6]",
+      "bold": true,
+      "italic": false,
+      "hyperlinkText": "Yale University — original essay (PDF)",
+      "hyperlink": "https://www.econ.yale.edu/smith/econ116a/keynes1.pdf",
+      "citation": " Keynes, John Maynard (1930). Economic Possibilities for our Grandchildren. Subsequently collected in <em>Essays in Persuasion</em> (1931). Primary essay, especially the discussion of absolute and relative needs and the fifteen-hour week. ",
+      "remarks": ""
     },
-    "reading_section_link_006": {
-      "href": "#kate-raworth"
+    {
+      "id": "origin-ref-07",
+      "number": "[7]",
+      "bold": true,
+      "italic": false,
+      "hyperlinkText": "DOI: 10.1017/CBO9780511807763",
+      "hyperlink": "https://doi.org/10.1017/CBO9780511807763",
+      "citation": " Ostrom, Elinor (1990). <em>Governing the Commons: The Evolution of Institutions for Collective Action</em>. Cambridge University Press, especially Chapter 3. ",
+      "remarks": "."
     },
-    "reading_section_link_007": {
-      "href": "#references-epilogue"
+    {
+      "id": "origin-ref-08",
+      "number": "[8]",
+      "bold": true,
+      "italic": false,
+      "hyperlinkText": "Oxford University Press — book page",
+      "hyperlink": "https://india.oup.com/product/development-as-freedom-9780195655261",
+      "citation": " Sen, Amartya (1999). <em>Development as Freedom</em>. Alfred A. Knopf / Oxford University Press. Introduction and Chapters 1-2. ",
+      "remarks": ""
     },
-    "article_body_link_001": {
-      "href": "#references-epilogue"
+    {
+      "id": "origin-ref-09",
+      "number": "[9]",
+      "bold": true,
+      "italic": false,
+      "hyperlinkText": "Beacon Press — paperback edition (1997)",
+      "hyperlink": "https://www.beacon.org/Beyond-Growth-P130.aspx",
+      "citation": " Daly, Herman E. (1996). <em>Beyond Growth: The Economics of Sustainable Development</em>. Beacon Press. ",
+      "remarks": ""
     },
-    "article_body_link_002": {
-      "href": "https://academic.oup.com/book/6815"
+    {
+      "id": "origin-ref-10",
+      "number": "[10]",
+      "bold": true,
+      "italic": false,
+      "hyperlinkText": "Oxfam Policy & Practice",
+      "hyperlink": "https://policy-practice.oxfam.org/resources/a-safe-and-just-space-for-humanity-can-we-live-within-the-doughnut-210490/",
+      "citation": " Raworth, Kate (2012). <em>A Safe and Just Space for Humanity: Can We Live Within the Doughnut?</em> Oxfam Discussion Paper. ",
+      "remarks": "."
     },
-    "article_body_link_003": {
-      "href": "https://files.eric.ed.gov/fulltext/ED400149.pdf"
+    {
+      "id": "origin-ref-11",
+      "number": "[11]",
+      "bold": true,
+      "italic": false,
+      "hyperlinkText": "Academic reference",
+      "hyperlink": "https://plato.stanford.edu/entries/socialism/",
+      "citation": " <em>Stanford Encyclopedia of Philosophy</em>. Socialism. Sections on socialist principles, capitalism and institutional models. ",
+      "remarks": "."
     },
-    "article_body_link_004": {
-      "href": "https://www.marxists.org/archive/marx/works/1867-c1/"
+    {
+      "id": "origin-ref-12",
+      "number": "[12]",
+      "bold": true,
+      "italic": false,
+      "hyperlinkText": "Primary text",
+      "hyperlink": "https://www.marxists.org/archive/marx/works/1875/gotha/ch01.htm",
+      "citation": " Marx, Karl (1875). <em>Critique of the Gotha Programme</em>, Part I. ",
+      "remarks": "."
     },
-    "article_body_link_005": {
-      "href": "https://www.marxists.org/archive/marx/works/1894-c3/ch48.htm"
+    {
+      "id": "origin-ref-13",
+      "number": "[13]",
+      "bold": true,
+      "italic": false,
+      "hyperlinkText": "Duke University — selected chapters (PDF)",
+      "hyperlink": "https://public.econ.duke.edu/~kdh9/Courses/Graduate%20Macro%20History/Readings-1/Keynes%20General%20Theory%20%28excerpts%29.pdf",
+      "citation": " Keynes, John Maynard (1936). <em>The General Theory of Employment, Interest and Money</em>. Macmillan, especially Chapters 2-3. ",
+      "remarks": ""
     },
-    "article_body_link_006": {
-      "href": "https://www.econ.yale.edu/smith/econ116a/keynes1.pdf"
+    {
+      "id": "origin-ref-14",
+      "number": "[14]",
+      "bold": true,
+      "italic": false,
+      "hyperlinkText": "Nobel Prize",
+      "hyperlink": "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/lecture/",
+      "citation": " Ostrom, Elinor (2009). <em>Beyond Markets and States: Polycentric Governance of Complex Economic Systems</em>. Nobel Prize lecture, 8 December 2009. ",
+      "remarks": "."
     },
-    "article_body_link_007": {
-      "href": "https://doi.org/10.1017/CBO9780511807763"
+    {
+      "id": "origin-ref-15",
+      "number": "[15]",
+      "bold": true,
+      "italic": false,
+      "hyperlinkText": "UNDP report",
+      "hyperlink": "https://hdr.undp.org/content/human-development-report-1990",
+      "citation": " United Nations Development Programme (1990). <em>Human Development Report 1990: Concept and Measurement of Human Development</em>. ",
+      "remarks": "."
     },
-    "article_body_link_008": {
-      "href": "https://india.oup.com/product/development-as-freedom-9780195655261"
+    {
+      "id": "origin-ref-16",
+      "number": "[16]",
+      "bold": true,
+      "italic": false,
+      "hyperlinkText": "Oxford Academic — book DOI (1983 edition)",
+      "hyperlink": "https://doi.org/10.1093/0198284632.001.0001",
+      "citation": " Sen, Amartya (1981). <em>Poverty and Famines: An Essay on Entitlement and Deprivation</em>. Clarendon Press, especially Chapters 1-2. ",
+      "remarks": ""
     },
-    "article_body_link_009": {
-      "href": "https://www.beacon.org/Beyond-Growth-P130.aspx"
+    {
+      "id": "origin-ref-17",
+      "number": "[17]",
+      "bold": true,
+      "italic": false,
+      "hyperlinkText": "DOI: 10.1016/0921-8009(92)90024-M",
+      "hyperlink": "https://doi.org/10.1016/0921-8009(92)90024-M",
+      "citation": " Daly, Herman E. (1992). Allocation, distribution, and scale: towards an economics that is efficient, just, and sustainable. <em>Ecological Economics</em>, 6(3), 185-193. ",
+      "remarks": "."
     },
-    "article_body_link_010": {
-      "href": "https://policy-practice.oxfam.org/resources/a-safe-and-just-space-for-humanity-can-we-live-within-the-doughnut-210490/"
+    {
+      "id": "origin-ref-18",
+      "number": "[18]",
+      "bold": true,
+      "italic": false,
+      "hyperlinkText": "",
+      "hyperlink": "",
+      "citation": " Hamid, araf Karsh (2026). <em>ZETO Prosperity Index (ZPI), Version 01</em>. Unpublished proposed measurement framework. Source for the equation, weights, indicators and constitutional test.",
+      "remarks": ""
     },
-    "article_body_link_011": {
-      "href": "https://plato.stanford.edu/entries/socialism/"
+    {
+      "id": "origin-ref-19",
+      "number": "[19]",
+      "bold": true,
+      "italic": false,
+      "hyperlinkText": "Chelsea Green Publishing — paperback edition (2018)",
+      "hyperlink": "https://www.chelseagreen.com/product/doughnut-economics-paperback/",
+      "citation": " Raworth, Kate (2017). <em>Doughnut Economics: Seven Ways to Think Like a 21st-Century Economist</em>. Random House Business / Chelsea Green Publishing. ",
+      "remarks": ""
     },
-    "article_body_link_012": {
-      "href": "https://www.marxists.org/archive/marx/works/1875/gotha/ch01.htm"
+    {
+      "id": "origin-ref-20",
+      "number": "[20]",
+      "bold": true,
+      "italic": false,
+      "hyperlinkText": "DOI: 10.1038/461472a",
+      "hyperlink": "https://doi.org/10.1038/461472a",
+      "citation": " Rockström, Johan et al. (2009). A safe operating space for humanity. <em>Nature</em>, 461, 472-475. ",
+      "remarks": "."
     },
-    "article_body_link_013": {
-      "href": "https://public.econ.duke.edu/~kdh9/Courses/Graduate%20Macro%20History/Readings-1/Keynes%20General%20Theory%20%28excerpts%29.pdf"
+    {
+      "id": "origin-ref-21",
+      "number": "[21]",
+      "bold": true,
+      "italic": false,
+      "hyperlinkText": "Statistics Netherlands — full report (PDF)",
+      "hyperlink": "https://www.cbs.nl/-/media/imported/documents/2011/36/stiglitzsenfitoussireport_2009.pdf?sc_lang=en-gb",
+      "citation": " Stiglitz, Joseph E., Amartya Sen and Jean-Paul Fitoussi (2009). <em>Report by the Commission on the Measurement of Economic Performance and Social Progress</em>. ",
+      "remarks": ""
     },
-    "article_body_link_014": {
-      "href": "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/lecture/"
+    {
+      "id": "origin-ref-22",
+      "number": "[22]",
+      "bold": true,
+      "italic": false,
+      "hyperlinkText": "UN SEEA",
+      "hyperlink": "https://seea.un.org/ecosystem-accounting",
+      "citation": " United Nations et al. (2021). <em>System of Environmental-Economic Accounting — Ecosystem Accounting</em>. ",
+      "remarks": "."
     },
-    "article_body_link_015": {
-      "href": "https://hdr.undp.org/content/human-development-report-1990"
-    },
-    "article_body_link_016": {
-      "href": "https://doi.org/10.1093/0198284632.001.0001"
-    },
-    "article_body_link_017": {
-      "href": "https://doi.org/10.1016/0921-8009(92"
-    },
-    "article_body_link_018": {
-      "href": "https://www.chelseagreen.com/product/doughnut-economics-paperback/"
-    },
-    "article_body_link_019": {
-      "href": "https://doi.org/10.1038/461472a"
-    },
-    "article_body_link_020": {
-      "href": "https://www.cbs.nl/-/media/imported/documents/2011/36/stiglitzsenfitoussireport_2009.pdf?sc_lang=en-gb"
-    },
-    "article_body_link_021": {
-      "href": "https://seea.un.org/ecosystem-accounting"
-    },
-    "article_body_link_022": {
-      "href": "https://iep.utm.edu/yinyang/"
+    {
+      "id": "origin-ref-23",
+      "number": "[23]",
+      "bold": true,
+      "italic": false,
+      "hyperlinkText": "Internet Encyclopedia of Philosophy",
+      "hyperlink": "https://iep.utm.edu/yinyang/",
+      "citation": " Wang, Robin R. <em>Yinyang (Yin-Yang)</em>. Internet Encyclopedia of Philosophy — Explains the Chinese philosophical concept of complementary forces, their interdependence, interaction, harmony and dynamic balance. ",
+      "remarks": "."
     }
-  }
+  ]
 }

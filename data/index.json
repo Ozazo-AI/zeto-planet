@@ -1,140 +1,375 @@
 {
+  "schemaVersion": "1.0",
   "page": "index",
   "title": "Home · ZETO Planet",
-  "content": {
-    "hero_text_001": " A MODEL FOR THE FUTURE OF HUMANITY",
-    "hero_text_002": "A thriving humanity.",
-    "hero_text_003": "A living planet.",
-    "hero_text_004": "What if economic progress was measured by the freedom it creates for people and the natural world it protects?",
-    "hero_text_005": "ZETO Planet proposes a framework that brings democratic participation, shared prosperity and ecological integrity together.",
-    "hero_text_006": "Explore the problem ",
-    "hero_text_007": "↗",
-    "hero_text_008": "Explore the solution →",
-    "hero_text_009": "Ecological integrity",
-    "hero_text_010": "Human dignity",
-    "hero_text_011": "Economic democracy",
-    "hero_text_012": "✳",
-    "hero_text_013": "Nature first",
-    "hero_text_014": "The foundation of progress",
-    "hero_text_015": "◉",
-    "hero_text_016": "Human well-being",
-    "hero_text_017": "The purpose of development",
-    "statement_text_001": "THE ZETO PHILOSOPHY",
-    "statement_text_002": "“Economic strength is the ",
-    "statement_text_003": "means",
-    "statement_text_004": ", human well-being is the ",
-    "statement_text_005": "purpose",
-    "statement_text_006": ", and ecological integrity is the ",
-    "statement_text_007": "foundation",
-    "statement_text_008": ".”",
-    "section_text_001": "TWO GUIDING DIMENSIONS",
-    "section_text_002": "One planet. Two inseparable commitments.",
-    "section_text_003": "ZETO is built around the balance between protecting the ecological systems that sustain life and ending exploitation across living organisms.",
-    "principle_card_text_001": "01 / NATURE",
-    "principle_card_text_002": "✳",
-    "principle_card_text_003": "Zero Ecological Threat Objective",
-    "principle_card_text_004": "Progressively reduce avoidable ecological harm, preserve biodiversity and respect scientifically established ecological limits.",
-    "principle_card_text_005": "Ecological responsibility",
-    "principle_card_text_006": "02 / LIFE",
-    "principle_card_text_007": "◎",
-    "principle_card_text_008": "Zero Exploitation, Thriving Organisms",
-    "principle_card_text_009": "Protect dignity, security and freedom for humanity while extending concern to animals and living ecosystems.",
-    "principle_card_text_010": "Freedom from exploitation",
-    "section_text_004": "THE ZETO FRAMEWORK",
-    "section_text_005": "Eight ideas. One connected vision.",
-    "section_text_006": "From shared objectives to democratic institutions, safeguards and measurable outcomes, every component plays a distinct role.",
-    "body_text_001": "01",
-    "body_text_002": "Two dimensions",
-    "body_text_003": "Protect nature and build a world free from exploitation.",
-    "body_text_004": "02",
-    "body_text_005": "Constitutional hierarchy",
-    "body_text_006": "Put ecological integrity before economic growth.",
-    "body_text_007": "03",
-    "body_text_008": "Economic organisation",
-    "body_text_009": "Cooperatives, universal services and a Public Wealth commons.",
-    "body_text_010": "04",
-    "body_text_011": "Constitution & preamble",
-    "body_text_012": "Make fundamental freedoms and shared commitments enforceable.",
-    "body_text_013": "05",
-    "body_text_014": "Structural Risk Book",
-    "body_text_015": "Anticipate and correct systemic institutional risks.",
-    "body_text_016": "06",
-    "body_text_017": "Automation Rule Book",
-    "body_text_018": "Convert productivity into secure work and more free time.",
-    "body_text_019": "07",
-    "body_text_020": "ZETO Prosperity Index",
-    "body_text_021": "Measure the economy, human well-being and nature together.",
-    "body_text_022": "08",
-    "body_text_023": "ZETO AI",
-    "body_text_024": "Monitor, analyse and recommend—with humans retaining authority.",
-    "section_text_007": "The interconnected ZETO Planet model · illustration from the original research.",
-    "section_text_008": "BEYOND GDP",
-    "section_text_009": "Measuring what really matters.",
-    "section_text_010": "The proposed ZETO Prosperity Index considers three dimensions of development, with ecological and constitutional safeguards.",
-    "section_text_011": "40",
-    "section_text_012": "%",
-    "section_text_013": "Nature well-being",
-    "section_text_014": "Healthy ecosystems, biodiversity, climate and ecological resilience.",
-    "section_text_015": "35",
-    "section_text_016": "%",
-    "section_text_017": "Human well-being",
-    "section_text_018": "Freedom, health, education, security and quality of life.",
-    "section_text_019": "25",
-    "section_text_020": "%",
-    "section_text_021": "Economic strength",
-    "section_text_022": "Productive capacity in service of people and nature.",
-    "section_text_023": "These are proposed index weights, subject to scientific validation and democratic approval.",
-    "journey_text_001": "CONTINUE THE JOURNEY",
-    "journey_text_002": "Why ZETO?",
-    "journey_text_003": "And where did it come from?",
-    "journey_text_004": "Explore the challenges the model responds to, and the research traditions that help shape its foundations.",
-    "journey_text_005": "The Problem",
-    "journey_text_006": "Growth, inequality and the purpose of government",
-    "journey_text_007": "↗",
-    "journey_text_008": "The Solution",
-    "journey_text_009": "The proposed ZETO Planet framework",
-    "journey_text_010": "↗",
-    "journey_text_011": "The Origin",
-    "journey_text_012": "Six thinkers, one evolving framework",
-    "journey_text_013": "↗",
-    "section_text_024": "THE PROPOSED SOLUTION",
-    "section_text_025": "Explore the ZETO Planet model in depth.",
-    "section_text_026": "The full introduction explains the eight interconnected components, constitutional priorities, economic organization, safeguards and the proposed prosperity index.",
-    "section_text_027": "Read The Solution ",
-    "section_text_028": "→"
-  },
-  "media": {
-    "hero_image_001": {
-      "src": "assets/zeto-logo.webp",
-      "alt": "ZETO Planet symbol showing people, nature, and other living organisms"
+  "sections": [
+    {
+      "order": 1,
+      "id": "ff9d344b-245a-53bf-858e-00f3a036bccb",
+      "columns": 2,
+      "alignment": "left",
+      "type": "Page",
+      "category": "Home",
+      "variant": "hero",
+      "title1": {
+        "text": "A thriving humanity.",
+        "fontSize": "clamp(43px,5.2vw,76px)",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": {
+        "text": "A living planet.",
+        "fontSize": "clamp(43px,5.2vw,76px)",
+        "color": "#278648",
+        "bold": true,
+        "italic": true
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "What if economic progress was measured by the freedom it creates for people and the natural world it protects?"
+        },
+        {
+          "type": "paragraph",
+          "text": "ZETO Planet proposes a framework that brings democratic participation, shared prosperity and ecological integrity together."
+        }
+      ],
+      "eyebrow": "A MODEL FOR THE FUTURE OF HUMANITY",
+      "image": {
+        "src": "assets/zeto-logo.webp",
+        "alt": "ZETO Planet symbol showing people, nature, and other living organisms"
+      },
+      "actions": [
+        {
+          "text": "Explore the problem ↗",
+          "href": "problem.html",
+          "variant": "primary"
+        },
+        {
+          "text": "Explore the solution →",
+          "href": "solution.html",
+          "variant": "secondary"
+        }
+      ],
+      "tags": [
+        "Ecological integrity",
+        "Human dignity",
+        "Economic democracy"
+      ],
+      "notes": [
+        {
+          "icon": "✳",
+          "title": "Nature first",
+          "description": "The foundation of progress"
+        },
+        {
+          "icon": "◉",
+          "title": "Human well-being",
+          "description": "The purpose of development"
+        }
+      ]
     },
-    "section_image_001": {
-      "src": "assets/zeto-overview.jpeg",
-      "alt": "ZETO Planet overview illustration"
+    {
+      "order": 2,
+      "id": "aec8a68b-006b-5810-a35a-6f440a7d9fa9",
+      "columns": 1,
+      "alignment": "left",
+      "type": "Page",
+      "category": "The ZETO Philosophy",
+      "variant": "statement",
+      "title1": null,
+      "title2": null,
+      "content": [
+        {
+          "type": "quote",
+          "text": "“Economic strength is the <strong>means</strong>, human well-being is the <strong>purpose</strong>, and ecological integrity is the <strong>foundation</strong>.”"
+        }
+      ]
     },
-    "two_dimensions_banner": {
-      "src": "assets/zeto-logo-banner.webp",
-      "alt": "ZETO Planet Yin and Yang — Zero Ecological Threat Objective and Zero Exploitation, Thriving Organisms"
+    {
+      "order": 3,
+      "id": "b62a9fbf-301b-5304-beaf-a32b785a0330",
+      "columns": 2,
+      "alignment": "left",
+      "type": "Page",
+      "category": "Two Guiding Dimensions",
+      "variant": "dimensions",
+      "title1": {
+        "text": "One planet. Two inseparable commitments.",
+        "fontSize": "clamp(30px,3vw,48px)",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": null,
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "ZETO is built around the balance between protecting the ecological systems that sustain life and ending exploitation across living organisms."
+        }
+      ],
+      "cards": [
+        {
+          "number": "01",
+          "label": "NATURE",
+          "symbol": "✳",
+          "title": "Zero Ecological Threat Objective",
+          "description": "Progressively reduce avoidable ecological harm, preserve biodiversity and respect scientifically established ecological limits.",
+          "footer": "Ecological responsibility",
+          "theme": "green"
+        },
+        {
+          "number": "02",
+          "label": "LIFE",
+          "symbol": "◎",
+          "title": "Zero Exploitation, Thriving Organisms",
+          "description": "Protect dignity, security and freedom for humanity while extending concern to animals and living ecosystems.",
+          "footer": "Freedom from exploitation",
+          "theme": "blue"
+        }
+      ],
+      "banner": {
+        "src": "assets/zeto-logo-banner.webp",
+        "alt": "ZETO Planet Yin and Yang — Zero Ecological Threat Objective and Zero Exploitation, Thriving Organisms"
+      }
+    },
+    {
+      "order": 4,
+      "id": "6af66638-4ff8-5686-96ed-2d06c36b426f",
+      "columns": 2,
+      "alignment": "left",
+      "type": "Page",
+      "category": "The ZETO Framework",
+      "variant": "framework",
+      "title1": {
+        "text": "Eight ideas. One connected vision.",
+        "fontSize": "clamp(30px,3vw,48px)",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": null,
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "From shared objectives to democratic institutions, safeguards and measurable outcomes, every component plays a distinct role."
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "assets/zeto-overview.jpeg",
+            "alt": "ZETO Planet overview illustration",
+            "caption": "The interconnected ZETO Planet model · illustration from the original research."
+          }
+        }
+      ],
+      "cards": [
+        {
+          "number": "01",
+          "title": "Two dimensions",
+          "description": "Protect nature and build a world free from exploitation."
+        },
+        {
+          "number": "02",
+          "title": "Constitutional hierarchy",
+          "description": "Put ecological integrity before economic growth."
+        },
+        {
+          "number": "03",
+          "title": "Economic organisation",
+          "description": "Cooperatives, universal services and a Public Wealth commons."
+        },
+        {
+          "number": "04",
+          "title": "Constitution & preamble",
+          "description": "Make fundamental freedoms and shared commitments enforceable."
+        },
+        {
+          "number": "05",
+          "title": "Structural Risk Book",
+          "description": "Anticipate and correct systemic institutional risks."
+        },
+        {
+          "number": "06",
+          "title": "Automation Rule Book",
+          "description": "Convert productivity into secure work and more free time."
+        },
+        {
+          "number": "07",
+          "title": "ZETO Prosperity Index",
+          "description": "Measure the economy, human well-being and nature together."
+        },
+        {
+          "number": "08",
+          "title": "ZETO AI",
+          "description": "Monitor, analyse and recommend—with humans retaining authority."
+        }
+      ],
+      "anchor": "framework",
+      "theme": "muted"
+    },
+    {
+      "order": 5,
+      "id": "fa9cf2e1-ff26-52db-a7d5-e81de3d5add1",
+      "columns": 1,
+      "alignment": "left",
+      "type": "Page",
+      "category": "Constitutional Preamble",
+      "variant": "preamble",
+      "title1": "ZETO Planet Preamble",
+      "title2": null,
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "<strong>We, the People of Planet ZETO,</strong> recognizing that humanity is part of nature, establish this Constitution to protect ecological integrity, uphold human dignity, ensure equality, and secure justice for present and future generations."
+        },
+        {
+          "type": "paragraph",
+          "text": "We guarantee <strong>freedom of speech and expression, thought, conscience, religion and worship, peaceful assembly, independent journalism, and democratic participation</strong>, with equal rights and protection under the law for all."
+        },
+        {
+          "type": "paragraph",
+          "text": "We commit to an economy free from exploitation, where essential needs are guaranteed, wealth and technological progress benefit society, and human beings enjoy greater freedom, security, and time for life."
+        },
+        {
+          "type": "paragraph",
+          "text": "We establish democratic institutions accountable to the people, dedicated to protecting nature, safeguarding liberty, and advancing shared prosperity."
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>In this spirit, we adopt the Constitution of Planet ZETO.</strong>"
+        }
+      ],
+      "theme": "muted"
+    },
+    {
+      "order": 6,
+      "id": "1a34c8e1-0177-551b-94fd-5517744b9fcb",
+      "columns": 3,
+      "alignment": "left",
+      "type": "Page",
+      "category": "Beyond GDP",
+      "variant": "index",
+      "title1": {
+        "text": "Measuring what really matters.",
+        "fontSize": "clamp(30px,3vw,48px)",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": null,
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "The proposed ZETO Prosperity Index considers three dimensions of development, with ecological and constitutional safeguards."
+        },
+        {
+          "type": "paragraph",
+          "text": "These are proposed index weights, subject to scientific validation and democratic approval.",
+          "role": "note"
+        }
+      ],
+      "indicators": [
+        {
+          "value": 40,
+          "unit": "%",
+          "title": "Nature well-being",
+          "description": "Healthy ecosystems, biodiversity, climate and ecological resilience.",
+          "theme": "greenbar"
+        },
+        {
+          "value": 35,
+          "unit": "%",
+          "title": "Human well-being",
+          "description": "Freedom, health, education, security and quality of life.",
+          "theme": "bluebar"
+        },
+        {
+          "value": 25,
+          "unit": "%",
+          "title": "Economic strength",
+          "description": "Productive capacity in service of people and nature.",
+          "theme": "goldbar"
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "id": "483028a3-cda6-57c9-ae4b-4468410ac512",
+      "columns": 2,
+      "alignment": "left",
+      "type": "Page",
+      "category": "Continue the Journey",
+      "variant": "journey",
+      "title1": {
+        "text": "Why ZETO?",
+        "fontSize": "clamp(30px,3vw,48px)",
+        "color": "#FCFBF4",
+        "bold": true,
+        "italic": false
+      },
+      "title2": {
+        "text": "And where did it come from?",
+        "fontSize": "clamp(30px,3vw,48px)",
+        "color": "#FCFBF4",
+        "bold": true,
+        "italic": false
+      },
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Explore the challenges the model responds to, and the research traditions that help shape its foundations."
+        }
+      ],
+      "links": [
+        {
+          "title": "1. The Problem",
+          "description": "Growth, inequality and the purpose of government",
+          "href": "problem.html"
+        },
+        {
+          "title": "2. The Solution",
+          "description": "The proposed ZETO Planet framework",
+          "href": "solution.html"
+        },
+        {
+          "title": "3. The Origin",
+          "description": "Six thinkers, one evolving framework",
+          "href": "origin.html"
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "id": "688530ca-fb5e-531d-a18b-641861ae102e",
+      "columns": 2,
+      "alignment": "left",
+      "type": "Page",
+      "category": "The Proposed Solution",
+      "variant": "teaser",
+      "title1": {
+        "text": "Explore the ZETO Planet model in depth.",
+        "fontSize": "clamp(30px,3vw,48px)",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": null,
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "The full introduction explains the eight interconnected components, constitutional priorities, economic organization, safeguards and the proposed prosperity index."
+        }
+      ],
+      "actions": [
+        {
+          "text": "Read The Solution →",
+          "href": "solution.html",
+          "variant": "primary"
+        }
+      ]
     }
-  },
-  "links": {
-    "hero_link_001": {
-      "href": "problem.html"
-    },
-    "hero_link_002": {
-      "href": "solution.html"
-    },
-    "journey_link_001": {
-      "href": "problem.html"
-    },
-    "journey_link_002": {
-      "href": "solution.html"
-    },
-    "journey_link_003": {
-      "href": "origin.html"
-    },
-    "section_link_001": {
-      "href": "solution.html"
-    }
-  }
+  ],
+  "references": []
 }

@@ -1,0 +1,85 @@
+/* Version 1 section-driven layout: scoped to the About page only. */
+.section-page .section-variant-hero { padding:95px 0 86px;background:linear-gradient(145deg,#fff 55%,#f0f7ef); }
+.section-page .section-variant-hero h1{margin:20px 0 22px;max-width:1000px;font-size:clamp(43px,5.2vw,73px);}
+.section-page .section-variant-hero p{font-size:20px;line-height:1.65;color:var(--body);max-width:750px;}
+.section-page .section-columns{display:grid;grid-template-columns:repeat(var(--section-columns),minmax(0,1fr));gap:clamp(24px,4vw,90px);align-items:start;}
+.section-page .section-heading .section-titles{margin:13px 0 0;max-width:660px;}
+.section-page .section-heading .section-title-2{display:inline-block;}
+.section-page .section-content-block>p{color:var(--body);margin:0 0 18px;}
+.section-page .section-variant-standard[data-columns="2"] .section-content-block>p{font-size:17px;}
+.section-page .section-variant-standard[data-columns="3"] .section-columns{grid-template-columns:minmax(0,1fr) minmax(170px,260px) minmax(0,1.3fr);gap:clamp(24px,4vw,56px)}
+.section-page .section-variant-standard[data-columns="3"] .section-title-2{display:block;margin-top:14px;}
+.section-page .section-variant-standard[data-columns="3"] .author-bio{font-size:.94rem;line-height:1.75;color:#52605c;margin:1.15rem 0 0;max-width:46ch}
+.section-page .section-block-image{margin:0;}
+.section-page .section-block-image img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;border-radius:12px;background:#eae7de;}
+.section-page .section-block-image figcaption{font-size:12px;color:#69786c;margin-top:8px}
+.section-page .section-variant-quote{background:#eaf4ea;padding:75px 0;text-align:center;}
+.section-page .section-variant-quote p{font:700 clamp(25px,3.5vw,42px)/1.48 Manrope,sans-serif;letter-spacing:-.05em;max-width:900px;margin:0 auto;color:var(--ink);}
+.section-page .section-content-block .text-link{display:inline-block;margin-top:3px;}
+.section-references{background:#f8faf8}
+.section-references .references-list{padding-left:25px}
+.section-references .references-list li{margin-bottom:12px}
+@media(max-width:850px){.section-page .section-variant-standard[data-columns="3"] .section-columns{grid-template-columns:minmax(0,1fr) 200px;}.section-page .section-variant-standard[data-columns="3"] .section-column:nth-child(3){grid-column:1/-1}}
+@media(max-width:760px){.section-page .section-variant-hero{padding:65px 0}.section-page .section-variant-hero p{font-size:17px}.section-page .section-columns,.section-page .section-variant-standard[data-columns="3"] .section-columns{grid-template-columns:1fr;gap:20px}.section-page .section-variant-standard[data-columns="3"] .section-column:nth-child(3){grid-column:auto}.section-page .section-variant-standard[data-columns="3"] .section-column:nth-child(2){max-width:230px}.section-page .section-variant-quote{padding:50px 0}}
+
+/* About page book, five-part overview and contact — v31 */
+.section-page .section-variant-book-intro .section-columns {grid-template-columns:minmax(220px,.85fr) minmax(0,1.55fr);gap:clamp(24px,4vw,64px)}
+.section-page .section-variant-book-intro .section-titles {line-height:1.2;max-width:520px}
+.section-page .section-variant-book-intro .section-block-image img {aspect-ratio:auto;height:auto;object-fit:contain;object-position:center;border-radius:10px}
+.section-page .section-variant-book-intro .section-column:nth-child(2) p {font-size:16.5px;line-height:1.8}
+.section-page .book-question {margin:20px 0;padding:14px 18px;border-left:4px solid #65ad83;background:#f0f7f0;border-radius:0 8px 8px 0;line-height:1.65;color:#19352f}
+.section-page .section-variant-book-parts .section-heading {text-align:center;margin-bottom:24px}
+.section-page .section-variant-book-parts .section-heading .section-titles {max-width:none}
+.section-page .section-variant-book-parts .section-block-image img {width:100%;height:auto;aspect-ratio:auto;object-fit:contain;border-radius:12px}
+.section-page .section-variant-contact {background:#f4f8f5;text-align:center}
+.section-page .section-variant-contact .section-heading {text-align:center}
+.section-page .section-variant-contact .section-heading .section-titles {max-width:none}
+.section-page .section-variant-contact .text-link {font-size:clamp(18px,2.4vw,25px);font-weight:700;overflow-wrap:anywhere}
+@media(max-width:760px){.section-page .section-variant-book-intro .section-columns{grid-template-columns:1fr}.section-page .section-variant-book-intro .section-column:first-child{max-width:460px}.section-page .section-variant-book-intro .section-column:nth-child(2) p{font-size:16px}}
+
+/* v32: compact transition around The Book; scoped to About sections only. */
+.section-page .section-variant-standard.section[data-columns="3"] {
+  padding-bottom: 28px;
+}
+.section-page .section-variant-book-intro.section {
+  padding-top: 26px;
+  padding-bottom: 28px;
+}
+.section-page .section-variant-book-parts.section {
+  padding-top: 28px;
+  padding-bottom: 40px;
+}
+@media (max-width: 760px) {
+  .section-page .section-variant-standard.section[data-columns="3"] { padding-bottom: 20px; }
+  .section-page .section-variant-book-intro.section { padding-top: 18px; padding-bottom: 22px; }
+  .section-page .section-variant-book-parts.section { padding-top: 20px; padding-bottom: 28px; }
+}
+
+/* v34: cohesive spacing for all About sections, after v33 reset the CSS version. */
+.section-page .section-data.section.section-variant-standard {
+  padding-top: 42px;
+  padding-bottom: 42px;
+}
+.section-page .section-data.section.section-variant-book-intro {
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+.section-page .section-data.section.section-variant-book-parts {
+  padding-top: 30px;
+  padding-bottom: 34px;
+}
+.section-page .section-data.section.section-variant-contact {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+.section-page .section-data.section-variant-quote {
+  padding-top: 46px;
+  padding-bottom: 46px;
+}
+@media(max-width:760px) {
+  .section-page .section-data.section.section-variant-standard {padding-top:26px;padding-bottom:26px;}
+  .section-page .section-data.section.section-variant-book-intro,
+  .section-page .section-data.section.section-variant-book-parts {padding-top:22px;padding-bottom:22px;}
+  .section-page .section-data.section.section-variant-contact {padding-top:28px;padding-bottom:28px;}
+  .section-page .section-data.section-variant-quote {padding-top:34px;padding-bottom:34px;}
+}
