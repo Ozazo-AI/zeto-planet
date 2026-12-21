@@ -1,15 +1,13 @@
-# ZETO Planet About — Contact Layout v38
+# ZETO Solution — Constitution article table v43
 
-Apply these files over the current ZETO Planet website:
+Incremental patch on v42, using the uploaded latest JSON.
 
-- `about.html` — cache-busts About CSS to v38; other scripts untouched.
-- `assets/about-sections.css` — retains prior rules and adds scoped contact overrides.
-- `data/about.json` — exact latest JSON uploaded by the user, including updated Kochi description and contact information.
+- All four accordion category row groups remain collapsed by default and display category and article count.
+- On expand, the table shows exactly three columns: Article Number | Name | One-line Description.
+- Every article name and its full JSON description are displayed. The group category is not repeated in the table.
+- Corrected three-column widths and removed obsolete four-column styles.
+- Retains all 20 articles, 20 structural rules, seven automation rules, all 36 references, and all other solution content.
+- Data and labels remain editable in data/solution.json.
+- Bumped asset and data cache versions to 43.
 
-## Changes
-- Contact welcome: responsive 18–21px, still larger than the body description.
-- Contact email: responsive 18–21px, preserving emphasis with font weight.
-- Desktop map: the two grid columns stretch equally; map panel and iframe fill the height of the text column, including the bottom of the email area.
-- Mobile: stacked columns, map height remains 320px (280px on narrow devices) so it does not become excessively tall.
-
-No other pages are changed. The existing `assets/section-renderer.js?v=37` must remain installed.
+Deploy by merging the included files into the existing website at their respective paths.
