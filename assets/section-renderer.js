@@ -75,17 +75,45 @@
       // An image block may contain both image and text. Respect imagePosition.
       if (block.imagePosition === 'after') { addText(); addImage(); }
       else { addImage(); addText(); }
+    } else if (block.type === 'map') {
+      // Google Maps location, accessible title and link text are sourced from JSON.
+      // Construct a trusted Google Maps URL rather than accepting arbitrary iframe HTML.
+      const m = block.map || {};
+      if (m.provider === 'google' && typeof m.location === 'string' && m.location.trim()) {
+        const location = m.location.trim();
+        const zoom = Number.isInteger(m.zoom) && m.zoom >= 1 && m.zoom <= 21 ? m.zoom : 11;
+        const panel = create('div', 'contact-map-panel');
+        const frame = create('iframe', 'contact-map-frame');
+        frame.title = String(m.title || location);
+        frame.src = 'https://maps.google.com/maps?q=' + encodeURIComponent(location) + '&z=' + zoom + '&output=embed';
+        frame.loading = 'lazy';
+        frame.referrerPolicy = 'no-referrer-when-downgrade';
+        frame.setAttribute('allowfullscreen', '');
+        panel.append(frame);
+        if (typeof m.linkText === 'string' && m.linkText.trim()) {
+          const link = create('a', 'contact-map-link', m.linkText);
+          link.href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(location);
+          link.target = '_blank'; link.rel = 'noopener noreferrer';
+          panel.append(link);
+        }
+        wrapper.append(panel);
+      }
     } else if (block.type === 'formula') {
       if (window.ZetoMath?.renderFormula) wrapper.append(window.ZetoMath.renderFormula(block));
       else wrapper.append(create('p', '', block.expression || block.text || ''));
     } else {
       if (block.imagePosition === 'before') addImage();
       if (block.type === 'paragraph' || block.type === 'quote') {
-        const p = create(block.type === 'quote' ? 'blockquote' : 'p',
-          block.type === 'quote' ? 'book-question' : (block.cssClass === 'author-bio' ? 'author-bio' : ''));
+        const contentClass = block.type === 'quote' ? 'book-question' :
+          (block.cssClass === 'author-bio' ? 'author-bio' :
+            (block.role === 'welcome' ? 'contact-welcome' : (block.role === 'invitation' ? 'contact-invitation' : '')));
+        const p = create(block.type === 'quote' ? 'blockquote' : 'p', contentClass);
         addRichText(p, block.text); wrapper.append(p);
       } else if (block.type === 'link') {
-        const a = create('a', 'text-link');
+        const a = create('a', 'text-link' + (block.role === 'email' ? ' contact-email' : ''));
+        if (block.role === 'email' && typeof block.label === 'string' && block.label.trim()) {
+          wrapper.append(create('div', 'contact-email-label', block.label));
+        }
         if (typeof block.href === 'string' && /^(https:\/\/[^\s<>]+|mailto:[^\s<>@]+@[^\s<>@]+\.[^\s<>@]+|[a-z0-9_-]+\.html(?:#[a-z0-9_-]+)?)$/i.test(block.href)) a.href = block.href;
         addRichText(a, block.text); wrapper.append(a);
       }
@@ -96,6 +124,19 @@
   function makeSection(s) {
     const variant = ['hero','standard','quote','book-intro','book-parts','contact'].includes(s.variant) ? s.variant : 'standard';
     const outer = create('section', 'section-data section-variant-'+variant+(variant==='standard' || variant==='book-intro' || variant==='book-parts' || variant==='contact'?' section':''));
+    // Section backgrounds are data-driven; only validated gradients or solid hex colors are supported.
+    if (s.background && typeof s.background === 'object') {
+      const bg = s.background;
+      const hex = value => typeof value === 'string' && /^#[0-9a-fA-F]{6}$/.test(value);
+      if (bg.type === 'linear-gradient' && Array.isArray(bg.colors) && bg.colors.length === 2 && bg.colors.every(hex)) {
+        const angle = Number(bg.angle);
+        if (Number.isFinite(angle) && angle >= 0 && angle <= 360) {
+          outer.style.background = `linear-gradient(${angle}deg, ${bg.colors[0]} 0%, ${bg.colors[1]} 100%)`;
+        }
+      } else if (bg.type === 'solid' && hex(bg.color)) {
+        outer.style.backgroundColor = bg.color;
+      }
+    }
     outer.id=s.id;
     const columns = [1,2,3].includes(s.columns) ? s.columns : 1;
     outer.dataset.columns=String(columns);
@@ -146,8 +187,8 @@
     container.append(list);section.append(container);root.append(section);
   }
   Promise.all([
-    fetch('data/about.json?v=35',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('About JSON: '+r.status);return r.json();}),
-    fetch('templates/about.html?v=35',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('About template: '+r.status);return r.text();})
+    fetch('data/about.json?v=37',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('About JSON: '+r.status);return r.json();}),
+    fetch('templates/about.html?v=37',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('About template: '+r.status);return r.text();})
   ]).then(([data,template])=>{
     if(!Array.isArray(data.sections))throw Error('Expected sections array');
     const ids=new Set();
