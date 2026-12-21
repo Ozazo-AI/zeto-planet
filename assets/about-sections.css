@@ -83,3 +83,132 @@
   .section-page .section-data.section.section-variant-contact {padding-top:28px;padding-bottom:28px;}
   .section-page .section-data.section-variant-quote {padding-top:34px;padding-bottom:34px;}
 }
+
+
+/* v36: Contact invitation and Kochi map, content sourced from about.json. */
+.section-page .section-data.section.section-variant-contact {
+  background: linear-gradient(130deg, #f9f7ef 0%, #eef6f0 100%);
+  padding-top: 54px;
+  padding-bottom: 54px;
+  text-align: left;
+}
+.section-page .section-variant-contact .section-columns {
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: clamp(30px, 5vw, 76px);
+  align-items: center;
+}
+.section-page .section-variant-contact .section-heading,
+.section-page .section-variant-contact .section-heading .section-titles {
+  text-align: left;
+}
+.section-page .section-variant-contact .section-heading .section-titles {
+  line-height: 1.14;
+  margin-bottom: 22px;
+}
+.section-page .section-variant-contact .contact-welcome {
+  color: #19352f;
+  font-size: clamp(19px, 2vw, 25px);
+  line-height: 1.5;
+  font-weight: 650;
+  max-width: 33ch;
+}
+.section-page .section-variant-contact .contact-invitation {
+  color: #52635a;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 48ch;
+}
+.section-page .section-variant-contact .contact-email-label {
+  margin-top: 30px;
+  color: #278648;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .16em;
+}
+.section-page .section-variant-contact .text-link.contact-email {
+  display: inline-block;
+  margin-top: 9px;
+  font-size: clamp(18px, 2.1vw, 24px);
+  font-weight: 750;
+  color: #19352f;
+  text-underline-offset: 5px;
+}
+.section-page .section-variant-contact .contact-map-panel {
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #dbe6d9;
+  border-radius: 20px;
+  padding: 9px;
+  box-shadow: 0 16px 42px rgba(25,53,47,.09);
+}
+.section-page .section-variant-contact .contact-map-frame {
+  width: 100%;
+  height: clamp(320px, 36vw, 430px);
+  display: block;
+  border: 0;
+  border-radius: 13px;
+}
+.section-page .section-variant-contact .contact-map-link {
+  display: inline-block;
+  padding: 14px 12px 7px;
+  color: #23683f;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.section-page .section-variant-contact .contact-map-link:hover { text-decoration: underline; }
+@media(max-width:760px) {
+  .section-page .section-data.section.section-variant-contact {padding: 34px 0 38px;}
+  .section-page .section-variant-contact .section-columns {grid-template-columns: 1fr;gap: 26px;}
+  .section-page .section-variant-contact .contact-map-frame {height: 320px;}
+}
+@media(max-width:420px) {
+  .section-page .section-variant-contact .contact-map-frame {height: 280px;}
+}
+
+/* v38 — balanced contact typography and a map that fills the text column height. */
+@media (min-width: 761px) {
+  .section-page .section-variant-contact .section-columns {
+    align-items: stretch;
+  }
+  .section-page .section-variant-contact .section-column:nth-child(2),
+  .section-page .section-variant-contact .section-column:nth-child(2) > .section-content-block {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  .section-page .section-variant-contact .section-column:nth-child(2) > .section-content-block {
+    flex: 1;
+  }
+  .section-page .section-variant-contact .contact-map-panel {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+  }
+  .section-page .section-variant-contact .contact-map-frame {
+    height: 100%;
+    min-height: 420px;
+    flex: 1 1 auto;
+  }
+}
+.section-page .section-variant-contact .contact-welcome {
+  font-size: clamp(18px, 1.55vw, 21px);
+  line-height: 1.5;
+  max-width: 39ch;
+}
+.section-page .section-variant-contact .text-link.contact-email {
+  font-size: clamp(18px, 1.5vw, 21px);
+}
+@media (max-width: 760px) {
+  .section-page .section-variant-contact .contact-map-panel {
+    display: block;
+  }
+  .section-page .section-variant-contact .contact-map-frame {
+    height: 320px;
+    min-height: 0;
+  }
+}
+@media (max-width: 420px) {
+  .section-page .section-variant-contact .contact-map-frame { height: 280px; }
+}

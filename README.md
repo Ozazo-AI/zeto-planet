@@ -1,30 +1,15 @@
-# ZETO Planet – Shared MathJax Support (v33)
+# ZETO Planet About — Contact Layout v38
 
-This is an incremental patch for the current website; extract over your existing site root.
+Apply these files over the current ZETO Planet website:
 
-## Files
-- Six page shells (`index.html`, `problem.html`, `solution.html`, `origin.html`, `blogs.html`, `about.html`): load shared math support.
-- `assets/math.js`: global formula renderer, lazy-loading MathJax 3 from jsDelivr when a formula is present; watches for dynamically injected content.
-- `assets/math.css`: shared, responsive math styling.
-- `assets/origin-sections.js`: renders Origin formula blocks through the shared renderer.
-- `data/origin.json`: uploaded content retained, with one formula normalized to `expression` / `format` / `display`.
+- `about.html` — cache-busts About CSS to v38; other scripts untouched.
+- `assets/about-sections.css` — retains prior rules and adds scoped contact overrides.
+- `data/about.json` — exact latest JSON uploaded by the user, including updated Kochi description and contact information.
 
-No images or other content files are included. The current Origin template and assets remain unchanged.
+## Changes
+- Contact welcome: responsive 18–21px, still larger than the body description.
+- Contact email: responsive 18–21px, preserving emphasis with font weight.
+- Desktop map: the two grid columns stretch equally; map panel and iframe fill the height of the text column, including the bottom of the email area.
+- Mobile: stacked columns, map height remains 320px (280px on narrow devices) so it does not become excessively tall.
 
-## JSON formula format (available to all page renderers)
-```json
-{
-  "type": "formula",
-  "format": "latex",
-  "expression": "ZPI = ESI^{0.25} \\times HWI^{0.35} \\times NWI^{0.40}",
-  "display": "block",
-  "alignment": "center"
-}
-```
-
-Page renderers should call `window.ZetoMath.renderFormula(block)` while building the DOM, then append the returned element. The shared `MutationObserver` typesets newly inserted formula elements automatically. Alternatively, insert `<div class="zeto-math" data-zeto-formula="...">`.
-
-The library is **site-wide**, not Origin-specific. The Home, Problem, Solution, Origin and About content renderers have been updated to process `type: "formula"` blocks using the same global helper. Blogs loads the shared helper too; its blog-card data structure does not yet expose rich formula content blocks.
-
-## Deployment / test
-Copy patch files into repository preserving paths. Run `python3 -m http.server 8080`, then open `http://localhost:8080/origin.html` and look for the ZPI formula in **From Intellectual Ideas to Measurable Prosperity**. An Internet connection is required to download MathJax from jsDelivr. Check browser console/network for CDN errors. Commit and push to Cloudflare.
+No other pages are changed. The existing `assets/section-renderer.js?v=37` must remain installed.

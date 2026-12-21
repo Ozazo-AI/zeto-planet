@@ -133,7 +133,15 @@
           "text": "Read the intellectual origins ↗",
           "href": "origin.html"
         }
-      ]
+      ],
+      "background": {
+        "type": "linear-gradient",
+        "angle": 130,
+        "colors": [
+          "#f9f7ef",
+          "#eef6f0"
+        ]
+      }
     },
     {
       "order": 4,
@@ -224,8 +232,8 @@
     {
       "order": 6,
       "id": "6e4dc2a0-c15a-47e6-8bae-ba3666f3eadf",
-      "columns": 1,
-      "alignment": "center",
+      "columns": 2,
+      "alignment": "left",
       "type": "Page",
       "category": "Contact",
       "variant": "contact",
@@ -239,12 +247,51 @@
       "title2": null,
       "content": [
         {
+          "type": "paragraph",
+          "column": 1,
+          "role": "welcome",
+          "text": "From the shores of Kochi, where the sea meets countless journeys, every thoughtful conversation is a new beginning."
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "role": "intro",
+          "text": "Nestled along the Arabian Sea, <strong>Kochi is Kerala's historic gateway to the world</strong>, where centuries of maritime trade brought together diverse cultures, faiths and traditions. Known as the <strong>Queen of the Arabian Sea</strong>, Kochi blends colonial heritage, tranquil backwaters and a vibrant modern economy. It is a city where history meets innovation, and where the spirit of Kerala's cultural diversity continues to thrive."
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "role": "invitation",
+          "text": "Have a question, an idea, or a vision worth sharing? Your words are welcome here. Let us explore what a kinder world might become."
+        },
+        {
           "type": "link",
           "column": 1,
-          "text": "karsh@arafkarsh.com",
-          "href": "mailto:karsh@arafkarsh.com"
+          "role": "email",
+          "label": "WRITE TO ME",
+          "text": "araf.karsh@ozazo.in",
+          "href": "mailto:araf.karsh@ozazo.in"
+        },
+        {
+          "type": "map",
+          "column": 2,
+          "map": {
+            "provider": "google",
+            "location": "Kochi, Kerala, India",
+            "zoom": 11,
+            "title": "Map of Kochi, Kerala, India",
+            "linkText": "Explore Kochi on Google Maps"
+          }
         }
-      ]
+      ],
+      "background": {
+        "type": "linear-gradient",
+        "angle": 130,
+        "colors": [
+          "#f9f7ef",
+          "#eef6f0"
+        ]
+      }
     },
     {
       "order": 7,
