@@ -40,6 +40,71 @@
   function block(b) {
     switch(b.type){
       case 'formula': return window.ZetoMath.renderFormula(b);
+      case 'article-grid': {
+        // Category, group labels, article counts, and article data are all JSON-driven.
+        const figure=make('figure','solution-risk-quote solution-article-quote');
+        figure.setAttribute('aria-label',b.caption||'Constitution articles');
+        const rows=Array.isArray(b.rows)?b.rows:[];
+        const groups=Array.isArray(b.groups)?b.groups:[];
+        const columns=Array.isArray(b.columns)?b.columns:[];
+        for(const group of groups){
+          const items=rows.filter(row=>row.articleCategory===group.title);
+          const detail=make('details','solution-article-group');
+          if(group.expanded===true)detail.open=true;
+          const summary=make('summary','solution-article-group-heading');
+          summary.append(make('span','solution-article-group-name',group.title||''));
+          summary.append(make('span','solution-article-group-count',items.length+' '+(items.length===1?'article':'articles')));
+          detail.append(summary);
+          const scroller=make('div','solution-risk-scroll solution-article-group-body');
+          const table=make('table','solution-risk-table solution-article-table');
+          table.append(make('caption','visually-hidden',group.title+' — '+(b.caption||'Constitution articles')));
+          const thead=make('thead'),header=make('tr');
+          for(const column of columns)header.append(make('th','',column.label||''));
+          thead.append(header);table.append(thead);
+          const tbody=make('tbody');
+          for(const row of items){
+            const tr=make('tr');
+            for(const column of columns){
+              const td=make('td','',String(row[column.key]||''));
+              if(column.key==='articleNumber')td.classList.add('solution-risk-number');
+              tr.append(td);
+            }
+            tbody.append(tr);
+          }
+          table.append(tbody);scroller.append(table);detail.append(scroller);figure.append(detail);
+        }
+        return figure;
+      }
+      case 'risk-grid': {
+        // Table contents and labels are sourced exclusively from solution.json.
+        const figure=make('figure',b.type==='article-grid'?'solution-risk-quote solution-article-quote':'solution-risk-quote');
+        const scroller=make('div','solution-risk-scroll');
+        const table=make('table',b.type==='article-grid'?'solution-risk-table solution-article-table':'solution-risk-table');
+        const caption=make('caption','visually-hidden',b.caption||'ZETO rule book');
+        table.append(caption);
+        const columns=Array.isArray(b.columns)?b.columns:[];
+        const thead=make('thead'),header=make('tr');
+        for(const column of columns)header.append(make('th','',column.label||''));
+        thead.append(header);table.append(thead);
+        const tbody=make('tbody');
+        for(const r of b.rows||[]){
+          const tr=make('tr');
+          for(const column of columns){
+            const cell=make('td');
+            if(column.key==='rule'){
+              cell.append(make('strong','solution-risk-number',r.number||''));
+              cell.append(document.createTextNode(' — '+(r.name||'')));
+            }else if(column.key==='structuralRisk')cell.textContent=r.structuralRisk||'';
+            else if(column.key==='leadInstitution')cell.textContent=r.leadInstitution||'';
+            else {cell.textContent=String(r[column.key]||'');if(column.key==='articleNumber')cell.classList.add('solution-risk-number');}
+            tr.append(cell);
+          }
+          tbody.append(tr);
+        }
+        table.append(tbody);scroller.append(table);figure.append(scroller);
+        return figure;
+      }
+
       case 'image': {
         if(!b.image||!validImage(b.image.src))return make('p','content-error','Image unavailable');
         const fig=make('figure','source-figure');
@@ -111,7 +176,7 @@
     section.append(list);mount.append(section);
   }
   Promise.all([
-    fetch('data/solution.json?v=25',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Solution JSON: '+r.status);return r.json();}),
+    fetch('data/solution.json?v=43',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Solution JSON: '+r.status);return r.json();}),
     fetch('templates/solution.html?v=25',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Solution template: '+r.status);return r.text();})
   ]).then(([data,template])=>{
     if(!Array.isArray(data.sections)||!Array.isArray(data.references))throw Error('Invalid Solution schema');

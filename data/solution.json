@@ -171,7 +171,7 @@
       "category": "ZETO's Two Dimensions — Defining the Purpose of Development",
       "variant": "article",
       "title1": {
-        "text": "ZETO's Two Dimensions — Defining the Purpose of Development",
+        "text": "1. ZETO's Two Dimensions — Defining the Purpose of Development",
         "fontSize": "27px",
         "color": "#19352f",
         "bold": true,
@@ -208,10 +208,10 @@
       "columns": 1,
       "alignment": "left",
       "type": "Page",
-      "category": "ZETO Constitutional Hierarchy — Establishing Priorities",
+      "category": "2. ZETO Constitutional Hierarchy — Establishing Priorities",
       "variant": "article",
       "title1": {
-        "text": "ZETO Constitutional Hierarchy — Establishing Priorities",
+        "text": "2. ZETO Constitutional Hierarchy — Establishing Priorities",
         "fontSize": "27px",
         "color": "#19352f",
         "bold": true,
@@ -251,7 +251,7 @@
       "category": "ZETO Economic Organization — Giving Economic Democracy an Institutional Foundation",
       "variant": "article",
       "title1": {
-        "text": "ZETO Economic Organization — Giving Economic Democracy an Institutional Foundation",
+        "text": "3. ZETO Economic Organization — Giving Economic Democracy an Institutional Foundation",
         "fontSize": "27px",
         "color": "#19352f",
         "bold": true,
@@ -289,7 +289,7 @@
       "category": "ZETO Constitution and Preamble — Transforming Principles into Rights",
       "variant": "article",
       "title1": {
-        "text": "ZETO Constitution and Preamble — Transforming Principles into Rights",
+        "text": "4. ZETO Constitution and Preamble — Transforming Principles into Rights",
         "fontSize": "27px",
         "color": "#19352f",
         "bold": true,
@@ -316,6 +316,174 @@
         {
           "type": "paragraph",
           "text": "An economy cannot be described as democratically governed if the people lack the freedom to question its institutions, criticise its policies or participate in changing them. The Constitution combines protection of these freedoms with provision for democratic renewal and an approval requirement of at least 80% of the total membership of each legislative house for constitutional amendments. The objective is to safeguard enduring rights without denying future generations the ability to develop the model through democratic processes. [14] [17]"
+        },
+        {
+          "type": "article-grid",
+          "style": "quote",
+          "caption": "ZETO Constitution — Articles I-XX, grouped by constitutional category",
+          "columns": [
+            {
+              "key": "articleNumber",
+              "label": "Article Number"
+            },
+            {
+              "key": "articleName",
+              "label": "Name"
+            },
+            {
+              "key": "description",
+              "label": "One-line Description"
+            }
+          ],
+          "rows": [
+            {
+              "articleNumber": "Article I",
+              "articleCategory": "Foundations of the Economy",
+              "articleName": "Foundational Principles: Ecological Primacy, Non-Exploitation, and the Distribution of Technological Gains",
+              "description": "Establishes ecological primacy, non-exploitation, and fair sharing of technological gains as constitutional purposes."
+            },
+            {
+              "articleNumber": "Article II",
+              "articleCategory": "Foundations of the Economy",
+              "articleName": "Fundamental Rights and Freedoms",
+              "description": "Protects equal civil, political, personal and democratic freedoms, enforceable through independent courts."
+            },
+            {
+              "articleNumber": "Article III",
+              "articleCategory": "Foundations of the Economy",
+              "articleName": "Universal Access to Essential Goods and Services",
+              "description": "Guarantees fair access to designated essential goods and universal services, including emergency need-based allocation."
+            },
+            {
+              "articleNumber": "Article IV",
+              "articleCategory": "Foundations of the Economy",
+              "articleName": "Democratic Worker Ownership of Essential Production",
+              "description": "Places essential production and distribution under democratically governed worker cooperatives."
+            },
+            {
+              "articleNumber": "Article V",
+              "articleCategory": "Foundations of the Economy",
+              "articleName": "Prohibition of Scarcity-Driven Profiteering",
+              "description": "Prohibits scarcity-driven increases in profit markups on essentials while permitting independently verified costs."
+            },
+            {
+              "articleNumber": "Article VI",
+              "articleCategory": "Foundations of the Economy",
+              "articleName": "Strategic Reserves and Supply Resilience",
+              "description": "Requires audited, geographically distributed essential reserves and resilient supply arrangements."
+            },
+            {
+              "articleNumber": "Article VII",
+              "articleCategory": "Universal Services, Innovation & Ecology",
+              "articleName": "Universal Free Education and Healthcare",
+              "description": "Guarantees education and healthcare free at the point of use, independently of Public Wealth performance."
+            },
+            {
+              "articleNumber": "Article VIII",
+              "articleCategory": "Universal Services, Innovation & Ecology",
+              "articleName": "Urban and Long-Distance Mobility",
+              "description": "Makes urban public transport free and requires affordable, financially sustainable long-distance mobility."
+            },
+            {
+              "articleNumber": "Article IX",
+              "articleCategory": "Universal Services, Innovation & Ecology",
+              "articleName": "Productivity, Innovation, and Reinvestment",
+              "description": "Requires productive institutions to maintain investment, research, innovation and capital-renewal plans."
+            },
+            {
+              "articleNumber": "Article X",
+              "articleCategory": "Universal Services, Innovation & Ecology",
+              "articleName": "Ecological Stewardship",
+              "description": "Protects water, soil, biodiversity and shared resources within scientifically assessed ecological limits."
+            },
+            {
+              "articleNumber": "Article XI",
+              "articleCategory": "Public Finance, Governance, & Renewal",
+              "articleName": "Public Finance and Monetary Stability",
+              "description": "Establishes a fiat monetary authority and fiscal oversight informed by real resources and price stability."
+            },
+            {
+              "articleNumber": "Article XII",
+              "articleCategory": "Public Finance, Governance, & Renewal",
+              "articleName": "Economic Democracy and Diffusion of Power",
+              "description": "Prevents unreviewable concentrations of power and safeguards democratic oversight, entry and membership."
+            },
+            {
+              "articleNumber": "Article XIII",
+              "articleCategory": "Public Finance, Governance, & Renewal",
+              "articleName": "Independent Accountability and Judicial Review",
+              "description": "Requires transparent reporting, independent audit, appeal rights and judicial review of institutions."
+            },
+            {
+              "articleNumber": "Article XIV",
+              "articleCategory": "Public Finance, Governance, & Renewal",
+              "articleName": "Periodic Constitutional Renewal",
+              "description": "Requires participatory review at least every 25 years and an 80% majority in each house for amendments."
+            },
+            {
+              "articleNumber": "Article XV",
+              "articleCategory": "Public Finance, Governance, & Renewal",
+              "articleName": "Fair Distribution and Economic Opportunity",
+              "description": "Monitors wealth, inheritance and opportunities, using progressive taxation and fair-entry safeguards."
+            },
+            {
+              "articleNumber": "Article XVI",
+              "articleCategory": "Resilience, Future Generations, & Shared Assets",
+              "articleName": "Research, Technology, Open Knowledge, and Infrastructure Resilience",
+              "description": "Promotes public research and open knowledge while protecting critical digital and physical infrastructure."
+            },
+            {
+              "articleNumber": "Article XVII",
+              "articleCategory": "Resilience, Future Generations, & Shared Assets",
+              "articleName": "Planetary Supply and External-Shock Resilience",
+              "description": "Diversifies essential supply networks to withstand disasters, bottlenecks and geographic dependencies."
+            },
+            {
+              "articleNumber": "Article XVIII",
+              "articleCategory": "Resilience, Future Generations, & Shared Assets",
+              "articleName": "Intergenerational Justice",
+              "description": "Requires disclosure and stewardship of ecological, financial, infrastructural and institutional obligations to future generations."
+            },
+            {
+              "articleNumber": "Article XIX",
+              "articleCategory": "Resilience, Future Generations, & Shared Assets",
+              "articleName": "Automation and Human Freedom",
+              "description": "Protects employment and ordinary income while converting automation productivity gains into reduced working time."
+            },
+            {
+              "articleNumber": "Article XX",
+              "articleCategory": "Resilience, Future Generations, & Shared Assets",
+              "articleName": "Public Wealth and Independent Media",
+              "description": "Creates collectively owned Public Wealth to augment guaranteed services and support independently administered public-interest media."
+            }
+          ],
+          "groups": [
+            {
+              "id": "articles-group-1",
+              "title": "Foundations of the Economy",
+              "articleCount": 6,
+              "expanded": false
+            },
+            {
+              "id": "articles-group-2",
+              "title": "Universal Services, Innovation & Ecology",
+              "articleCount": 4,
+              "expanded": false
+            },
+            {
+              "id": "articles-group-3",
+              "title": "Public Finance, Governance, & Renewal",
+              "articleCount": 5,
+              "expanded": false
+            },
+            {
+              "id": "articles-group-4",
+              "title": "Resilience, Future Generations, & Shared Assets",
+              "articleCount": 5,
+              "expanded": false
+            }
+          ],
+          "display": "collapsible-groups"
         }
       ],
       "anchor": "25-3-4-zeto-constitution-and-preamble-transforming-principles-int"
@@ -329,7 +497,7 @@
       "category": "ZETO Structural Risk Book — Ensuring Long-Term Institutional Accountability",
       "variant": "article",
       "title1": {
-        "text": "ZETO Structural Risk Book — Ensuring Long-Term Institutional Accountability",
+        "text": "5. ZETO Structural Risk Book — Ensuring Long-Term Institutional Accountability",
         "fontSize": "27px",
         "color": "#19352f",
         "bold": true,
@@ -344,6 +512,147 @@
         {
           "type": "paragraph",
           "text": "The <strong>Structural Risk Book</strong>, comprising 20 rules (R1-R20), is necessary to connect each identified risk with a corresponding institutional responsibility, early-warning mechanism and corrective process. Its purpose is to identify problems before they become systemic failures and to ensure that corrective action is subject to transparent reporting, independent review and due process. In this way, the ability to recognise and correct institutional failures becomes part of the design of the economic system itself. [13] [14]"
+        },
+        {
+          "type": "risk-grid",
+          "style": "quote",
+          "columns": [
+            {
+              "key": "rule",
+              "label": "Rule Name"
+            },
+            {
+              "key": "structuralRisk",
+              "label": "Structural Risk"
+            },
+            {
+              "key": "leadInstitution",
+              "label": "Lead Institution"
+            }
+          ],
+          "rows": [
+            {
+              "number": "R1",
+              "name": "Cooperative competition",
+              "structuralRisk": "Cooperative monopolies",
+              "leadInstitution": "Cooperative Competition Authority (CCA)"
+            },
+            {
+              "number": "R2",
+              "name": "Cooperative democracy",
+              "structuralRisk": "Insider control",
+              "leadInstitution": "Cooperative Democracy Commission (CDC)"
+            },
+            {
+              "number": "R3",
+              "name": "Investment and capital renewal",
+              "structuralRisk": "Underinvestment",
+              "leadInstitution": "Cooperative Investment and Development Bank (CIDB)"
+            },
+            {
+              "number": "R4",
+              "name": "Strategic reserves and resilience",
+              "structuralRisk": "Reserve failure",
+              "leadInstitution": "Strategic Reserves and Resilience Authority (SRRA)"
+            },
+            {
+              "number": "R5",
+              "name": "Fiscal and resource sustainability",
+              "structuralRisk": "Public-finance/resource imbalance",
+              "leadInstitution": "Public Finance and Resource Council (PFRC)"
+            },
+            {
+              "number": "R6",
+              "name": "Universal healthcare access",
+              "structuralRisk": "Healthcare waiting and exclusion",
+              "leadInstitution": "Universal Health Services Authority (UHSA)"
+            },
+            {
+              "number": "R7",
+              "name": "Employment and technological transition",
+              "structuralRisk": "Technology displacement",
+              "leadInstitution": "Technology and Employment Transition Agency (TETA), coordinated with ALC/EGA"
+            },
+            {
+              "number": "R8",
+              "name": "Ecological stewardship",
+              "structuralRisk": "Ecological depletion",
+              "leadInstitution": "Ecological Stewardship Authority (ESA)"
+            },
+            {
+              "number": "R9",
+              "name": "Institutional integrity and accountability",
+              "structuralRisk": "Corruption and capture",
+              "leadInstitution": "Independent Integrity and Accountability Commission (IIAC)"
+            },
+            {
+              "number": "R10",
+              "name": "Demographic and social sustainability",
+              "structuralRisk": "Demographic and care pressure",
+              "leadInstitution": "Population and Social Sustainability Council (PSSC)"
+            },
+            {
+              "number": "R11",
+              "name": "Monetary and financial stability",
+              "structuralRisk": "Monetary/financial instability",
+              "leadInstitution": "Zeto Central Bank and financial supervisors"
+            },
+            {
+              "number": "R12",
+              "name": "Equitable wealth distribution",
+              "structuralRisk": "Wealth concentration",
+              "leadInstitution": "Distribution and Opportunity Office (DOO)"
+            },
+            {
+              "number": "R13",
+              "name": "Research and innovation",
+              "structuralRisk": "Innovation stagnation",
+              "leadInstitution": "Public Research and Innovation Council (PRIC)"
+            },
+            {
+              "number": "R14",
+              "name": "Digital and infrastructure resilience",
+              "structuralRisk": "Cyber and infrastructure disruption",
+              "leadInstitution": "Digital Infrastructure Security Authority (DISA)"
+            },
+            {
+              "number": "R15",
+              "name": "Geographic and supply-chain resilience",
+              "structuralRisk": "Geographic and supply dependencies",
+              "leadInstitution": "Planetary Supply Resilience Council (PSRC)"
+            },
+            {
+              "number": "R16",
+              "name": "Constitutional adaptability",
+              "structuralRisk": "Constitutional obsolescence",
+              "leadInstitution": "Constitutional Review Assembly (CRA)"
+            },
+            {
+              "number": "R17",
+              "name": "Intergenerational justice",
+              "structuralRisk": "Intergenerational harm",
+              "leadInstitution": "Future Generations Commission (FGC)"
+            },
+            {
+              "number": "R18",
+              "name": "Ecological primacy",
+              "structuralRisk": "Economic projects undermine nature despite nominal sustainability commitments",
+              "leadInstitution": "Ecological Stewardship Authority (ESA) with Future Generations Commission (FGC) review"
+            },
+            {
+              "number": "R19",
+              "name": "Exploitation and unequal productivity gains",
+              "structuralRisk": "Workers or communities do not share gains from automation and rising output",
+              "leadInstitution": "Automation and Leisure Commission (ALC), Social Leisure Commission (SLC) and Distribution and Opportunity Office (DOO)"
+            },
+            {
+              "number": "R20",
+              "name": "Public Wealth integrity and additionality",
+              "structuralRisk": "Public Wealth is captured, mismanaged, or incorrectly substituted for already guaranteed public services",
+              "leadInstitution": "Public Wealth Fund Authority (PWFA) and Public Finance and Resource Council (PFRC)"
+            }
+          ],
+          "caption": "ZETO structural safeguards R1-R20"
         }
       ],
       "anchor": "25-3-5-zeto-structural-risk-book-ensuring-long-term-institutional"
@@ -357,7 +666,7 @@
       "category": "ZETO Automation Rule Book — Converting Productivity into Human Freedom",
       "variant": "article",
       "title1": {
-        "text": "ZETO Automation Rule Book — Converting Productivity into Human Freedom",
+        "text": "6. ZETO Automation Rule Book — Converting Productivity into Human Freedom",
         "fontSize": "27px",
         "color": "#19352f",
         "bold": true,
@@ -372,6 +681,69 @@
         {
           "type": "paragraph",
           "text": "The <strong>Automation Rule Book</strong>, comprising seven rules (A1-A7), is necessary to ensure that productivity gains do not translate solely into higher returns for the owners of technology or the involuntary loss of workers' livelihoods. Its objective is to protect employment and ordinary income while progressively reducing necessary working time, with worker participation and support for occupational transitions. Time released through technological progress can then be devoted to family, education, creativity, recreation, community life or other pursuits chosen freely by individuals. [13] [14]"
+        },
+        {
+          "type": "risk-grid",
+          "style": "quote",
+          "caption": "ZETO automation safeguards A1-A7",
+          "columns": [
+            {
+              "key": "rule",
+              "label": "Automation Name"
+            },
+            {
+              "key": "structuralRisk",
+              "label": "Automation Risk"
+            },
+            {
+              "key": "leadInstitution",
+              "label": "Lead Institution"
+            }
+          ],
+          "rows": [
+            {
+              "number": "A1",
+              "name": "Employment continuity",
+              "structuralRisk": "Technological unemployment and involuntary displacement",
+              "leadInstitution": "Employment Guarantee Authority (EGA), coordinated with Automation and Leisure Commission (ALC) and Technology and Employment Transition Agency (TETA)"
+            },
+            {
+              "number": "A2",
+              "name": "Time dividend",
+              "structuralRisk": "Concentration of productivity gains without corresponding reductions in working hours",
+              "leadInstitution": "Automation and Leisure Commission (ALC), coordinated with Social Leisure Commission (SLC)"
+            },
+            {
+              "number": "A3",
+              "name": "Income protection",
+              "structuralRisk": "Income erosion and transfer of automation-related costs to workers",
+              "leadInstitution": "Automation and Leisure Commission (ALC), coordinated with Distribution and Opportunity Office (DOO)"
+            },
+            {
+              "number": "A4",
+              "name": "Worker voice",
+              "structuralRisk": "Unilateral technological decisions and exclusion of workers from decision-making",
+              "leadInstitution": "Automation and Leisure Commission (ALC), coordinated with Cooperative Democracy Commission (CDC)"
+            },
+            {
+              "number": "A5",
+              "name": "Lifelong learning",
+              "structuralRisk": "Skills obsolescence, unequal access to training and prolonged employment transitions",
+              "leadInstitution": "Technology and Employment Transition Agency (TETA), coordinated with Employment Guarantee Authority (EGA)"
+            },
+            {
+              "number": "A6",
+              "name": "Fair entry",
+              "structuralRisk": "Insider capture, generational exclusion and unequal access to employment opportunities",
+              "leadInstitution": "Cooperative Democracy Commission (CDC), coordinated with Distribution and Opportunity Office (DOO) and Employment Guarantee Authority (EGA)"
+            },
+            {
+              "number": "A7",
+              "name": "Investment continuity",
+              "structuralRisk": "Underinvestment, technological stagnation, deteriorating infrastructure and production disruption",
+              "leadInstitution": "Cooperative Investment and Development Bank (CIDB), coordinated with Public Research and Innovation Council (PRIC) and Automation and Leisure Commission (ALC)"
+            }
+          ]
         },
         {
           "type": "paragraph",
@@ -389,7 +761,7 @@
       "category": "ZETO Prosperity Index (ZPI) — Measuring What Development Is Intended to Achieve",
       "variant": "article",
       "title1": {
-        "text": "ZETO Prosperity Index (ZPI) — Measuring What Development Is Intended to Achieve",
+        "text": "7. ZETO Prosperity Index (ZPI) — Measuring What Development Is Intended to Achieve",
         "fontSize": "27px",
         "color": "#19352f",
         "bold": true,
@@ -441,7 +813,7 @@
       "category": "ZETO Artificial Intelligence (ZAI) — From Periodic Review to Continuous Learning",
       "variant": "article",
       "title1": {
-        "text": "ZETO Artificial Intelligence (ZAI) — From Periodic Review to Continuous Learning",
+        "text": "8. ZETO Artificial Intelligence (ZAI) — From Periodic Review to Continuous Learning",
         "fontSize": "27px",
         "color": "#19352f",
         "bold": true,
@@ -485,7 +857,7 @@
       "category": "Zeto Constitutional Safe Guards - Example",
       "variant": "article",
       "title1": {
-        "text": "Zeto Constitutional Safe Guards - Example",
+        "text": "I. Zeto Constitutional Safe Guards - Example",
         "fontSize": "27px",
         "color": "#19352f",
         "bold": true,
@@ -529,7 +901,7 @@
       "category": "Conclusion — The Future of the World",
       "variant": "article",
       "title1": {
-        "text": "Conclusion — The Future of the World",
+        "text": "II. Conclusion — The Future of the World",
         "fontSize": "27px",
         "color": "#19352f",
         "bold": true,
