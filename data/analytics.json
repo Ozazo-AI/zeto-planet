@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0",
+  "provider": "google-analytics-4",
+  "enabled": false,
+  "measurementId": "G-XXXXXXXXXX",
+  "consent": {
+    "required": true,
+    "storageKey": "zeto_analytics_consent_v1",
+    "bannerText": "Help us understand how ZETO Planet is used. With your permission, we use Google Analytics to measure visits and improve the website. You can decline and continue using the site.",
+    "acceptLabel": "Allow analytics",
+    "declineLabel": "No thanks"
+  },
+  "events": {
+    "joinClicks": true,
+    "contactEmailClicks": true,
+    "externalLinkClicks": true,
+    "bookInterestClicks": true
+  },
+  "notes": "Set enabled=true and replace measurementId with your GA4 ID. A completed Tally registration must be confirmed separately (not inferred from a click)."
+}

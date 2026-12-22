@@ -110,6 +110,139 @@
           "number": "08",
           "title": "ZETO AI",
           "description": "Monitor, analyse and recommend—with humans retaining authority."
+        },
+        {
+          "type": "framework-carousel",
+          "id": "zeto-ideas-carousel",
+          "style": "editorial",
+          "title": "Explore the ZETO Framework",
+          "intro": "Explore the model as a whole, then its eight interconnected ideas. Use the arrows, dots or swipe to navigate.",
+          "autoplay": false,
+          "loop": true,
+          "initialSlide": 0,
+          "slides": [
+            {
+              "number": "00",
+              "title": "ZETO Planet — A Model for the Future",
+              "eyebrow": "The connected vision",
+              "description": "ZETO Planet brings together eight mutually reinforcing components: purpose, priorities, economic organisation, constitutional rights, structural safeguards, automation safeguards, prosperity measurement and accountable artificial intelligence. Together, they explore how production, wealth and technology can serve humanity while respecting nature.",
+              "image": {
+                "src": "assets/carousel/zeto-00.jpg",
+                "fallbackSrc": "assets/zeto-overview.jpeg",
+                "alt": "ZETO Planet — A Model for the Future illustration"
+              }
+            },
+            {
+              "number": "01",
+              "title": "Two Dimensions",
+              "eyebrow": "The purpose of development",
+              "description": "Zero Ecological Threat Objective requires the protection and restoration of ecosystems. Zero Exploitation, Thriving Organisms seeks freedom from exploitation for people, animals and living systems. The two commitments are inseparable and guide every other component.",
+              "image": {
+                "src": "assets/carousel/zeto-01.jpg",
+                "fallbackSrc": "assets/zeto-logo-banner.webp",
+                "alt": "Two Dimensions illustration"
+              }
+            },
+            {
+              "number": "02",
+              "title": "Constitutional Hierarchy",
+              "eyebrow": "What must come first",
+              "description": "Every major decision is guided by four priorities: ecological integrity first, human well-being second, sustainable production third, and wealth and economic growth as instrumental objectives fourth. This ordering does not suspend fundamental rights.",
+              "image": {
+                "src": "assets/carousel/zeto-02.jpg",
+                "fallbackSrc": "assets/zeto-hierarchy-v01.webp",
+                "alt": "Constitutional Hierarchy illustration"
+              }
+            },
+            {
+              "number": "03",
+              "title": "Economic Organisation",
+              "eyebrow": "The institutions that deliver the vision",
+              "description": "Worker cooperatives organise essential production democratically. Universal public services safeguard education, healthcare and urban mobility. Non-essential enterprises preserve entrepreneurship, while collectively held Public Wealth augments public benefit and long-term stewardship.",
+              "image": {
+                "src": "assets/carousel/zeto-03.jpg",
+                "fallbackSrc": "assets/zeto-model.jpeg",
+                "alt": "Economic Organisation illustration"
+              }
+            },
+            {
+              "number": "04",
+              "title": "Constitution Preamble",
+              "eyebrow": "From principles to enforceable rights",
+              "description": "The Preamble expresses ZETO's social contract. Twenty constitutional articles protect freedoms, establish public obligations and secure institutional accountability. Democratic renewal requires transparent review, with constitutional amendments subject to an 80% majority in each legislative house.",
+              "image": {
+                "src": "assets/carousel/zeto-04a.jpg",
+                "fallbackSrc": "assets/zeto-constitution.jpeg",
+                "alt": "Constitution & Preamble illustration"
+              }
+            },
+            {
+              "number": "05",
+              "title": "Constitution Articles",
+              "eyebrow": "From principles to enforceable rights",
+              "description": "The Preamble expresses ZETO's social contract. Twenty constitutional articles protect freedoms, establish public obligations and secure institutional accountability. Democratic renewal requires transparent review, with constitutional amendments subject to an 80% majority in each legislative house.",
+              "image": {
+                "src": "assets/carousel/zeto-04b.jpg",
+                "fallbackSrc": "assets/zeto-constitution.jpeg",
+                "alt": "Constitution & Preamble illustration"
+              }
+            },
+            {
+              "number": "06",
+              "title": "Structural Risk Book",
+              "eyebrow": "Anticipating institutional failure",
+              "description": "Twenty structural safeguards, R1-R20, identify risks such as monopolies, corruption, ecological depletion, weak reserves and concentration of wealth. Each assigns an institution to monitor warning signals, investigate failures and implement lawful corrective action.",
+              "image": {
+                "src": "assets/carousel/zeto-05.jpg",
+                "fallbackSrc": "assets/zeto-guardrails.jpeg",
+                "alt": "Structural Risk Book illustration"
+              }
+            },
+            {
+              "number": "07",
+              "title": "Automation Rule Book",
+              "eyebrow": "Making productivity gains benefit people",
+              "description": "Seven automation safeguards, A1-A7, protect employment continuity, shorter working time, ordinary income, worker participation, lifelong learning, fair entry and continued investment. Automation should expand human freedom rather than displace livelihoods.",
+              "image": {
+                "src": "assets/carousel/zeto-06.jpg",
+                "fallbackSrc": "assets/zeto-examples.jpeg",
+                "alt": "Automation Rule Book illustration"
+              }
+            },
+            {
+              "number": "07",
+              "title": "ZETO Prosperity Index",
+              "eyebrow": "Measure what development achieves",
+              "description": "The proposed ZPI evaluates Economic Strength (25%), Human Well-being (35%) and Nature Well-being (40%) through indicator groups. A separate Constitutional Prosperity Test ensures that better numerical scores cannot override constitutional rights or ecological limits.",
+              "image": {
+                "src": "assets/carousel/zeto-07.jpg",
+                "fallbackSrc": "assets/zeto-zpi-dashboard-v01.webp",
+                "alt": "ZETO Prosperity Index illustration"
+              }
+            },
+            {
+              "number": "08",
+              "title": "ZETO Artificial Intelligence",
+              "eyebrow": "Continuous monitoring with human authority",
+              "description": "ZETO AI supports monitoring, analysis, early warnings and evidence-based recommendations across constitutional provisions, safeguard rule books and prosperity indicators. Democratic institutions remain responsible for decisions and enforcement, with privacy and judicial review protected.",
+              "image": {
+                "src": "assets/carousel/zeto-08.jpg",
+                "fallbackSrc": "assets/zeto-ai.jpeg",
+                "alt": "ZETO Artificial Intelligence illustration"
+              }
+            },
+            {
+              "number": "09",
+              "title": "ZETO AI Compliance",
+              "eyebrow": "Continuous monitoring with human authority",
+              "description": "ZETO AI supports monitoring, analysis, early warnings and evidence-based recommendations across constitutional provisions, safeguard rule books and prosperity indicators. Democratic institutions remain responsible for decisions and enforcement, with privacy and judicial review protected.",
+              "image": {
+                "src": "assets/carousel/zeto-09.jpg",
+                "fallbackSrc": "assets/zeto-ai.jpeg",
+                "alt": "ZETO Artificial Intelligence illustration"
+              }
+            }
+          ]
         }
       ],
       "anchor": "framework"
@@ -138,7 +271,7 @@
         {
           "type": "image",
           "image": {
-            "src": "assets/zeto-overview.jpeg",
+            "src": "assets/carousel/zeto-00.jpg",
             "alt": "zeto-planet",
             "caption": ""
           }
@@ -226,7 +359,7 @@
         {
           "type": "image",
           "image": {
-            "src": "assets/zeto-hierarchy-v01.webp",
+            "src": "assets/carousel/zeto-03.jpg",
             "alt": "ZETO constitutional hierarchy, its four priorities, practical tests, key principles and economic organization",
             "caption": ""
           }
@@ -308,7 +441,7 @@
         {
           "type": "image",
           "image": {
-            "src": "assets/zeto-constitution.jpeg",
+            "src": "assets/carousel/zeto-04a.jpg",
             "alt": "zeto-constitution",
             "caption": ""
           }
@@ -316,6 +449,14 @@
         {
           "type": "paragraph",
           "text": "An economy cannot be described as democratically governed if the people lack the freedom to question its institutions, criticise its policies or participate in changing them. The Constitution combines protection of these freedoms with provision for democratic renewal and an approval requirement of at least 80% of the total membership of each legislative house for constitutional amendments. The objective is to safeguard enduring rights without denying future generations the ability to develop the model through democratic processes. [14] [17]"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "assets/carousel/zeto-04b.jpg",
+            "alt": "zeto-constitution",
+            "caption": ""
+          }
         },
         {
           "type": "article-grid",
@@ -510,6 +651,14 @@
           "text": "Even institutions established for the common good can encounter structural problems. Cooperatives may concentrate economic power, reserves may prove inadequate, public institutions may fail to deliver the services for which they are responsible, and economic production may exceed ecological limits. An economic model intended to endure across generations must anticipate such possibilities rather than assume that its objectives alone will prevent them. [13] [21]"
         },
         {
+          "type": "image",
+          "image": {
+            "src": "assets/carousel/zeto-05.jpg",
+            "alt": "zeto-structural-risk-book",
+            "caption": ""
+          }
+        },
+        {
           "type": "paragraph",
           "text": "The <strong>Structural Risk Book</strong>, comprising 20 rules (R1-R20), is necessary to connect each identified risk with a corresponding institutional responsibility, early-warning mechanism and corrective process. Its purpose is to identify problems before they become systemic failures and to ensure that corrective action is subject to transparent reporting, independent review and due process. In this way, the ability to recognise and correct institutional failures becomes part of the design of the economic system itself. [13] [14]"
         },
@@ -679,6 +828,14 @@
           "text": "The fundamental purpose of technological advancement should be to reduce the time and effort required to meet human needs. The same principle that underlies the use of appliances in the modern household can be extended to productive work: when technology enables the same output to be produced with less human effort, the time saved should also benefit the people whose work contributes to that production. This possibility is reflected in Keynes's vision of technological abundance and shorter working hours. [13] [17] [22]"
         },
         {
+          "type": "image",
+          "image": {
+            "src": "assets/carousel/zeto-06.jpg",
+            "alt": "zeto-automation-rule-book",
+            "caption": ""
+          }
+        },
+        {
           "type": "paragraph",
           "text": "The <strong>Automation Rule Book</strong>, comprising seven rules (A1-A7), is necessary to ensure that productivity gains do not translate solely into higher returns for the owners of technology or the involuntary loss of workers' livelihoods. Its objective is to protect employment and ordinary income while progressively reducing necessary working time, with worker participation and support for occupational transitions. Time released through technological progress can then be devoted to family, education, creativity, recreation, community life or other pursuits chosen freely by individuals. [13] [14]"
         },
@@ -776,7 +933,7 @@
         {
           "type": "image",
           "image": {
-            "src": "assets/zeto-prosperity.jpeg",
+            "src": "assets/carousel/zeto-07.jpg",
             "alt": "zeto-zpi-concept",
             "caption": ""
           }
@@ -824,8 +981,8 @@
         {
           "type": "image",
           "image": {
-            "src": "assets/zeto-ai.jpeg",
-            "alt": "zeto-ai-concept",
+            "src": "assets/carousel/zeto-08.jpg",
+            "alt": "zeto-zai",
             "caption": ""
           }
         },
@@ -836,6 +993,14 @@
         {
           "type": "paragraph",
           "text": "<strong>ZETO Artificial Intelligence (ZAI)</strong> is proposed as an independently reviewable intelligence capability that monitors constitutional compliance and Rule Book implementation, analyses prosperity indicators, identifies emerging risks and offers evidence-based recommendations. Its purpose is to strengthen the ability of democratic institutions to act before problems develop into crises, not to transfer political or economic authority to machines. Human institutions retain responsibility for decisions, investigation and enforcement; ZAI itself remains subject to independent oversight, privacy protections and judicial review. [16] [25] [26]"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "assets/carousel/zeto-09.jpg",
+            "alt": "zeto-zai",
+            "caption": ""
+          }
         },
         {
           "type": "paragraph",

@@ -45,10 +45,34 @@
         const figure=make('figure','solution-risk-quote solution-article-quote');
         figure.setAttribute('aria-label',b.caption||'Constitution articles');
         const rows=Array.isArray(b.rows)?b.rows:[];
-        const groups=Array.isArray(b.groups)?b.groups:[];
-        const columns=Array.isArray(b.columns)?b.columns:[];
+        // Derive grouping from article rows, even if an older deployed JSON lacks b.groups.
+        // Keep any explicit JSON group ordering and append categories added later.
+        const explicitGroups=Array.isArray(b.groups)?b.groups:[];
+        const groups=[];
+        const seen=new Set();
+        for(const group of explicitGroups){
+          const title=String(group.title||'').trim();
+          if(!title||seen.has(title))continue;
+          groups.push({...group,title});seen.add(title);
+        }
+        for(const row of rows){
+          const title=String(row.articleCategory||'').trim();
+          if(!title||seen.has(title))continue;
+          groups.push({title,expanded:false});seen.add(title);
+        }
+        const columns=Array.isArray(b.columns)&&b.columns.length===3&&
+          ['articleNumber','articleName','description'].every(key=>b.columns.some(col=>col.key===key))
+          ? b.columns : [
+            {key:'articleNumber',label:'Article Number'},
+            {key:'articleName',label:'Name'},
+            {key:'description',label:'One-line Description'}
+          ];
+        if(!rows.length||!groups.length){
+          return make('p','content-error','The Constitution article data could not be loaded.');
+        }
         for(const group of groups){
-          const items=rows.filter(row=>row.articleCategory===group.title);
+          const items=rows.filter(row=>String(row.articleCategory||'').trim()===group.title);
+          if(!items.length)continue;
           const detail=make('details','solution-article-group');
           if(group.expanded===true)detail.open=true;
           const summary=make('summary','solution-article-group-heading');
@@ -105,6 +129,78 @@
         return figure;
       }
 
+      case 'framework-carousel': {
+        const slides=Array.isArray(b.slides)?b.slides:[];
+        if(!slides.length)return make('p','content-error','No framework carousel slides configured.');
+        const region=make('section','solution-ideas-carousel');region.id=b.id||'zeto-ideas-carousel';
+        region.setAttribute('aria-roledescription','carousel');region.setAttribute('aria-label',b.title||'ZETO ideas');
+        region.tabIndex=0;
+        const head=make('div','solution-carousel-heading');
+        head.append(make('h3','',b.title||'Explore the framework'));
+        if(b.intro)head.append(make('p','',b.intro));
+        region.append(head);
+        const viewport=make('div','solution-carousel-viewport');
+        const cards=slides.map((slide,index)=>{
+          const card=make('article','solution-carousel-slide');
+          card.setAttribute('role','group');card.setAttribute('aria-roledescription','slide');
+          card.setAttribute('aria-label',(index+1)+' of '+slides.length+': '+(slide.title||''));
+          card.hidden=index!==0;
+          const visual=make('div','solution-carousel-visual');
+          if(slide.image && validImage(slide.image.src)){
+            const img=make('img');img.src=slide.image.src;img.alt=slide.image.alt||slide.title||'';
+            img.loading=index===0?'eager':'lazy';img.decoding='async';
+            if(validImage(slide.image.fallbackSrc)){
+              const fallback=slide.image.fallbackSrc;
+              img.addEventListener('error',()=>{if(img.src.endsWith(fallback))return;img.src=fallback;},{once:true});
+            }
+            visual.append(img);
+          }
+          const details=make('div','solution-carousel-copy');
+          const titleLine=make('div','solution-carousel-title-line');
+          const number=make('span','solution-carousel-number',String(slide.number ?? String(index).padStart(2,'0')));
+          number.setAttribute('aria-label','Idea number '+number.textContent);
+          const slideTitle=make('h4','',slide.title||'');
+          titleLine.append(number,slideTitle);
+          const explanation=make('p','solution-carousel-description',slide.description||'');
+          details.append(titleLine,explanation);
+          card.append(visual,details);viewport.append(card);return card;
+        });
+        region.append(viewport);
+        const footer=make('div','solution-carousel-controls');
+        const prev=make('button','solution-carousel-arrow','‹');prev.type='button';prev.setAttribute('aria-label','Previous idea');
+        const next=make('button','solution-carousel-arrow','›');next.type='button';next.setAttribute('aria-label','Next idea');
+        const indicator=make('span','solution-carousel-status');indicator.setAttribute('aria-live','polite');
+        const dots=make('div','solution-carousel-dots');dots.setAttribute('aria-label','Select carousel slide');
+        const buttons=slides.map((slide,i)=>{
+          const dot=make('button','solution-carousel-dot');dot.type='button';
+          dot.setAttribute('aria-label','Show slide '+(i+1)+': '+(slide.title||''));
+          dots.append(dot);return dot;
+        });
+        footer.append(prev,indicator,dots,next);region.append(footer);
+        let current=Math.max(0,Math.min(slides.length-1,Number(b.initialSlide)||0));
+        const update=(index)=>{
+          current=Math.max(0,Math.min(slides.length-1,index));
+          cards.forEach((card,i)=>{card.hidden=i!==current;});
+          buttons.forEach((dot,i)=>{dot.classList.toggle('is-active',i===current);dot.setAttribute('aria-current',i===current?'true':'false');});
+          indicator.textContent=(current+1)+' / '+slides.length;
+          prev.disabled=current===0;next.disabled=current===slides.length-1;
+        };
+        prev.addEventListener('click',()=>update(current-1));next.addEventListener('click',()=>update(current+1));
+        buttons.forEach((dot,i)=>dot.addEventListener('click',()=>update(i)));
+        region.addEventListener('keydown',event=>{
+          if(event.key==='ArrowLeft'){event.preventDefault();update(current-1);}
+          if(event.key==='ArrowRight'){event.preventDefault();update(current+1);}
+        });
+        let startX=null;
+        viewport.addEventListener('touchstart',e=>{startX=e.touches[0]?.clientX??null;},{passive:true});
+        viewport.addEventListener('touchend',e=>{
+          if(startX===null)return;
+          const delta=(e.changedTouches[0]?.clientX??startX)-startX;startX=null;
+          if(Math.abs(delta)>45)update(current+(delta<0?1:-1));
+        },{passive:true});
+        update(current);
+        return region;
+      }
       case 'image': {
         if(!b.image||!validImage(b.image.src))return make('p','content-error','Image unavailable');
         const fig=make('figure','source-figure');
@@ -151,7 +247,9 @@
     for(const b of section.content||[])if(b.type==='paragraph')introduction.append(block(b));
     container.append(introduction);const grid=make('div','framework-grid solution-framework-compact');
     for(const b of section.content||[])if(b.type==='idea')grid.append(block(b));
-    container.append(grid);wrapper.append(container);mount.append(wrapper);
+    container.append(grid);
+    for(const b of section.content||[])if(b.type==='framework-carousel')container.append(block(b));
+    wrapper.append(container);mount.append(wrapper);
   }
   function article(section,mount){
     const wrapper=make('section','solution-article-section');wrapper.id=section.anchor||section.id;
@@ -176,7 +274,7 @@
     section.append(list);mount.append(section);
   }
   Promise.all([
-    fetch('data/solution.json?v=43',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Solution JSON: '+r.status);return r.json();}),
+    fetch('data/solution.json?v=47',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Solution JSON: '+r.status);return r.json();}),
     fetch('templates/solution.html?v=25',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Solution template: '+r.status);return r.text();})
   ]).then(([data,template])=>{
     if(!Array.isArray(data.sections)||!Array.isArray(data.references))throw Error('Invalid Solution schema');

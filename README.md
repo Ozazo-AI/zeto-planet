@@ -1,13 +1,11 @@
-# ZETO Solution — Constitution article table v43
+# ZETO Planet — Framework Carousel v50
 
-Incremental patch on v42, using the uploaded latest JSON.
+## Change
+- Swapped the two carousel panel backgrounds: the upper visual area is pure white (`#fff`), while the lower title/description area is pale green (`#edf4ef`).
+- Kept the desktop 80% image / 20% text layout, red numbers, two-line caption, and manual controls.
+- No alterations to carousel content, articles, safeguards, references or other sections.
 
-- All four accordion category row groups remain collapsed by default and display category and article count.
-- On expand, the table shows exactly three columns: Article Number | Name | One-line Description.
-- Every article name and its full JSON description are displayed. The group category is not repeated in the table.
-- Corrected three-column widths and removed obsolete four-column styles.
-- Retains all 20 articles, 20 structural rules, seven automation rules, all 36 references, and all other solution content.
-- Data and labels remain editable in data/solution.json.
-- Bumped asset and data cache versions to 43.
+## Deployment
+Replace `assets/solution-sections.css` and `solution.html` with the included files. The HTML references CSS with cache-busting `?v=50`. The other files are bundled unchanged for completeness and do not need replacing.
 
-Deploy by merging the included files into the existing website at their respective paths.
+JPGs in `assets/carousel` are not included.
