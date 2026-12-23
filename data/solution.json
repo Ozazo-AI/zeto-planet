@@ -281,14 +281,6 @@
           "text": "<strong>ZETO Planet</strong> is a proposed model of democratic socialism that explores this question over a 50-year horizon. It is not a prediction of the future or a claim that a society can eliminate every economic or institutional problem."
         },
         {
-          "type": "image",
-          "image": {
-            "src": "assets/zeto-model.jpeg",
-            "alt": "zeto-model",
-            "caption": ""
-          }
-        },
-        {
           "type": "paragraph",
           "text": "It is an attempt to design a constitutional, economic and institutional framework in which production, wealth and technological advancement serve humanity without compromising the natural systems that sustain life. It brings together eight interconnected components, each addressing a different requirement for the development and long-term continuity of such a society. [13] [14]"
         }
@@ -319,7 +311,7 @@
         {
           "type": "image",
           "image": {
-            "src": "assets/zeto-logo-banner.webp",
+            "src": "assets/carousel/zeto-01.jpg",
             "alt": "ZETO Planet Yin and Yang — Zero Ecological Threat Objective and Zero Exploitation, Thriving Organisms",
             "caption": ""
           }
@@ -359,7 +351,7 @@
         {
           "type": "image",
           "image": {
-            "src": "assets/carousel/zeto-03.jpg",
+            "src": "assets/carousel/zeto-02.jpg",
             "alt": "ZETO constitutional hierarchy, its four priorities, practical tests, key principles and economic organization",
             "caption": ""
           }
@@ -395,6 +387,14 @@
         {
           "type": "paragraph",
           "text": "Political democracy alone does not determine who owns productive resources, how essential goods are distributed, or who receives the benefits of economic growth. The economic organisation of a democratic socialist society must therefore address ownership, access to necessities, entrepreneurship and the distribution of accumulated wealth. ZETO responds through four complementary economic domains rather than applying a single form of ownership to every activity. [13] [17] [21]"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "assets/carousel/zeto-03.jpg",
+            "alt": "ZETO constitutional hierarchy, its four priorities, practical tests, key principles and economic organization",
+            "caption": ""
+          }
         },
         {
           "type": "list",
@@ -1122,6 +1122,32 @@
     },
     {
       "order": 14,
+      "id": "zeto-introduction-video",
+      "columns": 1,
+      "alignment": "left",
+      "type": "Page",
+      "category": "Introduction to ZETO Planet",
+      "variant": "article",
+      "title1": {
+        "text": "Introduction to ZETO Planet",
+        "fontSize": "27px",
+        "color": "#19352f",
+        "bold": true,
+        "italic": false
+      },
+      "title2": null,
+      "content": [
+        {
+          "type": "youtube-video",
+          "videoId": "jA-vWB0MQdU",
+          "title": "Introduction to ZETO Planet",
+          "caption": "An introduction to the ZETO Planet concept and its eight interconnected ideas."
+        }
+      ],
+      "anchor": "zeto-introduction-video"
+    },
+    {
+      "order": 15,
       "id": "7bf79f06-5820-488f-a6f0-596c0aece9cf",
       "columns": 1,
       "alignment": "left",

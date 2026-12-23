@@ -201,6 +201,28 @@
         update(current);
         return region;
       }
+      case 'youtube-video': {
+        // Only allow a plain YouTube video ID, never an arbitrary embed URL.
+        const id=String(b.videoId||'');
+        if(!/^[A-Za-z0-9_-]{11}$/.test(id))return make('p','content-error','Video unavailable');
+        const figure=make('figure','solution-video-figure');
+        const frame=make('div','solution-video-frame');
+        const iframe=make('iframe');
+        iframe.src='https://www.youtube-nocookie.com/embed/'+id;
+        iframe.title=b.title||'ZETO Planet introduction video';
+        iframe.loading='lazy';
+        iframe.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+        iframe.allowFullscreen=true;
+        iframe.referrerPolicy='strict-origin-when-cross-origin';
+        frame.append(iframe);
+        figure.append(frame);
+        if(b.caption)figure.append(make('figcaption','solution-video-caption',String(b.caption)));
+        const link=make('a','solution-video-link','Watch on YouTube');
+        link.href='https://www.youtube.com/watch?v='+id;
+        link.target='_blank';link.rel='noopener noreferrer';
+        figure.append(link);
+        return figure;
+      }
       case 'image': {
         if(!b.image||!validImage(b.image.src))return make('p','content-error','Image unavailable');
         const fig=make('figure','source-figure');
@@ -274,7 +296,7 @@
     section.append(list);mount.append(section);
   }
   Promise.all([
-    fetch('data/solution.json?v=47',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Solution JSON: '+r.status);return r.json();}),
+    fetch('data/solution.json?v=51',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Solution JSON: '+r.status);return r.json();}),
     fetch('templates/solution.html?v=25',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Solution template: '+r.status);return r.text();})
   ]).then(([data,template])=>{
     if(!Array.isArray(data.sections)||!Array.isArray(data.references))throw Error('Invalid Solution schema');
