@@ -200,13 +200,13 @@
             },
             {
               "number": "06",
-              "title": "Automation Rule Book",
+              "title": "Automation Risk Book",
               "eyebrow": "Making productivity gains benefit people",
               "description": "Seven automation safeguards, A1-A7, protect employment continuity, shorter working time, ordinary income, worker participation, lifelong learning, fair entry and continued investment. Automation should expand human freedom rather than displace livelihoods.",
               "image": {
                 "src": "assets/carousel/zeto-06.jpg",
                 "fallbackSrc": "assets/zeto-examples.jpeg",
-                "alt": "Automation Rule Book illustration"
+                "alt": "Automation Risk Book illustration"
               }
             },
             {
@@ -216,6 +216,17 @@
               "description": "The proposed ZPI evaluates Economic Strength (25%), Human Well-being (35%) and Nature Well-being (40%) through indicator groups. A separate Constitutional Prosperity Test ensures that better numerical scores cannot override constitutional rights or ecological limits.",
               "image": {
                 "src": "assets/carousel/zeto-07.jpg",
+                "fallbackSrc": "assets/zeto-zpi-dashboard-v01.webp",
+                "alt": "ZETO Prosperity Index illustration"
+              }
+            },
+            {
+              "number": "07",
+              "title": "ZPI Compared to GSCI, SDGi, & LPI",
+              "eyebrow": "Measure what development achieves",
+              "description": "The Global Sustainable Competitiveness Index is the closest genuine competitor to ZPI, followed by the Legatum Prosperity Index and the SDG Index. ZPI is the only index that measures economic, human and ecological well-being together, with a Constitutional Prosperity Test to ensure that better scores cannot override constitutional rights or ecological limits.",
+              "image": {
+                "src": "assets/carousel/zeto-07b.jpg",
                 "fallbackSrc": "assets/zeto-zpi-dashboard-v01.webp",
                 "alt": "ZETO Prosperity Index illustration"
               }
@@ -812,10 +823,10 @@
       "columns": 1,
       "alignment": "left",
       "type": "Page",
-      "category": "ZETO Automation Rule Book — Converting Productivity into Human Freedom",
+      "category": "ZETO Automation Risk Book — Converting Productivity into Human Freedom",
       "variant": "article",
       "title1": {
-        "text": "6. ZETO Automation Rule Book — Converting Productivity into Human Freedom",
+        "text": "6. ZETO Automation Risk Book — Converting Productivity into Human Freedom",
         "fontSize": "27px",
         "color": "#19352f",
         "bold": true,
@@ -957,6 +968,26 @@
         {
           "type": "paragraph",
           "text": "The need for ZPI arises directly from the constitutional hierarchy. Economic strength remains essential, but cannot alone define the success of a civilisation. By measuring the condition of the economy, people and nature together, ZETO links its definition of prosperity to the very objectives for which its institutions were created. [13] [15]"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Global Sustainable Competitiveness Index is the closest genuine competitor to ZPI, followed by the Legatum Prosperity Index and the SDG Index. However, none of these indices is constitutionally grounded, and none is designed to measure the effectiveness of a society's institutions in achieving its own objectives. ZPI is therefore proposed as a unique instrument for measuring prosperity in a manner consistent with the principles and obligations established by the ZETO Constitution. [15] [23] [24]"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "assets/carousel/zeto-07b.jpg",
+            "alt": "zeto-zpi-compare",
+            "caption": ""
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "What makes ZPI potentially distinctive is the combination of three characteristics: <strong>Nature-first weighting</strong> — Nature receives the highest explicit priority at 40%. <strong>Weighted geometric aggregation</strong> — Penalises imbalances between economic, human and natural well-being. <strong>Constitutional integration</strong> — Connects prosperity measurement with the broader ZETO constitutional and compliance framework."
+        },
+        {
+          "type": "paragraph",
+          "text": "Among the established comprehensive indices examined, no index has been identified that combines all three characteristics. ZPI is therefore proposed as a unique instrument for measuring prosperity in a manner consistent with the principles and obligations established by the ZETO Constitution. [15] [23] [24]"
         }
       ],
       "anchor": "zeto-prosperity"
@@ -1111,11 +1142,6 @@
         {
           "type": "paragraph",
           "text": "This chapter introduces <strong>ZETO Planet</strong> as a proposed model for the future of humanity, founded on the principles of democratic socialism, ecological integrity, human freedom and shared prosperity. The forthcoming book, <em>ZETO Planet</em>, will explore the eight components introduced in this chapter in greater depth, examining their constitutional foundations, economic mechanisms, institutional safeguards, technological capabilities and practical implementation. It will also examine the structural challenges that may emerge over a 50-year horizon and the mechanisms needed to address them, with the ultimate objective of building a sustainable civilisation where economic and technological progress serves both humanity and nature."
-        },
-        {
-          "type": "link",
-          "text": "Explore its origins →",
-          "href": "origin.html"
         }
       ],
       "anchor": "zeto-conclusion"
@@ -1142,6 +1168,11 @@
           "videoId": "jA-vWB0MQdU",
           "title": "Introduction to ZETO Planet",
           "caption": "An introduction to the ZETO Planet concept and its eight interconnected ideas."
+        },
+        {
+          "type": "link",
+          "text": "Explore its origins →",
+          "href": "origin.html"
         }
       ],
       "anchor": "zeto-introduction-video"
