@@ -1,11 +1,13 @@
-# ZETO Planet — Framework Carousel v50
+# ZETO Solution — Introduction Video (v51)
 
-## Change
-- Swapped the two carousel panel backgrounds: the upper visual area is pure white (`#fff`), while the lower title/description area is pale green (`#edf4ef`).
-- Kept the desktop 80% image / 20% text layout, red numbers, two-line caption, and manual controls.
-- No alterations to carousel content, articles, safeguards, references or other sections.
+Adds a responsive 16:9 YouTube video for “Introduction to ZETO Planet” directly after Conclusion and before References.
 
-## Deployment
-Replace `assets/solution-sections.css` and `solution.html` with the included files. The HTML references CSS with cache-busting `?v=50`. The other files are bundled unchanged for completeness and do not need replacing.
+## Deploy
+Copy `solution.html`, `data/solution.json`, `assets/solution-sections.js`, and `assets/solution-sections.css` into the matching repository paths. No other files need changing.
 
-JPGs in `assets/carousel` are not included.
+## Data
+The YouTube video ID `jA-vWB0MQdU`, title, and caption are in the `youtube-video` content item in `data/solution.json`. Change the title/caption there.
+
+The iframe uses youtube-nocookie.com, loads lazily, and opens only when scrolled near. YouTube may still collect data when the player is loaded or interacted with. A fallback link is provided.
+
+All existing content from the user-provided `solution(6).json` is preserved; no alterations to the previous sections or 36 references.

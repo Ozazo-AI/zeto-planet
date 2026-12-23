@@ -107,3 +107,11 @@
 /* v49: first caption line is red numbered title; second line explains the illustration. */
 
 /* v50: carousel visual remains white; caption uses soft pale green. */
+
+/* v51: responsive YouTube introduction immediately before References. */
+.solution-video-figure { margin: 1.5rem 0 2.25rem; width: 100%; max-width: 1050px; }
+.solution-video-frame { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 12px; background: #101c17; box-shadow: 0 8px 28px rgba(20,55,39,.12); }
+.solution-video-frame iframe { position: absolute; inset: 0; display: block; width: 100%; height: 100%; border: 0; }
+.solution-video-caption { margin-top: .8rem; color: #52665c; font-size: .95rem; line-height: 1.5; }
+.solution-video-link { display: inline-block; margin-top: .45rem; color: #1d7041; text-underline-offset: 3px; }
+@media(max-width:580px){ .solution-video-frame { border-radius: 8px; } .solution-video-figure { margin: 1rem 0 1.5rem; } }
