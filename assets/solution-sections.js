@@ -270,13 +270,21 @@
     container.append(introduction);const grid=make('div','framework-grid solution-framework-compact');
     for(const b of section.content||[])if(b.type==='idea')grid.append(block(b));
     container.append(grid);
-    for(const b of section.content||[])if(b.type==='framework-carousel')container.append(block(b));
+    for(const b of section.content||[]){
+      if(b.type==='framework-carousel')container.append(block(b));
+      if(b.type==='youtube-video'){
+        const media=make('section','solution-framework-video');
+        if(b.heading)media.append(make('h3','',b.heading));
+        media.append(block(b));
+        container.append(media);
+      }
+    }
     wrapper.append(container);mount.append(wrapper);
   }
   function article(section,mount){
     const wrapper=make('section','solution-article-section');wrapper.id=section.anchor||section.id;
     const tag=section.category==='Conclusion — The Future of the World'?'h4':'h5';
-    const heading=make(tag,'',section.title1?.text||section.category);styleTitle(heading,section.title1);wrapper.append(heading);
+    if(!section.hideHeading){const heading=make(tag,'',section.title1?.text||section.category);styleTitle(heading,section.title1);wrapper.append(heading);}
     for(const b of section.content||[])wrapper.append(block(b));
     mount.append(wrapper);
   }
@@ -296,7 +304,7 @@
     section.append(list);mount.append(section);
   }
   Promise.all([
-    fetch('data/solution.json?v=51',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Solution JSON: '+r.status);return r.json();}),
+    fetch('data/solution.json?v=52',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Solution JSON: '+r.status);return r.json();}),
     fetch('templates/solution.html?v=25',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Solution template: '+r.status);return r.text();})
   ]).then(([data,template])=>{
     if(!Array.isArray(data.sections)||!Array.isArray(data.references))throw Error('Invalid Solution schema');

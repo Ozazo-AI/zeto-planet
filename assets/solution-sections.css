@@ -115,3 +115,9 @@
 .solution-video-caption { margin-top: .8rem; color: #52665c; font-size: .95rem; line-height: 1.5; }
 .solution-video-link { display: inline-block; margin-top: .45rem; color: #1d7041; text-underline-offset: 3px; }
 @media(max-width:580px){ .solution-video-frame { border-radius: 8px; } .solution-video-figure { margin: 1rem 0 1.5rem; } }
+
+/* v52: Introductory video under the eight framework cards; carousel in the article flow before References. */
+.solution-framework-video {margin-top:clamp(26px,4vw,48px);}
+.solution-framework-video > h3 {color:#19352f;font-size:clamp(21px,2.5vw,31px);line-height:1.25;margin:0 0 16px;}
+.solution-framework-video .solution-video-figure {max-width:none;}
+#zeto-framework-visual-guide .solution-ideas-carousel {margin-top:1.2rem;}
