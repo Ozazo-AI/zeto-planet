@@ -94,6 +94,40 @@
         {
           "type": "paragraph",
           "text": "— <strong>Rabindranath Tagore</strong>, Gitanjali, Poem 35."
+        },
+        {
+          "type": "paragraph",
+          "text": "<strong>The affordability crisis has become one of the defining challenges of our time.</strong> From food, housing and healthcare to transport and energy, households across the world are struggling to keep the cost of everyday life within their means. The Ipsos Cost of Living Monitor 2026, covering 33 countries, found that 27% of respondents reported financial difficulty, while 70% expected their energy and utility bills to rise over the following six months. [37]"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "assets/americas-affordability-paradox.jpg",
+            "alt": "history-of-homosapiens"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Nowhere is the contradiction more striking than in the United States — <strong>the loudest cathedral of capitalism</strong>. Despite its extraordinary economic and technological achievements, an October 2026 Pew Research Center report found that 60% of American adults felt their income was insufficient for the life they wanted, 53% lacked emergency savings sufficient to cover three months of expenses, and 44% had experienced difficulty affording at least one basic necessity during the preceding year. [38]"
+        },
+        {
+          "type": "paragraph",
+          "text": "This affordability crisis found its political expression in the <strong>US midterm elections of November 2026</strong>. A Reuters/Ipsos poll released on election day found that 48% of registered voters identified the cost of living as the most important issue in determining their vote. Affordability became a central theme of the Democratic campaign, and economic frustration helped propel the party to victory in both chambers of Congress. [39] [40] <strong>The irony is profound: in a nation that has championed capitalism across the world, the affordability of everyday life became a defining political issue.</strong>"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "assets/us-midterm-dem-surprises-v05.jpg",
+            "alt": "history-of-homosapiens"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "These developments bring us to a question that goes beyond elections, political parties and economic growth: <strong>If humanity has acquired the capacity to produce unprecedented wealth, why does economic security remain beyond the reach of so many?</strong> This page draws on Chapter 25 of <em>Rise of Democratic Socialism and Kerala Model of Development</em>, which explores democratic socialism as a direction for the future of civilization."
+        },
+        {
+          "type": "paragraph",
+          "text": "To understand why this alternative deserves serious consideration, we must first examine capitalism itself — its historical achievements, the distribution of its benefits, and the gap between the wealth an economy creates and the well-being of the people it is meant to serve."
         }
       ],
       "anchor": "future-democratic-socialism"
@@ -691,6 +725,46 @@
       "citation": " Ronald Reagan Presidential Library (18 February 1981), <a href=\"https://www.reaganlibrary.gov/archives/speech/message-congress-transmitting-proposed-package-program-economic-recovery\"><em>Message to the Congress Transmitting the Proposed Package on the Program for Economic Recovery</em></a> — Primary source outlining Reagan&#x27;s proposed tax reductions, restraint on federal expenditure and regulatory relief.",
       "hyperlinkText": "Message to the Congress Transmitting the Proposed Package on the Program for Economic Recovery",
       "hyperlink": "https://www.reaganlibrary.gov/archives/speech/message-congress-transmitting-proposed-package-program-economic-recovery",
+      "remarks": ""
+    },
+    {
+      "id": "8306c18c-7857-44c8-9cb9-50f737066888",
+      "number": "[37]",
+      "bold": true,
+      "italic": false,
+      "citation": " Ipsos (23 October 2026), <a href=\"https://www.ipsos.com/en/global-opinion-polls/cost-living\"><em>Cost of Living Monitor 2026</em></a> — 33-country survey of household financial conditions and anticipated energy and utility expenses.",
+      "hyperlinkText": "Cost of Living Monitor 2026",
+      "hyperlink": "https://www.ipsos.com/en/global-opinion-polls/cost-living",
+      "remarks": ""
+    },
+    {
+      "id": "ad028f82-d9e9-4afb-9cb2-6c7a4c782379",
+      "number": "[38]",
+      "bold": true,
+      "italic": false,
+      "citation": " Pew Research Center (14 October 2026), <a href=\"https://www.pewresearch.org/short-reads/2026/10/14/many-americans-are-struggling-to-afford-basic-necessities/\"><em>Many Americans Are Struggling to Afford Basic Necessities</em></a> — Reports income adequacy, emergency savings and difficulties affording basic necessities among American adults.",
+      "hyperlinkText": "Many Americans Are Struggling to Afford Basic Necessities",
+      "hyperlink": "https://www.pewresearch.org/short-reads/2026/10/14/many-americans-are-struggling-to-afford-basic-necessities/",
+      "remarks": ""
+    },
+    {
+      "id": "3a80304b-770d-4e04-8c6c-f9f0970ed7cf",
+      "number": "[39]",
+      "bold": true,
+      "italic": false,
+      "citation": " Reuters (3 November 2026), <a href=\"https://www.reuters.com/world/us/nine-things-us-voters-minds-ahead-midterm-elections-according-reutersipsos-poll-2026-11-03/\"><em>Nine things on US voters' minds ahead of midterm elections, according to Reuters/Ipsos poll</em></a> — Election-day publication of pre-election polling, identifying cost of living as the leading voting issue.",
+      "hyperlinkText": "Nine things on US voters' minds ahead of midterm elections, according to Reuters/Ipsos poll",
+      "hyperlink": "https://www.reuters.com/world/us/nine-things-us-voters-minds-ahead-midterm-elections-according-reutersipsos-poll-2026-11-03/",
+      "remarks": ""
+    },
+    {
+      "id": "1e74d3e2-3a3c-40e5-8912-e18fc67e0640",
+      "number": "[40]",
+      "bold": true,
+      "italic": false,
+      "citation": " Reuters (4 November 2026), <a href=\"https://www.reuters.com/legal/government/democrats-seize-congress-sweeping-midterm-repudiation-trump-2026-11-04/\"><em>Democrats flex congressional majorities as Trump accepts electoral losses</em></a> — Reports Democratic congressional victories and the role of affordability in the campaign and election outcome.",
+      "hyperlinkText": "Democrats flex congressional majorities as Trump accepts electoral losses",
+      "hyperlink": "https://www.reuters.com/legal/government/democrats-seize-congress-sweeping-midterm-repudiation-trump-2026-11-04/",
       "remarks": ""
     }
   ]
