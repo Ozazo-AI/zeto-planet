@@ -217,10 +217,6 @@
         frame.append(iframe);
         figure.append(frame);
         if(b.caption)figure.append(make('figcaption','solution-video-caption',String(b.caption)));
-        const link=make('a','solution-video-link','Watch on YouTube');
-        link.href='https://www.youtube.com/watch?v='+id;
-        link.target='_blank';link.rel='noopener noreferrer';
-        figure.append(link);
         return figure;
       }
       case 'image': {
@@ -304,7 +300,7 @@
     section.append(list);mount.append(section);
   }
   Promise.all([
-    fetch('data/solution.json?v=52',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Solution JSON: '+r.status);return r.json();}),
+    fetch('data/solution.json?v=54',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Solution JSON: '+r.status);return r.json();}),
     fetch('templates/solution.html?v=25',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Solution template: '+r.status);return r.text();})
   ]).then(([data,template])=>{
     if(!Array.isArray(data.sections)||!Array.isArray(data.references))throw Error('Invalid Solution schema');

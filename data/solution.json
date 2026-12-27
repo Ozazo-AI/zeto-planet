@@ -96,7 +96,7 @@
         {
           "type": "idea",
           "number": "06",
-          "title": "Automation Rule Book",
+          "title": "Automation Risk Book",
           "description": "Convert productivity into secure work and more free time."
         },
         {
@@ -116,7 +116,7 @@
           "videoId": "3QGcAbOGc1s",
           "title": "Introduction to ZETO Planet",
           "caption": "An introduction to the ZETO Planet concept and its eight interconnected ideas.",
-          "heading": "Introduction to ZETO Planet"
+          "heading": "ZETO Planet Concept"
         }
       ],
       "anchor": "framework"
@@ -847,6 +847,11 @@
         {
           "type": "paragraph",
           "text": "What makes ZPI potentially distinctive is the combination of three characteristics: <strong>Nature-first weighting</strong> — Nature receives the highest explicit priority at 40%. <strong>Weighted geometric aggregation</strong> — Penalises imbalances between economic, human and natural well-being. <strong>Constitutional integration</strong> — Connects prosperity measurement with the broader ZETO constitutional and compliance framework."
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "The multiplier <strong>K</strong>, inspired by the <strong>Kerala Model of Development</strong>, rewards a verified <strong>human-development-led</strong> pathway: societies that achieve human development comparable to high-income economies with substantially fewer economic resources can receive a bounded uplift, rather than being disadvantaged solely by lower economic strength. K is set to 1 for the conventional economy-led pathway, and any reward is subject to evidence-based eligibility rules and the ZPI ceiling of 100. Together, these mechanisms form ZETO's <strong>PRP framework</strong>: <strong>Penalty</strong> — the weighted geometric mean reduces scores when the economic, human and nature dimensions are imbalanced; <strong>Reward</strong> — the K-factor recognises exceptional human-development efficiency; and <strong>Protection</strong> — the independent constitutional prosperity test prevents any score or reward from overriding ecological limits and constitutional rights."
         },
         {
           "type": "paragraph",

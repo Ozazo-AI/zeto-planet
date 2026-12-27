@@ -740,12 +740,17 @@
         {
           "type": "formula",
           "column": 1,
-          "text": "$$\nZPI = ESI^{0.25} \\times HWI^{0.35} \\times NWI^{0.40}\n$$"
+          "text": "$$\nZPI = ESI^{0.25} \\times HWI^{0.35} \\times NWI^{0.40} \\times K\n$$"
         },
         {
           "type": "paragraph",
           "column": 1,
-          "text": "The index is intended to measure quarterly and annual progress through 30 indicator groups. Unlike GDP alone, it can register improvements in human freedom, material security and ecological health even when economic output remains unchanged. Its separate constitutional prosperity test prevents an increase in the numerical score from being certified as compliant prosperity if binding ecological limits or constitutional guarantees are violated. Quarterly estimates, annual verification and public disclosure are necessary to make the framework accountable. [1][18]"
+          "text": "The multiplier <strong>K</strong>, inspired by the <strong>Kerala Model of Development</strong>, rewards a verified <strong>human-development-led</strong> pathway: societies that achieve human development comparable to high-income economies with substantially fewer economic resources can receive a bounded uplift, rather than being disadvantaged solely by lower economic strength. K is set to 1 for the conventional economy-led pathway, and any reward is subject to evidence-based eligibility rules and the ZPI ceiling of 100. Together, these mechanisms form ZETO's <strong>PRP framework</strong>: <strong>Penalty</strong> — the weighted geometric mean reduces scores when the economic, human and nature dimensions are imbalanced; <strong>Reward</strong> — the K-factor recognises exceptional human-development efficiency; and <strong>Protection</strong> — the independent constitutional prosperity test prevents any score or reward from overriding ecological limits and constitutional rights. [1][2][3][18]"
+        },
+        {
+          "type": "paragraph",
+          "column": 1,
+          "text": "The index is intended to measure quarterly and annual progress through 30 indicator groups and 300 low level groups. Unlike GDP alone, it can register improvements in human freedom, material security and ecological health even when economic output remains unchanged. Its separate constitutional prosperity test prevents an increase in the numerical score from being certified as compliant prosperity if binding ecological limits or constitutional guarantees are violated. Quarterly estimates, annual verification and public disclosure are necessary to make the framework accountable. [1][18]"
         },
         {
           "type": "paragraph",

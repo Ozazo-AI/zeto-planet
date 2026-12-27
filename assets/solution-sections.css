@@ -121,3 +121,15 @@
 .solution-framework-video > h3 {color:#19352f;font-size:clamp(21px,2.5vw,31px);line-height:1.25;margin:0 0 16px;}
 .solution-framework-video .solution-video-figure {max-width:none;}
 #zeto-framework-visual-guide .solution-ideas-carousel {margin-top:1.2rem;}
+
+/* v54: eliminate redundant external video link; reduce spacing between
+   the framework's introductory video and the first article section only. */
+.solution-framework { padding-bottom: 24px; }
+.solution-framework-video .solution-video-figure { margin-bottom: 0; }
+#the-model.reading-section { padding-top: 22px; }
+#solution-article > .solution-article-section:first-child > h5,
+#solution-article > .solution-article-section:first-child > h4 { margin-top: 0; }
+@media (max-width: 760px) {
+  .solution-framework { padding-bottom: 18px; }
+  #the-model.reading-section { padding-top: 18px; }
+}
