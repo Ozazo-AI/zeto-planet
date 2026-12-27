@@ -1,0 +1,14 @@
+/* ZETO Home only — v55.
+   Reduce vertical padding between Home page components to 30% of its
+   original 100px desktop / 65px mobile values. Excludes the specifically
+   tuned Preamble section and does not affect other website pages. */
+main[data-content="index"] > section.section:not(.home-preamble-section) {
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+@media (max-width: 760px) {
+  main[data-content="index"] > section.section:not(.home-preamble-section) {
+    padding-top: 19.5px;
+    padding-bottom: 19.5px;
+  }
+}
