@@ -67,6 +67,21 @@
           "type": "fact",
           "number": "One question",
           "description": "Whose interests should government serve?"
+        },
+        {
+          "type": "fact",
+          "number": "12 Richest Billionaires",
+          "description": "Own more wealth than the poorest half of humanity"
+        },
+        {
+          "type": "fact",
+          "number": "90% Private Wealth",
+          "description": "10% Public Wealth (Schools, Hospitals, etc.)"
+        },
+        {
+          "type": "fact",
+          "number": "0.1% - $2.84 Trillion",
+          "description": "In untaxed offshore Wealth"
         }
       ]
     },
@@ -94,6 +109,12 @@
         {
           "type": "paragraph",
           "text": "— <strong>Rabindranath Tagore</strong>, Gitanjali, Poem 35."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "anchor": "affordability-crisis",
+          "text": "Affordability Crisis"
         },
         {
           "type": "paragraph",
@@ -174,6 +195,12 @@
           "text": "The twentieth century witnessed the emergence and expansion of different economic arrangements, including capitalist economies, socialist economies, and mixed economies combining private enterprise with public ownership, regulation, and social welfare. Democratic movements and labour organisations played significant roles in extending political participation, strengthening workers&#x27; rights, and establishing public services. Democratic socialism emerged as one of the political traditions advocating democratic governance, social ownership, economic equality, and the extension of democratic principles into economic life. [8] [9]"
         },
         {
+          "type": "heading",
+          "level": 4,
+          "anchor": "human-history",
+          "text": "Human History"
+        },
+        {
           "type": "image",
           "image": {
             "src": "assets/human-history.jpeg",
@@ -202,6 +229,12 @@
         {
           "type": "paragraph",
           "text": "Technology itself does not determine who benefits from increased productivity; the economic and institutional framework within which it operates determines how those benefits are distributed. Ownership structures, taxation, labour laws and public policies shape whether technological progress contributes to concentrated private wealth or shared prosperity. This brings the discussion beyond the economics of capitalism to the responsibility of democratic governance."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "anchor": "key-question",
+          "text": "Key Question"
         },
         {
           "type": "paragraph",

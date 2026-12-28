@@ -1,0 +1,18 @@
+/* v59: Problem subsection navigation and within-article headings. */
+main[data-content="problem"] .article-sidebar a.problem-nav-subitem {
+  padding-left:22px;
+  font-size:12.5px;
+}
+main[data-content="problem"] #affordability-crisis,
+main[data-content="problem"] #human-history,
+main[data-content="problem"] #key-question {
+  scroll-margin-top:118px;
+  margin-top:34px;
+  margin-bottom:16px;
+  color:#19352f;
+}
+@media (max-width:760px) {
+  main[data-content="problem"] #affordability-crisis,
+  main[data-content="problem"] #human-history,
+  main[data-content="problem"] #key-question {scroll-margin-top:140px;}
+}
