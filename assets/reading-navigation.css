@@ -1,0 +1,70 @@
+/* v57 — shared sticky article navigation for Problem and Origin only.
+   Position the GRID ITEM itself, not its short inner navigation child. */
+main[data-content="problem"] .problem-reading-layout > .article-sidebar,
+main[data-content="origin"] .article-layout > .article-sidebar {
+  position: sticky;
+  top: 112px;
+  align-self: start;
+  height: fit-content;
+  max-height: calc(100dvh - 128px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #bfd9c6 transparent;
+  z-index: 12;
+}
+main[data-content="problem"] .article-sidebar .sidebar-sticky,
+main[data-content="origin"] .article-sidebar .sidebar-sticky {position: static; top: auto;}
+main[data-content="problem"] .article-sidebar .kicker,
+main[data-content="origin"] .article-sidebar .kicker {
+  margin: 0 0 14px; color: #278648; font-weight: 800;
+}
+main[data-content="problem"] .article-sidebar a,
+main[data-content="origin"] .article-sidebar a {
+  display:block; border-left:3px solid transparent; border-radius:0 5px 5px 0;
+  padding:9px 10px; line-height:1.42; font-size:13px; color:#56665c;
+  text-decoration:none; transition: background-color .15s, color .15s;
+}
+main[data-content="problem"] .article-sidebar a:hover,
+main[data-content="origin"] .article-sidebar a:hover { background:#f0f7f0; color:#175934; }
+main[data-content="problem"] .article-sidebar a[aria-current="location"],
+main[data-content="origin"] .article-sidebar a[aria-current="location"] {
+  border-left-color:#278648; background:#edf6ee; color:#175934; font-weight:800;
+}
+main[data-content="problem"] .problem-article-section,
+main[data-content="origin"] .origin-article-section,
+main[data-content="problem"] .problem-references,
+main[data-content="origin"] .origin-references { scroll-margin-top:116px; }
+.zeto-reading-nav-toggle { display:none; }
+@media (max-width: 760px) {
+  main[data-content="problem"] .problem-reading-layout,
+  main[data-content="origin"] .article-layout { display:block; }
+  main[data-content="problem"] .problem-reading-layout > .article-sidebar,
+  main[data-content="origin"] .article-layout > .article-sidebar {
+    display:block !important; position:sticky; top:76px; max-height:none; overflow:visible;
+    padding:0; margin:0 0 18px; background:#fff; border:1px solid #dce9de;
+    border-radius:9px; box-shadow:0 7px 22px #19352f13;
+    z-index:24;
+  }
+  main[data-content="problem"] .article-sidebar .kicker,
+  main[data-content="origin"] .article-sidebar .kicker {display:none;}
+  .zeto-reading-nav-toggle {
+    display:flex; width:100%; align-items:center; justify-content:space-between;
+    padding:11px 15px; background:#f6faf7; border:0; border-radius:9px;
+    font:800 12px 'DM Sans',Arial,sans-serif; letter-spacing:.12em;
+    color:#175934; cursor:pointer;
+  }
+  .zeto-reading-nav-toggle::after {content:'⌄'; font-size:19px; letter-spacing:0; line-height:1;}
+  .article-sidebar.is-open .zeto-reading-nav-toggle::after {transform:rotate(180deg);}
+  main[data-content="problem"] .article-sidebar .sidebar-sticky,
+  main[data-content="origin"] .article-sidebar .sidebar-sticky {
+    display:none; max-height:calc(100dvh - 160px); overflow-y:auto;
+    padding:6px 7px 9px;
+  }
+  main[data-content="problem"] .article-sidebar.is-open .sidebar-sticky,
+  main[data-content="origin"] .article-sidebar.is-open .sidebar-sticky {display:block;}
+  main[data-content="problem"] .problem-article-section,
+  main[data-content="origin"] .origin-article-section,
+  main[data-content="problem"] .problem-references,
+  main[data-content="origin"] .origin-references { scroll-margin-top:136px; }
+}
