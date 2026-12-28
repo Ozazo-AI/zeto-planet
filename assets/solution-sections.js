@@ -299,8 +299,68 @@
     }
     section.append(list);mount.append(section);
   }
+  // Section navigation derives its destinations from the same JSON as the article.
+  // No duplicate anchors or hard-coded links need maintaining in the HTML.
+  function renderContents(sections, mount) {
+    if (!mount) return;
+    const names = new Map([
+      [3, 'ZETO Planet'],
+      [4, 'Two Dimensions'],
+      [5, 'Hierarchy'],
+      [6, 'Economic Org'],
+      [7, 'Constitution'],
+      [8, 'Structural Risk'],
+      [9, 'Automation Risk'],
+      [10, 'Prosperity Index'],
+      [11, 'Artificial Intelligence'],
+      [12, 'Safe Guards'],
+      [13, 'Conclusion'],
+      [15, 'References']
+    ]);
+    const details=make('details','solution-toc-details');
+    details.open=window.matchMedia('(min-width: 901px)').matches;
+    const summary=make('summary','solution-toc-summary','ON THIS PAGE');
+    details.append(summary);
+    const nav=make('nav','solution-toc-links');
+    nav.setAttribute('aria-label','Solution page sections');
+    const links=[];
+    for (const section of sections) {
+      const label=names.get(section.order);
+      if(!label || !section.anchor)continue;
+      const a=make('a','',label);
+      a.href='#'+encodeURIComponent(section.anchor);
+      nav.append(a);
+      links.push({anchor:section.anchor,element:a});
+      a.addEventListener('click',()=>{
+        if(window.matchMedia('(max-width: 900px)').matches)details.open=false;
+      });
+    }
+    details.append(nav);
+    mount.replaceChildren(details);
+    // Identify the current section without altering the page's scroll behaviour.
+    let scheduled=false;
+    function updateActive(){
+      scheduled=false;
+      const offset=155;
+      let active=links[0]?.anchor;
+      for(const item of links){
+        const target=document.getElementById(item.anchor);
+        if(target && target.getBoundingClientRect().top<=offset)active=item.anchor;
+      }
+      for(const item of links){
+        const isActive=item.anchor===active;
+        item.element.classList.toggle('is-active',isActive);
+        if(isActive)item.element.setAttribute('aria-current','location');
+        else item.element.removeAttribute('aria-current');
+      }
+    }
+    function scheduleUpdate(){if(!scheduled){scheduled=true;requestAnimationFrame(updateActive);}}
+    window.addEventListener('scroll',scheduleUpdate,{passive:true});
+    window.addEventListener('resize',scheduleUpdate,{passive:true});
+    updateActive();
+  }
   Promise.all([
-    fetch('data/solution.json?v=54',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Solution JSON: '+r.status);return r.json();}),
+    fetch('data/solution.json?v=56',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Solution JSON: '+r.status);return r.json();}),
     fetch('templates/solution.html?v=25',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Solution template: '+r.status);return r.text();})
   ]).then(([data,template])=>{
     if(!Array.isArray(data.sections)||!Array.isArray(data.references))throw Error('Invalid Solution schema');
@@ -315,6 +375,7 @@
       else if(sec.variant==='references')references(data.references,mounts.article);
       else article(sec,mounts.article);
     }
+    renderContents(data.sections,root.querySelector('#solution-on-this-page'));
   }).catch(error=>{
     console.error('Solution content failed:',error);
     root.replaceChildren(make('div','container content-error','Unable to load Solution content. Please check the Solution JSON and template files.'));
