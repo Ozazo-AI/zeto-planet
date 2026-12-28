@@ -1,13 +1,10 @@
-# ZETO Solution — Introduction Video (v51)
+# ZETO Problem navigation v60
 
-Adds a responsive 16:9 YouTube video for “Introduction to ZETO Planet” directly after Conclusion and before References.
+Updated only the Problem page sidebar: removed Future of the World; aligned all seven items to the same level; renamed the final topic to Concept of the Government.
 
-## Deploy
-Copy `solution.html`, `data/solution.json`, `assets/solution-sections.js`, and `assets/solution-sections.css` into the matching repository paths. No other files need changing.
+Ordered links: Affordability Crisis, Capitalism, Human History, Key Question, Government for Whom?, Concept of the Government, References.
 
-## Data
-The YouTube video ID `jA-vWB0MQdU`, title, and caption are in the `youtube-video` content item in `data/solution.json`. Change the title/caption there.
+## Deployment
+Replace only `assets/reading-navigation.js` and `problem.html`. Existing JSON, shared CSS and other pages remain unchanged. The three heading anchors in the uploaded `problem(4).json` are already in place.
 
-The iframe uses youtube-nocookie.com, loads lazily, and opens only when scrolled near. YouTube may still collect data when the player is loaded or interacted with. A fallback link is provided.
-
-All existing content from the user-provided `solution(6).json` is preserved; no alterations to the previous sections or 36 references.
+No new JavaScript or CSS files introduced; this updates the existing navigation implementation.

@@ -10,6 +10,27 @@
     if (initialized) return true;
     const nav = page.querySelector('#' + navId);
     if (!nav || !nav.querySelector('a[href^="#"]')) return false;
+    // Problem navigation: flat list of article and heading anchors.
+    // Populate all links before the active-section tracker takes its snapshot.
+    if (isProblem) {
+      const entries = [
+        ['Affordability Crisis', 'affordability-crisis', false],
+        ['Capitalism', 'capitalism', false],
+        ['Human History', 'human-history', false],
+        ['Key Question', 'key-question', false],
+        ['Government for Whom?', 'government-for-whom', false],
+        ['Concept of the Government', 'concept-of-government', false],
+        ['References', 'references', false]
+      ];
+      nav.querySelectorAll('a[href^="#"]').forEach(a => a.remove());
+      for (const [label, anchor] of entries) {
+        if (!document.getElementById(anchor)) continue;
+        const link = document.createElement('a');
+        link.href = '#' + anchor;
+        link.textContent = label;
+        nav.append(link);
+      }
+    }
     // Extend Origin's navigation with its four existing JSON article anchors.
     // This runs after Origin's page renderer has populated its original links.
     if (!isProblem) {
